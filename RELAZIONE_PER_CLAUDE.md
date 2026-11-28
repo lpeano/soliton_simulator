@@ -30116,3 +30116,12 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 **CP-vuoto** *(il nato vuoto)*: `psi` = 0 su tutte le estremita' del nato; P9 0.0; DH = -11.337.
 
 **Il pezzo dopo:** CP0, poi CP2 *(la carta e' `5be8aff9`)*.
+
+## [M1226] CP0: I DUE TICK NON COINCIDONO AL BIT (COME ATTESO). phi_h DIFFERISCE DI 1.9e-6 IN 10 TICK; psi, A, E UGUALI. LA CAUSA: chi SI MUOVE ANCHE NEL VUOTO (IL TERMINE c0). CP2 SI FA COL TICK DI [M0106] (tick_GU), COME LA LETTERA PREVEDE *(scritto alle 2026-11-28 14:28)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp0_tick.txt` *(`cp0_tick.py` a `3929842e`; uscita 0; il DEVE «al bit» FALLISCE e lo si dichiara, come la lettera chiede)*.
+- **Il vuoto:** `psi = 0`, `somma |phi_h|^2` = 1.574640000000e+05. I parametri sono `kappa` 2.529e-4, `c0` -2.303e-3, `m2` 1e-4, `c2` 0.25, `e0` 0.4767, `s` 0.15, `f` 0.06.
+- **(A) `tick_chi_v2`:** dopo 10 tick `max |chi|` = 4.764e-03 e `max |pi|` = 9.527e-04. **`chi` parte da 0 e si muove anche senza materia**, spinto dal termine costante `c0` della sua forza.
+- **(A) contro (B):** `phi_h` differisce di 1.902e-06 *(relativo, `max |phi|` = 1)*; `psi_h`, `A`, `E` sono AL BIT *(tutti 0: niente materia, niente sorgente)*. In 10 tick `phi_h` si muove di 1.414.
+- **La causa** *(una lettura: il conto lo rifarebbe un test dedicato)*: col `chi` non nullo `N = exp(-kappa chi)` non e' 1, quindi `cs = s N` e la fase (a) `CT.fase_a(..., N)` cambiano la fase di `phi`. `tick_GU` ha `N = 1` esatto nel vuoto *(la legge `rho_c` con `rho = 0`)*.
+- **La lettera:** «se no, si dichiara la differenza e CP2 si fa col tick di [M0106]». **CP2 usa `tick_GU`.** La mia previsione *(«non coincidono»)* era giusta, quella del guardiano *(«CP0 al bit: 70%»)* no.

@@ -1,0 +1,15 @@
+======================================================================================================================================
+[M1226] D7, CP0: tick_chi_v2 (chi = 0) CONTRO tick_GU (il vuoto di [M0106]), 10 tick dallo STESSO stato senza materia (L 162)
+======================================================================================================================================
+  il vuoto: max |psi_h| 0.0e+00; somma |phi_h|^2 1.574640000000e+05; P: kappa 0.0002528944153922671, c0 -0.002303014959836585, m2 0.0001, c2 0.25, e0 0.4767266286, s 0.15, f 0.06000000000000001
+  (A) dopo 10 tick: max |chi| 4.764e-03, max |pi| 9.527e-04, max |theta_a| 0.000e+00
+  (B) dopo 10 tick
+    phi_h  max |A - B| 1.902e-06 (max |A| 1.000e+00; relativo 1.902e-06); AL BIT False
+    psi_h  max |A - B| 0.000e+00 (max |A| 0.000e+00; relativo 0.000e+00); AL BIT True
+    A      max |A - B| 0.000e+00 (max |A| 0.000e+00; relativo 0.000e+00); AL BIT True
+    E      max |A - B| 0.000e+00 (max |A| 0.000e+00; relativo 0.000e+00); AL BIT True
+    quanto si muove phi_h in 10 tick (B contro lo stato iniziale): 1.414e+00
+  DEVE: (CP0) 10 tick: phi_h, psi_h, A, E di tick_chi_v2 (chi = 0) = quelli di tick_GU AL BIT                    ### FALLISCE diverse {'phi_h': 1.9018506479020282e-06}
+### CP0 NON coincide: la differenza e' scritta sopra; CP2 si fa col tick (B), tick_GU di [M0106] (la lettera)
+### 1 DEVE: 0 PASSANO, 1 FALLISCONO ['(CP0) 10 tick: phi_h, psi_h, A, E di tick_chi_v2 (chi = 0) = quelli di tick_GU AL BIT']
+======================================================================================================================================
