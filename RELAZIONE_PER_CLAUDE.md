@@ -30134,3 +30134,16 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **Perche' prima non si era visto:** nel vuoto non era mai nato niente *(F e [M0106]: 0 nascite)*. E' lo stesso inciampo di F *(`81f5df7f`)*, che `MV2.d2()` cura SOLO per `Campi.residuo`.
 
 **La cura** *(un commit a se')*: dentro CP2 `mitosi_regola.residuo` *(e il nome importato in `mitosi_regola_v2`)* diventa il residuo ASSOLUTO di D2 *(senza la divisione)*, e `MV2.d2()` si chiama come in F. **Il residuo del candidato e' una diagnostica:** non entra nella scelta ne' in `H`. Fuori da CP2 niente cambia.
+
+## [M1226] CP2, I CASI NOTI, SECONDO GIRO: 6 SU 9. LE TRE NASCITE FORZATE NEL VUOTO ENTRANO (P9 = 0, PLACCHETTE A pi, delta 4.4e-16); FALLISCE SOLO IL MIO «J = 0 ESATTO» DOPO LA NASCITA (J = 7e-18, L'ARROTONDAMENTO): ERRORE MIO DI CRITERIO *(scritto alle 2026-11-28 14:43)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp2_vuoto_noto_fallito2.txt` *(`cp2_vuoto.py` a `4d8d5fd4`; uscita 1)*.
+- **La cura del residuo funziona:** le tre nascite forzate entrano nel motore *(P9 0.0)*.
+  - **Il nodo (a) e (a'):** DH +0.52147, `chi_n` 0, `|Ec|` 0.
+  - **La coppia:** DH +0.73940, la norma invariata.
+- **Le placchette sono a pi dopo ognuna** *(max delta 4.4e-16)*.
+- **K-zero e K-Jneg passano.**
+- **FALLISCE «J = 0 esatto a k 0» per (a), (a') e la coppia:** max `|J|` vale 7.0e-18, 7.0e-18 e 8.7e-18. **Il criterio era sbagliato:** la fase per nodo `theta = arg somma conj(phi_0) phi` porta l'arrotondamento del prodotto complesso *(la parte immaginaria di `conj(a) a` calcolata in virgola mobile)*. Nel modo `zero` usciva 0 esatto *(nessun nodo nuovo)*.
+- **La cura** *(un commit a se', dichiarata qui prima di rigirare)*: il DEVE diventa «`|J|` <= 1e-15 a k 0», cioe' l'arrotondamento. **La soglia di Luca per CP2** *(`|J| < 1e-6`)* **non cambia.**
+
+**Un fatto, nel vuoto:** la nascita COSTA energia *(DH > 0: +0.52 il nodo solo, +0.74 la coppia)*, mentre nel corpo di C era in media negativa *(-68.9)*.

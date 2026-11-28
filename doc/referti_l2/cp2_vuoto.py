@@ -145,7 +145,9 @@ def noto():
             C, MT, X, Lp, centro, nati = scena_e_nascita(Z, modo)
             phi0 = Z["st"]["phi_h"].copy()
             L0 = letture(Z, C, phi0, centro, Z["L"])
-            esito("(K-%s) a k 0: J = 0 in ogni anello (theta = 0 per costruzione)" % modo, max(abs(x) for x in L0["J"]) == 0.0, "max |J| %.1e" % max(abs(x) for x in L0["J"]))
+            # ### [la cura di fallito2] lo zero ESATTO era un criterio mio sbagliato: theta porta l'arrotondamento del prodotto complesso
+            esito("(K-%s) a k 0: |J| <= 1e-15 in ogni anello (theta = 0 per costruzione, a meno dell'arrotondamento)" % modo, max(abs(x) for x in L0["J"]) <= 1e-15,
+                  "max |J| %.1e" % max(abs(x) for x in L0["J"]))
             esito("(K-%s) a k 0: tutte le placchette a pi (delta < 1e-9) dopo la nascita forzata" % modo, L0["delta"] < SOGLIE["delta"], "max delta %.1e; nati %s" % (L0["delta"], nati))
             if modo == "zero":
                 from solitone import toro as TO
