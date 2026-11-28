@@ -30223,3 +30223,9 @@ Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M144
 - `M1513_CP2lungo_zero`, `_a`, `_due` *(`cp2_lungo.py`, `921d7c11`)*.
 
 Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e' di 27.95 GB liberi su 49.47 *(soglia 8)*; C: ha 24.72 GB. Il lanciatore le apre quando c'e' posto *(il freno a 4 GB)*.
+
+## [M1506]/[M1513] DIECI CORSE IN MOTO: LE QUATTRO CP2-chi, LE TRE LUNGHE (C'', C', C''') E LE TRE CP2 A 5000 TICK; LE RIGHE APERTO NEL REGISTRO *(scritto alle 2026-11-28 15:24)* [[PROGETTO-MITOSI]]
+
+**Durante le corse non si toccano:** `corse_h2.py`, `cp2_lungo.py`, `cp2_chi.py`, `cp2_vuoto.py`, `cp0_tick.py`, `nascita_coppia.py`, `mitosi_coppia.py`, `flusso_nascite.py`, `nato_vuoto_energia.py`, `corpo_fuso_mitosi.py`, `mitosi_regola*.py` e i moduli che importano.
+
+**A corse chiuse:** la lettura di CP2-chi; la lettura (alfa)-(gamma) delle CP2 a 5000; C-4 a quattro regole *(`lettura_c4.py`)* sulle lunghe; il verdetto di H-2 riscritto *([M1513])*.
