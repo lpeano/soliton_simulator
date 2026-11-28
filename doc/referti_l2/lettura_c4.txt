@@ -1,0 +1,55 @@
+======================================================================================================================================
+[M1236] C-4 ESTESO: le letture uguali per C, C'', C', C''' e S1 (d1L), da k 11500 a 18000 ogni 250; nessun tick
+======================================================================================================================================
+### C'' (nodo, eredita' per lato): gli stati non ci sono tutti (0 su 27): la regola si legge quando la corsa c'e'
+### C' (la coppia): gli stati non ci sono tutti (0 su 27): la regola si legge quando la corsa c'e'
+### C''' (il nato vuoto): gli stati non ci sono tutti (0 su 27): la regola si legge quando la corsa c'e'
+  DEVE: (L-S1) prima della prima nascita: C/stato_011500 = d1L/stato_011500 (psi_h AL BIT; R uguale)             PASSA R 11.368610513036 contro 11.368610513036
+  DEVE: (L-nascite) il registro di C fino a 18000 = meta di C_R3/stato_018000 = 963                              PASSA 963, 963
+--------------------------------------------------------------------------------------------------------------------------------------
+### R(k), la massa entro r 10, la norma (ogni 1000; S1 = d1L)
+         k  S1: R, dentro                       C: R, dentro, norma                         
+     11500  R  11.369, 0.6870                R  11.369, 0.6870 (S1 x 1.000), 1.9900238506e+06
+     12000  R  12.101, 0.7037                R  12.274, 0.6910 (S1 x 0.982), 1.9900238506e+06
+     13000  R  13.419, 0.6400                R  15.226, 0.6179 (S1 x 0.965), 1.9900238506e+06
+     14000  R   9.816, 0.8052                R  16.389, 0.5824 (S1 x 0.723), 1.9900238506e+06
+     15000  R  11.276, 0.6364                R  18.234, 0.5301 (S1 x 0.833), 1.9900238506e+06
+     16000  R  12.840, 0.7458                R  22.053, 0.4706 (S1 x 0.631), 1.9900238506e+06
+     16250  R  12.600, 0.7560                R  22.951, 0.4639 (S1 x 0.614), 1.9900238506e+06
+     17000  R  12.317, 0.6744                R  24.994, 0.4292 (S1 x 0.636), 1.9900238506e+06
+     18000  R   9.363, 0.8108                R  26.694, 0.3999 (S1 x 0.493), 1.9900238506e+06
+### il profilo radiale: la frazione di massa per anello di 2
+    k 11500 S1     0.066 0.160 0.187 0.157 0.118 0.072 0.042 0.044 0.044 0.036 0.026 0.017 0.010 0.006 0.005
+    k 11500 C      0.066 0.160 0.187 0.157 0.118 0.072 0.042 0.044 0.044 0.036 0.026 0.017 0.010 0.006 0.005
+    k 14000 S1     0.142 0.275 0.224 0.125 0.039 0.019 0.026 0.031 0.034 0.030 0.019 0.010 0.008 0.006 0.004
+    k 14000 C      0.037 0.090 0.169 0.171 0.114 0.064 0.045 0.040 0.033 0.026 0.024 0.025 0.027 0.026 0.022
+    k 16250 S1     0.196 0.337 0.167 0.039 0.016 0.024 0.023 0.019 0.017 0.017 0.018 0.017 0.016 0.017 0.020
+    k 16250 C      0.013 0.073 0.149 0.137 0.093 0.050 0.035 0.029 0.028 0.035 0.036 0.033 0.028 0.026 0.025
+    k 18000 S1     0.184 0.331 0.202 0.059 0.035 0.047 0.034 0.025 0.020 0.014 0.010 0.010 0.009 0.007 0.005
+    k 18000 C      0.004 0.044 0.101 0.151 0.100 0.061 0.051 0.035 0.026 0.027 0.030 0.030 0.030 0.024 0.021
+### le nascite rispetto all'asse y (dallo stato salvato prima): per 1000, la mediana della distanza dal centro e dall'asse
+    C      [11000, 12000):   34 nascite; dal centro 6.77, dall'asse 6.75 (entro 2 R: 100.0%)
+    C      [12000, 13000):   87 nascite; dal centro 8.36, dall'asse 7.63 (entro 2 R: 100.0%)
+    C      [13000, 14000):   86 nascite; dal centro 10.35, dall'asse 9.01 (entro 2 R: 100.0%)
+    C      [14000, 15000):  173 nascite; dal centro 9.57, dall'asse 6.15 (entro 2 R: 100.0%)
+    C      [15000, 16000):  182 nascite; dal centro 11.74, dall'asse 6.85 (entro 2 R: 100.0%)
+    C      [16000, 17000):  197 nascite; dal centro 13.42, dall'asse 6.91 (entro 2 R: 100.0%)
+    C      [17000, 18000):  204 nascite; dal centro 15.63, dall'asse 6.99 (entro 2 R: 100.0%)
+    C      TUTTE: 963 nascite; entro 2 R dello stato prima: 963
+    C      il ritmo (NESSUN verdetto: L1 aspetta la cura): devianza retta 32.356, esponenziale 39.793 (il raddoppio 3717 tick); per 250: 10 24 24 20 22 21 21 19 21 25 32 40 50 51 45 37 46 54 40 51 59 47 49 46 53 56
+### H e H + E_persa dai log (ogni 1000)
+    C      k 11000: H +1.070283e+05, E_persa +0.000000e+00, H + E_persa +1.070283e+05
+    C      k 12000: H +1.038704e+05, E_persa +3.038285e+03, H + E_persa +1.069087e+05
+    C      k 13000: H +9.834271e+04, E_persa +8.297173e+03, H + E_persa +1.066399e+05
+    C      k 14000: H +9.407401e+04, E_persa +1.240576e+04, H + E_persa +1.064798e+05
+    C      k 15000: H +8.569042e+04, E_persa +2.045741e+04, H + E_persa +1.061478e+05
+    C      k 16000: H +8.103434e+04, E_persa +2.495830e+04, H + E_persa +1.059926e+05
+    C      k 17000: H +7.779893e+04, E_persa +2.804772e+04, H + E_persa +1.058467e+05
+    C      k 18000: H +7.524928e+04, E_persa +3.052132e+04, H + E_persa +1.057706e+05
+--------------------------------------------------------------------------------------------------------------------------------------
+### IL RESPIRO C4 su [15500, 18000] (la definizione di S1: (max R - min R) / R medio; accanto, senza la tendenza)
+    S1 (d1L): il respiro 0.3039; senza la tendenza 0.1393
+    C      il respiro 0.2742 (0.902 di S1); senza la tendenza 0.0418 (0.300 di S1); IL VERDETTO C4 (la definizione di Luca): FA SPAZIO MA NON SI RAFFREDDA
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
+uscita 0

@@ -29907,3 +29907,35 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **La causa, dal codice:** nella corsa `salva` *(che scrive l'`H` del log)* e `NS.nasci` *(che calcola H0, H1 e il candidato)* girano dentro `dopo`, cioe' dentro `ciclo`, cioe' dentro `RF.col_nucleo(MV, P0)` e `MV.forma_esplicita(V2D.F1.FORMA_OGG)`. Il mio script calcola `energia_chi_v2` FUORI da quei contesti, quindi con un'altra forma dei termini.
 - **I numeri del primo giro** *(19 rigiocate; DH > 0 col vuoto 2 e con la media 4; i DH medi -62.5 e -40.3)* **NON VALGONO.** Non li uso per il paletto.
 - **La cura** *(un commit a se')*: lo stesso calcolo dentro i due contesti, come `ciclo`. K-H deve passare prima di leggere qualunque DH.
+
+## [M1236] C-4 DI C (LA SOLA REGOLA CHE C'E'): IL VERDETTO C4 E' «FA SPAZIO MA NON SI RAFFREDDA» (IL RESPIRO 0.902 DI S1), MA SENZA LA TENDENZA E' 0.300; LA NORMA COSTANTE A 10 CIFRE; LA MASSA ENTRO r 10 A 18000 E' 0.493 DI S1; R DA 11.37 A 26.69. IL VIDEO FINO A 18000 SULLA RELEASE *(scritto alle 2026-11-28 12:54)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/lettura_c4.txt` *(`lettura_c4.py` a `77aad683`; uscita 0, 2 DEVE su 2)*.
+- **L-S1:** `C/stato_011500` = `d1L/stato_011500` AL BIT, con R 11.368610513036;
+- **L-nascite:** 963 = 963.
+
+**Il corpo** *(C contro S1 = la coppia senza nascite)*:
+- **R** va da 11.37 a 26.69 fra 11500 e 18000; quello di S1 oscilla fra 9.4 e 13.4;
+- **la massa entro `r 10`** va da 0.687 a 0.400 *(S1 da 0.687 a 0.811)*, cioe' **0.493 di S1 a 18000**;
+- **il profilo:** a 18000 il primo anello *(r < 2)* di C ha 0.004 della massa, contro 0.184 in S1. **Il centro si svuota,** e la massa sta fra `r 4` e `r 8` e oltre.
+- **La norma di `psi`** e' 1.9900238506e+06 a OGNI `k` stampato, alle 10 cifre. **La contabilita' di [M1236]:** la regola di C NON aggiunge e NON toglie massa; la RIDISTRIBUISCE *(`_fattore`)*. La previsione del guardiano «la media ha aggiunto piu' dell'1%: 40%» e' **NO** *(0, a 10 cifre)*.
+
+**Le nascite rispetto all'asse y:**
+- tutte le 963 sono entro `2 R`;
+- la distanza mediana dal CENTRO cresce da 6.77 *(11000)* a 15.63 *(17000-18000)*, mentre quella dall'ASSE resta fra 6.2 e 9.0 *(7.0 alla fine)*;
+- **le nascite scivolano LUNGO l'asse, a una distanza laterale fissa intorno a 7:** e' coerente coi due lobi del video. La previsione «i due lobi restano fino a 18000: 70%» e' **SI'** su questa lettura, che pero' non e' una prova dei lobi.
+
+**Il ritmo** *(nessun verdetto: L1 aspetta la cura)*: per 250, da 10 a 56. La retta ha devianza 32.356, l'esponenziale 39.793 *(raddoppio 3717 tick)*. **Con questi numeri la retta e' meglio di 7.4**, quindi la previsione «esponenziale, 55%» va verso il NO, non ammessa finche' L1 e' aperto.
+
+**L'energia:** `H + E_persa` va da +1.070283e+05 *(11000)* a +1.057706e+05 *(18000)*: -1.26e+03 in 963 nascite *(circa -1.3 a nascita)*.
+
+**IL RESPIRO C4** su `[15500, 18000]`:
+- S1 vale 0.3039; C vale 0.2742, cioe' **0.902 di S1**;
+- **il verdetto con la definizione di Luca: FA SPAZIO MA NON SI RAFFREDDA;**
+- **senza la tendenza** *(dichiarato nella carta prima dei numeri)*: S1 0.1393, C 0.0418, cioe' **0.300 di S1**, sotto la meta'. **Il respiro di C e' quasi tutto la crescita di R**; tolta quella, l'oscillazione e' il 30% di S1. **La lettura onesta:** il verdetto della definizione e' «non si raffredda», ma la definizione mescola la crescita con l'oscillazione. Su quale tenere decide Luca.
+
+**Il video fino a 18000** *(`anima_corpo_fuso_nascite_18000.txt`)*:
+- 33 quadri, 72 s, 2.89 MB;
+- il caso noto: 963 = 907 fissi + 56 accesi = 963 nel log = 963 nel meta;
+- **sulla release `media`** con lo stesso nome *(`--clobber`)*: `M0026_C_corpo_fuso_nascite.mp4`, 2894136 byte, `sha256:e440b9a35ebe1f263afe55785399999f8db208b3cf513ce77da66c810ed888a3`;
+- il PNG dell'ultimo quadro e' aggiornato *(k 18000)*.

@@ -1,0 +1,9 @@
+[TIMBRO] anima_corpo_fuso_nascite.py  sha1-BYTE b4297884  committato e pulito
+======================================================================================================================================
+[M1020] IL VIDEO DI C: da k 10000 a 18000 ogni 250; 30 fps, 60 fotogrammi a quadro, il fermo 3 s
+======================================================================================================================================
+  33 quadri; le scale fisse: log10 rho_psi [-1.348, 4.552]; chi [-222.946, -36.121]
+  2160 fotogrammi (72.0 s); il video E:\soliton_lavoro\wt_mitosi\doc\referti_l2\anima_corpo_fuso_nascite.mp4 (2.89 MB); il png E:\soliton_lavoro\wt_mitosi\doc\referti_l2\anima_corpo_fuso_nascite_ultimo.png
+  DEVE: i nodi in evidenza nell'ultimo fotogramma (963: fissi 907, accesi 56) = le nascite del log con k <= 18000 (963) = meta (963): PASSA
+  (i nati fuori dalla finestra +-32 non si disegnano ma si contano: il conto e' sul registro)
+======================================================================================================================================
