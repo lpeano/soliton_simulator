@@ -30373,3 +30373,14 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **(beta)** per nodo nato la coppia costa +0.3665, il nodo solo +0.5164 *(`bf5445bd`)*.
 - **(gamma)** il vuoto al difetto: rho_phi dell'anello centrale 5.08 *(coppia)* contro 5.46 *(nodo solo)*; oltre r 2, 6.000 entro 1e-2.
 - **«La coppia preferita» (costa meno E si assesta piu' in fretta): NO.** Costa meno, ma nessuna delle due si assesta. **Nel corpo fuso** la coppia e' la regola che fa piu' spazio e respira meno, ma **non raffredda**: il verdetto C4 non cambia con nessuna delle tre regole. **H-2 non cura C4.**
+
+### (28/11, 2026-11-28 21:21) LA DOMANDA DI LUCA: «STIAMO ARRIVANDO A SATURARE I CONTROLLI IN 2D, PER TRARNE LE DEDUZIONI E PASSARE AL 3D?» -- LA RISPOSTA DI CC, DAL PIANO [[PIANO-2D-3D]] [[PROGETTO-MITOSI]]
+
+**La risposta: non ancora, e il piano lo dice** *(`doc/PIANO_2D_3D.md`, Luca 2026-10-23)*.
+- **Chiuso in 2D** *(sez. B)*: le proprieta' LOCALI del passo che si trasferiscono *(il legame come la RG al bit, l'equivalenza dove il passo vale exp(-i s H), la violazione in s^2, lo zero simmetrico)*.
+- **Ancora in 2D prima della FCC** *(sez. C.0)*: il prototipo della curvatura col rapporto delle due c, la decisione sugli orologi, il canale di cs, l'UNIONE in 2D con le misure scelte prima. **Il piano non e' aggiornato su quali di questi siano chiusi:** il lavoro delle ultime settimane *(lapse, chi, U(1), mitosi)* ci gira attorno, ma nessuna riga del piano lo registra. Non l'ho verificato voce per voce, e non lo asserisco.
+- **Le decisioni che il piano mette PRIMA degli strumenti FCC:** la regola di scala *(F.8)*; S1 contro S4 *(`DEC-FC-COESIONE`, aperta)*; la regola in 3D *(lo spettro, le piatte, la soglia VK)*.
+- **La coda di oggi** *([M1330] L-A, L-B, L-C2; [M1346]; [M1401])* e' tutta lettura 2D. **Un'osservazione:** in 2D la connessione geometrica di [M1346] ruota solo attorno a sigma_z *(SO(2), abeliana)*, e il piano *(sez. A)* dice che la piena SU(2) delle rotazioni dello spazio c'e' solo in 3D. Lo strato 0 si puo' fare in 2D; cio' che dira' sulla materia che sente la curvatura e' un caso abeliano.
+- **Il bersaglio** *(par.1: le tre prove della gravita' a spinta)*: la prova 2 *(la legge)* in 2D da' 1/r; si decide solo in 3D.
+
+**La proposta** *(decisione di Luca)*: prima di passare, un **BILANCIO 2D** in un documento solo: chiuso, aperto, da trasferire, da rifare in 3D, con i numeri e i commit. **Criterio di chiusura della domanda:** Luca sceglie fra continuare la coda, fare il bilancio, o tutt'e due e in che ordine.
