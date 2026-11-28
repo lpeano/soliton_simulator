@@ -30269,3 +30269,21 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 - **CP2 a 5000** `M1513_CP2lungo_*`: FISICA ACCESA: U(1), il lapse *(la legge `rho_c`)*, nascite NO *(una forzata a k 0)*; **spento: chi** *(il tick e' `tick_GU`)*. **La decisione che lo autorizza:** [M1513] punto 2, Luca 15:13 *(«stessa scena, stesso tick_GU»)*, che segue la clausola di [M1226] D7 su CP0 *(l'errore n.270 del guardiano)*;
 - **CP2-chi a 5000** `M1513_CP2chi5000_*` *(in coda)*: FISICA ACCESA: chi dinamico, U(1), lapse, nascite NO *(una forzata)*; spento: niente.
 - **Le corse in moto NON si toccano** *(la lettera)*.
+
+## [M1513] LO STATO DELLE SEI CORSE ALLE 17:22: DUE FINITE (C' A 18000 CON 428 COPPIE = 856 NODI NATI; CP2 A 5000 ZERO), QUATTRO IN CORSA; K-R' PASSA IN TUTTE E TRE LE LUNGHE; LE CP2-chi A 5000 PARTITE *(scritto alle 2026-11-28 17:23)* [[PROGETTO-MITOSI]]
+
+**Dal registro e dai log** *(`controllo/M1446/log/M1513_*.txt`, `coda_stato.json`)*:
+
+| corsa | lo stato | il k raggiunto |
+|---|---|---|
+| `M1513_C_coppia` (C') | FINITO 17:16:32, uscita 0 | 18000: 428 coppie *(856 nodi nati)*, n 27100, H +7.0722e+04, E_persa +3.5028e+04, `max chi` 95.0 |
+| `M1513_CP2lungo_zero` | FINITO 17:21:47, uscita 0 | 5000: J 0, delta 0, H -7.4203161841e+04 *(costante)* |
+| `M1513_CP2lungo_a` | IN CORSA | 4750: J 1.6e-02, delta 0.073 |
+| `M1513_CP2lungo_due` | IN CORSA | 4750: J 1.2e-02, delta 0.138 |
+| `M1513_C_nodo_lato` (C'') | IN CORSA | 14250: 227 nascite, 0 lati scartati |
+| `M1513_C_vuoto` (C''') | IN CORSA | 14000: 214 nascite |
+
+- **K-R' PASSA in tutte e tre le lunghe:** «la prima nascita a k 11588 sull'arco 41136 = C».
+- **Le CP2-chi a 5000** *(zero, a, due)* sono partite fra le 17:16:34 e le 17:16:38.
+- **Una prima lettura, provvisoria e non un verdetto:** a 18000 C' ha 856 nodi nati, contro 963 di C. Le nascite di C'' e C''' a k 14000 *(193 e 214)* stanno vicino a quelle di C *(207)*.
+- **Le letture** *(`cp2_lungo.py lettura`; `lettura_c4.py` sulle quattro regole)* si fanno quando chiudono: le CP2 a 5000 fra pochi minuti, le lunghe C'' e C''' fra circa 2 ore *(un tasso di circa 4000 tick in 6300 s)*.
