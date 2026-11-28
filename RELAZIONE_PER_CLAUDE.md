@@ -30020,3 +30020,22 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - (c6) C'' e C''' SENZA flip *(sempre `nas`)*: cambia la regola di C in un secondo punto, quindi non e' piu' «una variabile alla volta».
 
 **CP0:** il «tick del vuoto di [M0106]» e' il passo della mitosi *(`mitosi_rami_v2.ciclo`: `RC_.passo(k, t, 1.0, e)` col `cs` del punto fisso)*, una macchina diversa da `tick_chi_v2` *(`fase_a`, `cs = s N(chi)`)*. **Mi aspetto che NON coincidano al bit;** la lettera lo prevede *(si dichiara la differenza, e CP2 si fa col tick di [M0106])*. Lo costruisco insieme all'applicazione nel motore *(il pezzo dopo)*.
+
+## [M1330] LETTA (DECISIONE DI LUCA 13:30): IL VERDETTO C4 DI C E' «FA SPAZIO MA NON SI RAFFREDDA»; IL NUMERO SENZA LA TENDENZA E' UNA LETTURA. L-C1 FATTA: geo.U E' SOLO FASE (U01 = U10 = 0, U00 = U11, |U00| = 1) *(scritto alle 2026-11-28 13:33)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1330_M1330.md` *(guardiano `ca43da25`)*. Idempotenza: `git log --all --grep "[M1330"` trova SOLO la posta.
+
+**1. IL VERDETTO C4 DI C** *(con la definizione scritta prima della corsa)*: **FA SPAZIO MA NON SI RAFFREDDA** *(il respiro su `[15500, 18000]` e' 0.902 di S1; `lettura_c4.txt`, `9d7d3b10`)*.
+- **La LETTURA, non il verdetto:** senza la tendenza il respiro e' 0.300 di S1, cioe' **«il corpo si calma mentre si sparge».** Le definizioni non si cambiano dopo i numeri.
+- **Le previsioni di [M0026] su C4:** del guardiano, «il respiro sotto la meta': 45%» -> NO; mia, «30%» -> NO. «Nessun ingolfamento: 60%» -> SI' *(mai piu' di 2 in attesa)*. «Le prime nascite fra 2500 e 4000: 65%» -> NO *(la prima a 11588)*; la mia «dopo 6000: 80%» -> SI'.
+
+**L-C1, dal codice e da una sonda:**
+- `csv/_u1_prototipo.scrivi_U` scrive `mot.geo.U[:, 0, 0] = mot.geo.U[:, 1, 1] = u` *(con `u = campo.u()`, la fase `e^{i e A}`)* e NON tocca i termini fuori diagonale;
+- il candidato costruisce `U3` a zero con la sola diagonale `u` *(`mitosi_regola_v2.candidato`)*, e la ripresa fa lo stesso;
+- **la sonda** *(fuori dal repo, la scena di C prima e dopo `costruisci`)*: max `|U01|` = 0, max `|U10|` = 0, max `|U00 - U11|` = 0, max `||U00| - 1|` = 0.
+- **`geo.U` e' SOLO FASE: nessuna rotazione di spin.** La previsione del guardiano *(90%)* e' **SI'**.
+- **Una nota:** `csv/solitone/carta_statiche._olonomia` calcola `W = U3^dagger U2 U1` per triangolo in SU(2) *(lo strumento per una connessione di spin esiste)*. Con U solo fase, `W` e' una fase: e' la voce 23 della CODA, da disegnare a serie chiusa.
+
+**Il seguito:**
+- H-2 ha la precedenza *(l'applicazione nel motore, CP0, CP2)*; C'' e C''' aspettano N6 *(`837a598b`)*.
+- **Le letture L-A** *(il gas: E_osc contro R, gamma)*, **L-B** *(il calore come grilletto di Theta: S1 contro S2; media contro fluttuazione)* **e L-C2** *(i gradi, il deficit angolare, Gauss-Bonnet, i dipoli)* vengono mentre le corse girano, ognuna con lo script e i casi noti prima dei numeri.
