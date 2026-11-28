@@ -30349,3 +30349,27 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 ### [M1513] (28/11, 2026-11-28 20:34) lettura_c4 DOPO LA CURA (3b8044ca): I SETTE CASI NOTI PASSANO, POI SI ROMPE SULLA MAPPA DELLE NASCITE DI C' [[PROGETTO-MITOSI]]
 
 `lettura_c4.py` (7ded7236), uscita 1. **Passano** L-S1, L-nascite di C, e per C'', C', C''' L-partenza *(sha1 7f1c9089)* e L-nascite *(1015, 428, 973 eventi, uguali nel registro, nel meta di `stato_018000` e nel log)*. Escono R(k) e il profilo per tutte e quattro, e la mappa e il ritmo di C e C''. **Poi si rompe:** per C' il campo `pos` di una nascita e' la COPPIA di posizioni `[[x1, y1], [x2, y2]]`, e lo script lo legge come un punto *(TypeError)*. Difetto mio, terzo di questo script. Il referto parziale e' committato cosi'; **la cura nel commit dopo**: un nato = una voce *(per C' due per evento)*, cosi' la mappa e il ritmo contano NODI per tutte le regole. In piu' l'etichetta dei casi noti, tagliata a 3 caratteri, scrive «C''» anche per C''': si corregge insieme.
+
+### [M1513] (28/11, 2026-11-28 20:39) C-4 A QUATTRO REGOLE, LETTO; IL VERDETTO DI H-2 IN (alfa)-(gamma) E NEL CORPO FUSO [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(le quattro corse lette)*: chi dinamico *(`tick_chi_v2`)*, U(1), lapse, F0, le nascite; spento: niente. Nessun tick nella lettura.
+
+`lettura_c4.py` (dopo la cura `29159392`), uscita 0, **8 DEVE su 8** *(L-S1, L-nascite di C, L-partenza e L-nascite per C'', C', C''')*. `doc/referti_l2/lettura_c4.txt`.
+
+| a k 18000 | C *(nodo, R3)* | C'' *(nodo per lato)* | C' *(coppia)* | C''' *(nato vuoto)* | S1 |
+|---|---|---|---|---|---|
+| nodi nati | 963 | 1015 | 856 *(428 coppie)* | 973 | 0 |
+| R | 26.694 | 23.655 | **38.243** | 25.852 | 9.363 |
+| massa entro r 10 | 0.3999 | 0.4737 | **0.2269** | 0.4092 | 0.8108 |
+| il respiro su [15500, 18000] *(di S1)* | 0.902 | 0.788 | **0.539** | 0.782 | 1 |
+| senza la tendenza *(di S1)* | 0.300 | **0.077** | 0.109 | 0.185 | 1 |
+| H + E_persa *(da 1.0703e5 a k 11000)* | 1.05771e5 | 1.05914e5 | 1.05750e5 | 1.05790e5 | |
+| **il verdetto C4** | FA SPAZIO MA NON SI RAFFREDDA | idem | idem | idem | |
+
+**Nel corpo fuso le quattro regole hanno lo STESSO verdetto C4:** tutte fanno spazio, nessuna si raffredda *(la soglia: respiro sotto 0.5 di S1)*. **La coppia fa piu' spazio di tutte** *(R 38.2; la massa entro r 10 scende a 0.23)* con MENO nodi *(856)*, ed e' quella col respiro piu' basso *(0.539, la piu' vicina alla soglia)*. **Senza la tendenza** l'oscillazione di R e' molto piu' piccola di quella di C in tutte e tre le regole nuove *(da 0.300 a 0.077-0.185)*: la parte che resta del respiro e' quasi tutta l'espansione. Il ritmo *(nessun verdetto, L1)*: C' fa la meta' delle nascite di C nei primi 4000 tick, e accelera alla fine *(66, 68 per 250)*.
+
+**IL VERDETTO DI H-2** *(la carta «DOPO CP2», scritta prima dei numeri)*:
+- **(alfa)** il criterio delle pendenze dice: CP2 lunga (a) SI, due NO; CP2-chi lunga (a) SI, due NO. Ma la stessa riga della carta dice «il difetto irradia» se le grandezze **oscillano**, e l'inviluppo *(`finestre_m1513.txt`)* oscilla con ampiezza costante in tutte e quattro *(ultima finestra sulla prima 0.89-2.73)*. **Le due clausole della carta, applicate, si contraddicono per (a); leggo «il difetto irradia» per tutte**, e la domanda del criterio resta a Luca *(paragrafo delle 18:47)*.
+- **(beta)** per nodo nato la coppia costa +0.3665, il nodo solo +0.5164 *(`bf5445bd`)*.
+- **(gamma)** il vuoto al difetto: rho_phi dell'anello centrale 5.08 *(coppia)* contro 5.46 *(nodo solo)*; oltre r 2, 6.000 entro 1e-2.
+- **«La coppia preferita» (costa meno E si assesta piu' in fretta): NO.** Costa meno, ma nessuna delle due si assesta. **Nel corpo fuso** la coppia e' la regola che fa piu' spazio e respira meno, ma **non raffredda**: il verdetto C4 non cambia con nessuna delle tre regole. **H-2 non cura C4.**
