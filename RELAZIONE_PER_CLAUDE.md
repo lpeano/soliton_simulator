@@ -29939,3 +29939,19 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - il caso noto: 963 = 907 fissi + 56 accesi = 963 nel log = 963 nel meta;
 - **sulla release `media`** con lo stesso nome *(`--clobber`)*: `M0026_C_corpo_fuso_nascite.mp4`, 2894136 byte, `sha256:e440b9a35ebe1f263afe55785399999f8db208b3cf513ce77da66c810ed888a3`;
 - il PNG dell'ultimo quadro e' aggiornato *(k 18000)*.
+
+## [M1236] IL PALETTO, SECONDO GIRO: K-H PASSA SU 11750 E FALLISCE SU 11500 SOLO PRIMA DI converti (DOPO E' UGUALE AL LOG A TUTTE LE CIFRE); LA CAUSA E' U NON RISCRITTO NEL MIO CARICATORE; I DH SONO DOPO converti, QUINDI VALIDI, MA SI RIGIRA *(scritto alle 2026-11-28 12:57)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/nato_vuoto_energia_fallito2.txt` *(`8ba3bc62`; uscita 1, 4 DEVE su 5)*.
+- **K-H a 11750** *(lo stato cresciuto, `riprendi`)*: +1.0581315752e+05 = log. **PASSA.**
+- **K-H a 11500** *(non cresciuto)*: prima di `converti` +1.0699123146e+05 contro +1.0698657564e+05; **dopo `converti` +1.0698657564e+05 = log, a tutte le cifre**.
+- **La causa:** il caricatore scrive `A` ed `E` nel campo ma non riscrive `geo.U` nel motore *(resta quello dello stato di k 0)*. `converti` chiama `scrivi_U`. Nella corsa `U` era coerente, perche' il tick lo scrive.
+- **I DH** sono calcolati DOPO `converti`, quindi con `U` giusto, e valgono. Ma il caso noto, come l'ho scritto, fallisce: lo curo *(`scrivi_U` prima di `H`)* e rigiro.
+
+**I numeri del secondo giro** *(dopo `converti`; da confermare col terzo)*:
+- 19 nascite rigiocate su 20 *(la 10 e' saltata: l'arco non c'e' nello stato 11500)*;
+- **DH > 0: col VUOTO 1 su 19** *(la 20: +0.60)*, con la MEDIA 4 su 19;
+- **i DH medi: vuoto -64.0, media -40.4, registrato -68.9;**
+- **il nato vuoto costa MENO** *(DH piu' negativo)* in 13 casi su 19 *(un conto a mano sulla tabella: si rifa' nello script del terzo giro)*.
+
+**[M1236] corretta alle 12:40** *(«non e' persa, va nello spazio»)*: un DH > 0 non ferma piu'. Il libro mastro e' `H + E_spazio`; si ferma SOLO se il costo non segue lo stato locale, o se il resto non contato supera il doppio di C. Quelle letture si fanno su tutte e quattro le regole, a corse fatte.

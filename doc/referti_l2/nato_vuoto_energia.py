@@ -75,6 +75,8 @@ def carica(Z, f):
         C.campo.E[...] = z["campo_E"]
         X = {q: z[q].copy() for q in CT.CHIAVI_CHI}
     Lp = CT.Laplaciano(Z["mot"])
+    import _u1_prototipo as U1
+    U1.scrivi_U(Z["mot"], C.campo)                # ### [la cura di fallito2] geo.U dall'A caricato (nella corsa lo scrive il tick)
     with contesti():
         H = CFM.Energia(Z, P).H(C, X, Lp)[0]
         CFM.converti(Z, C)                       # ### come la corsa: alla prima nascita, dentro ciclo
