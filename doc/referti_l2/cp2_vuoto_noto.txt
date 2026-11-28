@@ -1,0 +1,18 @@
+### D2: Campi.residuo assoluto in mattone (E:\soliton_lavoro\wt_mitosi\csv\solitone\mattone.py); solitone.mattone (E:\soliton_lavoro\wt_mitosi\csv\solitone\mattone.py)
+======================================================================================================================================
+[M1226] CP2, I CASI NOTI DELLE LETTURE E DELLE TRE NASCITE FORZATE (nessun tick)
+======================================================================================================================================
+  DEVE: (K-zero) a k 0: |J| <= 1e-15 in ogni anello (theta = 0 per costruzione, a meno dell'arrotondamento)      PASSA max |J| 0.0e+00
+  DEVE: (K-zero) a k 0: tutte le placchette a pi (delta < 1e-9) dopo la nascita forzata                          PASSA max delta 4.4e-16; nati []
+  DEVE: (K-Jneg) DEVE FALLIRE lo zero: una fase radiale exp(i 0.01 r) da' |J| >= 1e-6 in qualche anello          PASSA max |J| 2.938e-02
+    [nascita 1] k 0, l'arco 39123 (forzata (CP2-uno a)): n 26244 a r 0.00; chi_n +0.0000; DH +5.2147e-01 (H_chi +0.0000e+00); P9 0.0e+00; |Ec| 0.000e+00; E_persa -5.214686e-01 (1.8 s)
+  DEVE: (K-a) a k 0: |J| <= 1e-15 in ogni anello (theta = 0 per costruzione, a meno dell'arrotondamento)         PASSA max |J| 7.0e-18
+  DEVE: (K-a) a k 0: tutte le placchette a pi (delta < 1e-9) dopo la nascita forzata                             PASSA max delta 4.4e-16; nati [26244]
+    [nascita 1] k 0, l'arco 39123 (forzata (CP2-uno ap)): n 26244 a r 0.00; chi_n +0.0000; DH +5.2147e-01 (H_chi +0.0000e+00); P9 0.0e+00; |Ec| 0.000e+00; E_persa -5.214686e-01 (1.8 s)
+  DEVE: (K-ap) a k 0: |J| <= 1e-15 in ogni anello (theta = 0 per costruzione, a meno dell'arrotondamento)        PASSA max |J| 7.0e-18
+  DEVE: (K-ap) a k 0: tutte le placchette a pi (delta < 1e-9) dopo la nascita forzata                            PASSA max delta 4.4e-16; nati [26244]
+    [coppia 1] k 0, l'arco 39123 (forzata (CP2-due)): n1 26244, n2 26245 a r 0.17; chi +0.0000 +0.0000; DH +7.3940e-01 (H_chi +0.0000e+00); P9 0.0e+00; |Ec| 0.000e+00; la norma +0.0e+00; E_persa -7.393964e-01 (1.7 s)
+  DEVE: (K-due) a k 0: |J| <= 1e-15 in ogni anello (theta = 0 per costruzione, a meno dell'arrotondamento)       PASSA max |J| 8.7e-18
+  DEVE: (K-due) a k 0: tutte le placchette a pi (delta < 1e-9) dopo la nascita forzata                           PASSA max delta 4.4e-16; nati [26244, 26245]
+### 9 DEVE: 9 PASSANO, 0 FALLISCONO []
+======================================================================================================================================

@@ -3002,6 +3002,46 @@
     "ripresa"
    ],
    "note": "[M1056] (DECISIONE DI LUCA 10:56) C-2: la ripresa di C da M0026/C/stato_016250 con R3 (regola_r3: i lati illegali scartati, la nascita resta) fino a 18000, in M0026/C_R3; DEVE le righe delle nascite fino alla 651 = M0026_C.txt al testo, altrimenti FERMO; K-R 4/4 (corpo_fuso_mitosi_noto_ripresa.txt); alle 11:25:46 C: 24.21 GB liberi, impegnabile 30.75 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1226_CP2_zero",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_vuoto.py",
+    "corsa",
+    "zero"
+   ],
+   "note": "[M1226]/[M1233]/[M1249] CP2-zero: il vuoto L 162 con nessuna nascita, 500 tick di tick_GU (CP0 50171dc5), le letture ogni 50 in M1226/CP2_zero; i casi noti 9/9 (cp2_vuoto_noto.txt); alle 14:48:34 C: 24.74 GB liberi, impegnabile 29.84 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1226_CP2_a",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_vuoto.py",
+    "corsa",
+    "a"
+   ],
+   "note": "[M1226]/[M1233]/[M1249] CP2-a: il vuoto L 162 con il nodo per lato (a), 500 tick di tick_GU (CP0 50171dc5), le letture ogni 50 in M1226/CP2_a; i casi noti 9/9 (cp2_vuoto_noto.txt); alle 14:48:34 C: 24.74 GB liberi, impegnabile 29.84 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1226_CP2_ap",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_vuoto.py",
+    "corsa",
+    "ap"
+   ],
+   "note": "[M1226]/[M1233]/[M1249] CP2-ap: il vuoto L 162 con il nodo per lato (a'), 500 tick di tick_GU (CP0 50171dc5), le letture ogni 50 in M1226/CP2_ap; i casi noti 9/9 (cp2_vuoto_noto.txt); alle 14:48:34 C: 24.74 GB liberi, impegnabile 29.84 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1226_CP2_due",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_vuoto.py",
+    "corsa",
+    "due"
+   ],
+   "note": "[M1226]/[M1233]/[M1249] CP2-due: il vuoto L 162 con la coppia, 500 tick di tick_GU (CP0 50171dc5), le letture ogni 50 in M1226/CP2_due; i casi noti 9/9 (cp2_vuoto_noto.txt); alle 14:48:34 C: 24.74 GB liberi, impegnabile 29.84 GB liberi su 49.47 (soglia 8)"
   }
  ]
 }

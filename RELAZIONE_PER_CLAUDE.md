@@ -30147,3 +30147,11 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **La cura** *(un commit a se', dichiarata qui prima di rigirare)*: il DEVE diventa «`|J|` <= 1e-15 a k 0», cioe' l'arrotondamento. **La soglia di Luca per CP2** *(`|J| < 1e-6`)* **non cambia.**
 
 **Un fatto, nel vuoto:** la nascita COSTA energia *(DH > 0: +0.52 il nodo solo, +0.74 la coppia)*, mentre nel corpo di C era in media negativa *(-68.9)*.
+
+## [M1226] CP2, I CASI NOTI 9 SU 9; LE QUATTRO CORSE CP2 (ZERO, a, a', DUE; 500 TICK DI tick_GU) IN CODA *(scritto alle 2026-11-28 14:48)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp2_vuoto_noto.txt` *(`cp2_vuoto.py` a `59964e31`; uscita 0)*.
+- **K-zero, K-a, K-ap, K-due:** `|J| <= 1e-15` a k 0 *(0, 7.0e-18, 7.0e-18, 8.7e-18)*; tutte le placchette a pi dopo la nascita forzata *(delta 4.4e-16)*;
+- **K-Jneg:** `|J|` 2.938e-02, quindi lo zero puo' fallire.
+
+**La coda:** `M1226_CP2_zero`, `_a`, `_ap`, `_due` *(`cp2_vuoto.py corsa <modo>`)*. L'impegnabile alle 14:48:34 e' di 29.84 GB liberi su 49.47 *(soglia 8)*; C: ha 24.74 GB liberi. **A corse chiuse:** `cp2_vuoto.py lettura`, il verdetto di [M1233]; poi C'', C' e C''' in coda insieme *(`corse_h2.py`, `8afa89a6`)*.
