@@ -29885,3 +29885,14 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
    E per `n - i`, `n - j`: come oggi *(`nasci_array` copia le estremita' dell'arco tolto)*.
    **Senza N5 non si scrivono CP2-uno, C'' e C'''.**
 3. **Un'osservazione sull'ordine di [M1233]:** CP2-uno e CP2-due vanno prima di C'', C' e C'''. Tutti e tre dipendono da N1-N3 e da N5.
+
+## [M1056] C_R3 CHIUSA: m1446-M0026_C_R3 FINITO ALLE 12:43:13, USCITA 0; A k 18000 963 NASCITE (312 DOPO LA 651), 6 LATI SCARTATI IN 3 NASCITE, 0 SENZA FLIP, 0 RIFIUTATE; H +7.5249e4, E_persa +3.0521e4 *(scritto alle 2026-11-28 12:44)* [[PROGETTO-MITOSI]]
+
+**Dal log** `controllo/M1446/log/M0026_C_R3.txt` *(i conti con uno script)*:
+- 361 righe di nascita, dalla 603 *(k 16264)* alla 963 *(k 17999)*; **310 nascite fra 16500 e 18000;** 312 dopo la 651;
+- le righe «R3: scartati» sono 3, ognuna con due lati: **i lati illegali vengono sempre a coppie;**
+- **a k 18000:** `n` 27207, 963 nascite; H +7.5249277330e+04, E_persa +3.052132e+04; `max |chi|` 1.1992e+02. La ripresa ha impiegato 4455 s.
+- **La previsione del guardiano** «piu' di 250 nascite fra 16500 e 18000, le nascite accelerano, 55%»: 310, quindi **SI'** sul numero. Il ritmo lo legge C-4.
+- **L'altra previsione,** «lati scartati > 20, senza flip o rifiutate <= 2, 60%»: 6 lati scartati e 0 senza flip, quindi **NO** sulla prima meta' *(6 < 20)*.
+
+**La riga CHIUSO** e' in `doc/REGISTRO_CORSE.md`. **Il seguito su C:** le letture C-4 a quattro regole *([M1236])*, oggi per la sola C; il respiro su `[15500, 18000]`; il video fino a 18000 sulla release `media`.
