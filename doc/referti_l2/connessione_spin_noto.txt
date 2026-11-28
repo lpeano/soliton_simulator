@@ -1,0 +1,26 @@
+[TIMBRO] connessione_spin_noto.py  sha1-BYTE 3986379f  committato e pulito
+[TIMBRO] connessione_spin.py  sha1-BYTE e52e3aed  committato e pulito
+[TIMBRO] m1346_verifica_B.py  sha1-BYTE e48d5f9a  committato e pulito
+======================================================================================================================================
+[M1346] S0-4, I CASI NOTI DELLA CONNESSIONE DI SPIN (CS1-CS6): R = exp(-i omega sigma_z / 2), omega in aritmetica intera; hol = - sum omega sul giro antiorario
+======================================================================================================================================
+  DEVE: (CS1) il regolare: omega = 0 ESATTO (num intero) su ogni arco, e R = I AL BIT                        PASSA archi con omega != 0: 0 su 78732
+  DEVE: (CS1) il regolare: U = e^{ieA} R = e^{ieA} I (la U di scrivi_U) AL BIT; e la U della scena di oggi e' I PASSA 
+--------------------------------------------------------------------------------------------------------------------------------------
+    (CS2) 18000: archi 81621; con R != I 5037 (0.0617); di questi toccano un nodo di grado != 6: 4773; fra due nodi di grado 6: 264 (la gauge: dichiarato nel task history)
+    (CS2) gli archi che toccano un nodo di grado != 6: 5225 (0.0640 del totale)
+  DEVE: (CS2) le facce con curvatura K != 0 sono SOLO quelle che toccano un nodo di grado != 6               PASSA facce con K != 0: 3853; che toccano un difetto: 3858
+  DEVE: (CS3 a) il nodo modello di grado 5 coi vicini di grado 6 (il nodo 14188): l'olonomia +60 gradi entro 1e-12 PASSA hol +59.999999999999986 gradi (2 candidati)
+    (CS3 a) grado 7 coi vicini di grado 6: NESSUN nodo
+  DEVE: (CS3 a) il nodo modello di grado 6 coi vicini di grado 6 (il nodo 0): l'olonomia +0 gradi entro 1e-12 PASSA hol +0.000000000000000 gradi (25060 candidati)
+  DEVE: (CS3 b) TUTTI i nodi coi vicini di grado 6 (25062): hol = delta entro 1e-12                          PASSA max |scarto| 0.000e+00
+  DEVE: (CS3 c) TUTTI i nodi (27207): hol = delta_v + sum (2/g_w) delta_w entro 1e-12 (il conto della carta) PASSA max |scarto| 8.882e-16
+  DEVE: (CS3 c) la somma dell'olonomia su tutto il toro = 0 (entro 1e-9), e la somma di K sulle facce = 0    PASSA sum hol 2.842e-14, sum K 3.419e-14, sum delta 1.421e-14
+    (CS3 letterale, PREVISTO FALLIRE nel task history) hol = delta su TUTTI i nodi: fallisce su 2141 nodi su 27207; di questi con un vicino di grado != 6: 2141
+    (lettura) il segno SU(2): W = +exp(i hol_conto sigma_z / 2) su 27207 nodi, = - su 0
+  DEVE: (CS4) il riferimento del nodo 0 (grado 6) ruotato di un passo (alfa 1.0472): R cambia SOLO sui suoi archi, di exp(-+ i alfa sigma_z/2), l'olonomia no PASSA gli altri archi al bit: True; lo scarto sui suoi 0.000e+00; l'olonomia 0.000e+00
+  DEVE: (CS4) il riferimento del nodo 14188 (grado 5) ruotato di un passo (alfa 1.2566): R cambia SOLO sui suoi archi, di exp(-+ i alfa sigma_z/2), l'olonomia no PASSA gli altri archi al bit: True; lo scarto sui suoi 0.000e+00; l'olonomia 4.441e-16
+  DEVE: (CS5) R^dagger R = I e det R = 1 su tutti gli archi (il regolare e 18000) entro 1e-15                PASSA 0.00e+00, 0.00e+00, 2.22e-16, 2.22e-16
+  DEVE: (CS6 DEVE FALLIRE) R_ji = R_ij (il segno sbagliato sul verso inverso): attorno al grado 5 modello l'olonomia NON e' 60 gradi (scarto > 1 grado) ### FALLISCE hol +60.000000 gradi
+### 12 DEVE: 11 PASSANO, 1 FALLISCONO ["(CS6 DEVE FALLIRE) R_ji = R_ij (il segno sbagliato sul verso inverso): attorno al grado 5 modello l'olonomia NON e' 60 gradi (scarto > 1 grado)"]
+======================================================================================================================================

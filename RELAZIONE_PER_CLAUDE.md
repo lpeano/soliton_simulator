@@ -30491,3 +30491,24 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
   - **la differenza fra l'angolo di `geo_n` e quello intrinseco:** mediana 0, 90 percentile 0, **99 percentile 48 gradi, max 162**. Per grado: 4 mediana 30 gradi; 5 18; 7 17.1; 8 15; anche il grado 6 ha un max di 150.
   - 25060 nodi su 27207 hanno grado 6 e i vicini tutti di grado 6.
 - **Che cosa vuol dire per lo strato 1:** vicino ai difetti, `geo.n` *(il piano, usato dalla moneta `sigma . n` e dall'elicita')* e la connessione intrinseca R **non sono piu' coerenti**. Se R si accende con `geo.n` planare, la moneta ruota lo spin in un riferimento e il trasporto in un altro. **La coerenza vuole `geo.n` intrinseco**, `(cos, sin, 0)` di `2 pi k / g` dal riferimento, **e sul regolare e' la stessa cosa al bit.** La scelta e' per la carta dello strato 1 *(S0-5)*. La mia previsione *(sul cresciuto diversa: 95%)*: SI'.
+
+### [M1346] (28/11, 2026-11-28 22:20) S0-4, LA CONNESSIONE DI SPIN: 11 DEVE SU 12. CS1, CS2, CS3 (a)-(c), CS4 E CS5 PASSANO AL PRIMO GIRO; IL CS3 LETTERALE FALLISCE COME PREVISTO (2141 NODI, TUTTI VICINI A UN DIFETTO); CS6 (DEVE FALLIRE) NON DISTINGUE: FERMO SU S0-4 [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA:** nessuna corsa *(lettura)*.
+
+`connessione_spin_noto.py` *(`5ea5c77b`; la funzione `connessione_spin.py` di `d7334cba`)*, uscita 1, **11 DEVE su 12**; `doc/referti_l2/connessione_spin_noto.txt`. La sonda: `connessione_spin_cs6_sonda.txt`.
+- **(CS1)** il regolare: omega = 0 ESATTO su 78732 archi su 78732, **R = I al bit**; `u R = u I` al bit. La U della scena di oggi e' I.
+- **(CS2)** a 18000:
+  - **R != I su 5037 archi su 81621 (6.17%)**; 4773 toccano un nodo di grado != 6, e **264 stanno fra due nodi di grado 6** *(e' la gauge: un nodo di grado 6 vicino a un difetto non ha il riferimento allineato al vicino; l'avevo dichiarato nel task history)*;
+  - gli archi che toccano un difetto sono 5225 *(6.40%)*;
+  - **il DEVE invariante PASSA:** le facce con K != 0 *(3853)* sono SOLO fra quelle che toccano un difetto *(3858)*;
+  - la previsione del guardiano *(fra il 5 e il 10%: 55%)*: **SI'** *(6.17%)*; la mia *(40%)*: SI'.
+- **(CS3)** **(a)** il grado 5 modello *(nodo 14188, 2 candidati)*: +59.999999999999986 gradi; il grado 6 modello: 0. **Non c'e' nessun nodo di grado 7 coi vicini di grado 6:** il caso modello di 7 non si fa su questo stato. **(b)** tutti i 25062 nodi coi vicini di grado 6: `hol = delta`, scarto 0. **(c)** tutti i 27207 nodi: **`hol = delta_v + sum (2/g_w) delta_w` entro 8.9e-16;** la somma sul toro 2.8e-14, la somma di K 3.4e-14.
+  - **Il CS3 letterale fallisce su 2141 nodi, tutti con un vicino di grado != 6, come previsto nel task history:** la curvatura di questa connessione sta sulle FACCE, e l'olonomia attorno a un nodo e' il suo deficit SOLO se il difetto e' isolato.
+  - La previsione del guardiano *(«CS3 passa al primo giro: 60%», nella forma della posta)*: **NO.** La mia *((a)-(c) al primo giro: 60%)*: SI'. Il segno SU(2): `W = +exp(i hol sigma_z / 2)` su tutti i 27207 nodi.
+- **(CS4)** la gauge ruotata di un passo, su un nodo di grado 6 e su uno di grado 5: gli altri archi restano al bit, i suoi cambiano di `exp(-+ i alfa sigma_z/2)` con scarto 0, e l'olonomia resta *(4.4e-16)*. **(CS5)** unitarieta' e det entro 2.2e-16.
+- **(CS6, DEVE FALLIRE) NON DISTINGUE: FERMO SU S0-4.** Col segno sbagliato sul verso inverso *(`R_ji = R_ij`)* l'olonomia attorno al grado 5 modello resta **+60.000000 gradi**.
+  - **Il perche'** *(la sonda)*: nella gauge dal versore TUTTO l'omega del giro sta su UN arco *(27021 -> 14025, -60 gradi, percorso DIRITTO)*, e i tre archi percorsi al contrario hanno omega 0. Cambiare loro il segno non sposta niente. La gauge concentra la curvatura su un taglio.
+  - **Errore mio di disegno del controllo:** il segno sbagliato «su un verso» si vede solo su un arco percorso al contrario CON omega diverso da 0.
+  - **La cura che propongo** *(un commit a se', dopo il via)*: il segno sbagliato su TUTTI e due i versi oppure, dentro la definizione della posta, sul verso che porta l'omega. In alternativa lo stesso CS6 in una gauge ruotata *(CS4)*, dove anche gli archi inversi portano omega.
+- **Il mio seguito** *(`L-DOPO-STOP`: si lavora la coda)*: S0-5 e' solo carta e non dipende da CS6, e [M1401] B-0 e' indipendente. Li faccio. **La cura di CS6 aspetta Luca.**

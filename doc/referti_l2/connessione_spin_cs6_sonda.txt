@@ -1,0 +1,8 @@
+[TIMBRO] connessione_spin_cs6_sonda.py  sha1-BYTE 779a0525  committato e pulito
+[M1346] la sonda di CS6: il nodo 14188 (grado 5), i vicini [14350, 26758, 27021, 14025, 26899] di grado [6, 6, 6, 6, 6]
+    14350 -> 26758: l'arco 79440 percorso INVERSO; omega 0.000 gradi
+    26758 -> 27021: l'arco 80715 percorso INVERSO; omega 0.000 gradi
+    27021 -> 14025: l'arco 80716 percorso DIRITTO; omega -60.000 gradi
+    14025 -> 26899: l'arco 80121 percorso INVERSO; omega 0.000 gradi
+    26899 -> 14350: l'arco 80122 percorso DIRITTO; omega 0.000 gradi
+    gli archi del nodo: 14350: 0.0, 26758: -12.0, 27021: -24.0, 14025: 24.0, 26899: 12.0
