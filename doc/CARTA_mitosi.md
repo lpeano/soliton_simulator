@@ -644,3 +644,27 @@
   - (K-zero) le estremita' del nato valgono esattamente 0, anche dopo il flip;
   - (K-norma-media) con la media la norma e' invariata *(il fatto della regola di oggi)*.
 - **IL VERDETTO** *(la lettera)*: se DH > 0 col nato vuoto in PIU' DELLA META' delle 20, **FERMO**: C''' non parte, e la scelta (i)/(ii)/(iii) torna a Luca coi numeri. Altrimenti C''' puo' partire *(quando N5 e' deciso)*.
+
+
+## C-4 ESTESO: LE LETTURE UGUALI PER C, C'', C', C''' *([M1236], DECISIONE DI LUCA 2026-11-28 `12:36`; e il verdetto C4 di [M0026]; scritta PRIMA dello script `lettura_c4.py`)* [[PROGETTO-MITOSI]]
+
+- **Le regole e le loro cartelle:**
+  - **C:** `M0026/C` fino a 16250 e `M0026/C_R3` dopo; il registro e' `C_R3/nascite.json`, e i log sono `M0026_C.txt` e `M0026_C_R3.txt`;
+  - **C'', C', C'''**: `M0026/C_nodo_lato`, `M0026/C_coppia`, `M0026/C_vuoto`. Finche' non ci sono, lo script le salta e lo scrive.
+  - **S1** *(senza nascite)*: `M2034/coppia/d1L`.
+- **Gli stessi `k`:** gli stati da 11500 a 18000 ogni 250.
+- **Le letture:**
+  - `R(k)` *(rms dal centro periodico di `rho_psi`, come C-3)*;
+  - il profilo radiale di `rho_psi` a 11500, 14000, 16250 e 18000 *(la frazione di massa per anello di 2, fino a 30)*;
+  - la frazione di massa entro `r 10`, contro S1 agli stessi `k`;
+  - la mappa delle nascite rispetto all'asse della coppia. **L'asse e' `y`:** in `C_R3/serie.json` i due corpi stanno a `x` da 0.03 a 0.56 e a `y` da -14.5 a +16.4 dal centro della coppia. Per ogni nascita si misurano la distanza dal centro e la distanza dall'asse *(`|x - x_c|`)*, dallo stato salvato prima, con le mediane per 1000;
+  - il ritmo, retta contro esponenziale con la devianza di Poisson. **Il verdetto non si da' finche' la cura di L1 non e' decisa** *(`28ad1089`)*: si stampano i numeri;
+  - `H` e `H + E_persa`, dai log;
+  - la norma di `psi` *(la contabilita' di [M1236])*.
+- **Il respiro C4** *(la definizione di S1: `(max R - min R) / R medio` su `[15500, 18000]`)* di C contro `d1L`. **Il verdetto di [M0026]** *(le soglie di Luca)*:
+  - SI RAFFREDDA FACENDO SPAZIO se nascono nodi entro `2 R` **e** il respiro e' sotto la meta' di quello di `d1L`;
+  - FA SPAZIO MA NON SI RAFFREDDA se nascono, ma il respiro resta sopra.
+  - **Una dichiarazione, prima dei numeri:** in C `R` cresce in modo monotono *(9.8 -> 23 fra 11500 e 16250)*, e su `[15500, 18000]` la definizione misura anche la crescita, non solo l'oscillazione. Accanto si stampa il respiro **senza tendenza** *(la stessa formula sui residui di una retta, piu' `R` medio)*. **Il verdetto resta sulla definizione di Luca.**
+- **I casi noti:**
+  - (L-S1) `R` di `d1L/stato_011500` = `R` di `M0026/C/stato_011500` *(prima della prima nascita, k 11588: C e d1L hanno la stessa dinamica, e lo stato deve essere AL BIT)*;
+  - (L-nascite) le nascite del registro con `k <= 18000` = `meta["nascite"]` di `C_R3/stato_018000` = 963.
