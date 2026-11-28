@@ -29967,3 +29967,25 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 2. la regola a un nodo «per lato» (a) e (a') *(una `regola_lato`, nuova)*, col caso noto CP-arco;
 3. CP0, poi CP2-uno (a), (a') e CP2-due;
 4. C'', C' e C''' in coda insieme.
+
+## [M1236] IL PALETTO DELL'ENERGIA, TERZO GIRO: 5 DEVE SU 5 (K-H AL LOG SU 11500 E 11750); COL NATO VUOTO DH > 0 IN 1 NASCITA SU 19, CON LA MEDIA IN 4; IL VUOTO COSTA MENO DELLA MEDIA IN 14 SU 19 *(scritto alle 2026-11-28 13:02)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/nato_vuoto_energia.txt` *(`nato_vuoto_energia.py` a `b5d69e0f`; uscita 0)*.
+
+**I casi noti:**
+- K-H: 11500 +1.0698657564e+05 = log, 11750 +1.0581315752e+05 = log;
+- K-norma 2.2e-16; K-norma-media 2.2e-16; K-zero 0.
+
+**I numeri** *(19 nascite rigiocate SOLE sullo stato salvato prima; la 10 saltata perche' l'arco non c'e' nello stato 11500; `phi` come in C)*:
+- **DH > 0: col nato VUOTO 1 su 19** *(la 20, +0.60)*; **con la MEDIA 4 su 19**;
+- **i DH medi: vuoto -64.03, media -40.36**; quello registrato *(gli stati veri, fino a 250 tick dopo)* e' -68.87;
+- **il vuoto ha DH piu' negativo della media in 14 su 19** *(contato con uno script sul referto)*.
+
+**La lettura:**
+- il nato vuoto, in mezzo alla materia, NON costa di piu': **in media la nascita libera piu' energia nello spazio** *(-DH = E_spazio)* che con la media;
+- **il paletto delle 12:37** *(DH > 0 in piu' della meta' -> FERMO)* non scatta: 1 su 19;
+- **la versione delle 12:40** *(il libro mastro, -DH contro la densita' locale)* si legge su tutte e quattro le regole a corse fatte;
+- **la previsione del guardiano** *(«il nato vuoto e' un buco che il gradiente paga, H puo' salire»)*: **NO** sulle 19.
+- **C''' puo' partire** quando la sua regola c'e' *(N5 (a) per `phi`: ora deciso)*.
+
+**I due giri falliti prima di questo** *(`98025851`: l'energia fuori dai contesti del ciclo; `b5d69e0f`: `U` non riscritto)* sono miei errori, entrambi presi da K-H.
