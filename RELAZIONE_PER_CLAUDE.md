@@ -30159,3 +30159,35 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 ## [M1226] CP2 PARTITE: M1226_CP2_zero, _a, _ap APERTE DAL LANCIATORE (_due SEGUE NEL TETTO) *(scritto alle 2026-11-28 14:50)* [[PROGETTO-MITOSI]]
 
 Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M1446/log/M1226_CP2_*.txt`. **Durante le corse non si toccano** `cp2_vuoto.py`, `cp0_tick.py`, `nascita_coppia.py`, `mitosi_coppia.py`, `flusso_nascite.py`, `nato_vuoto_energia.py`, `corpo_fuso_mitosi.py` e i moduli che importano.
+
+## [M1226]/[M1233] CP2: IL VERDETTO DI H-2 E' «FERMO: NESSUNA PASSA». IL VUOTO SENZA NASCITE PASSA OGNI SOGLIA; IL NODO (a), (a') E LA COPPIA NO (J FINO A 1.6e-2 E 3.0e-2, delta FINO A 0.135 E 0.18, rho NELL'ANELLO CENTRALE CHE CALA). (a) E (a') SONO IDENTICI: NESSUNA CHIRALITA' NEL VUOTO *(scritto alle 2026-11-28 15:02)* [[PROGETTO-MITOSI]]
+
+**Le corse** *(`M1226_CP2_zero`, `_a`, `_ap`, `_due`)*: FINITE con uscita 0, dalle 15:01:35 alle 15:01:53; le righe CHIUSO sono nel registro. **Il referto:** `doc/referti_l2/cp2_vuoto.txt` *(`cp2_vuoto.py lettura` a `59964e31`)*.
+
+| | rho per tick (soglia 1e-9) | max \|J\| (1e-6) | max delta (1e-9) | la norma (1e-12) | |
+|---|---|---|---|---|---|
+| zero | 2.30e-15 | 0 | 4.44e-16 | 1.92e-13 | **PASSA** |
+| (a) | 1.91e-03 | 1.60e-02 | 1.35e-01 | 1.88e-13 | NON PASSA |
+| (a') | 1.91e-03 | 1.60e-02 | 1.35e-01 | 1.88e-13 | NON PASSA |
+| due | 1.16e-03 | 2.99e-02 | 1.80e-01 | 1.88e-13 | NON PASSA |
+
+**DOVE** *(la lettera: «si scrive dove»)*:
+- **nell'anello centrale `[0, 2)`:** `rho_phi` medio da 5.600 a 5.484 col nodo solo, da 5.250 a 5.115 con la coppia;
+- **la corrente radiale** a k 500 vale -7.8e-04 col nodo solo e -1.8e-03 con la coppia, verso il centro; e c'e' corrente in tutti gli anelli fino a r 20 *(1e-5 - 1e-3)*;
+- **il flusso pi si rompe** *(delta fino a 0.135 e 0.18)*, quindi i triangoli non restano a pi sotto il tick;
+- **la norma si conserva in tutte** *(il tick e' unitario)*.
+
+**Una lettura** *(non dimostrata)*: a k 0 l'anello centrale ha `rho_phi` medio 5.6 *(il nato ha grado 4: 4 estremita' di `|phi| = 1` contro 6)* e 5.25 *(la coppia: gradi 5)*. **Il nodo di grado diverso da 6 NON e' stazionario nel vuoto:** il vuoto fresco `phi = c(t) phi_v` ruota in fase uniforme su un reticolo di grado 6, e un nodo di grado 4 o 5 rompe quella rotazione. **E' la geometria (il grado), non la regola di eredita':** il flusso a k 0 era pi ovunque *(i casi noti)*.
+
+**(a) contro (a'):** identici a tutte le cifre stampate. **Nel vuoto la regola a un nodo NON e' chirale.** La previsione del guardiano «(a) e (a') differiscono oltre le soglie: 40%» e' **NO**.
+
+**IL VERDETTO DI H-2** *([M1233], le soglie di Luca)*: **«nessuna passa: FERMO, e si scrive dove».** **C'', C' e C''' NON vanno in coda.** La scelta torna a Luca coi numeri. **Le vie che vedo** *(nessuna decisa)*:
+- (i) CP2 confronta la nascita col vuoto SENZA nascita, mentre il vuoto «giusto» col nato ha un nodo di grado diverso: una soglia sul vuoto di quel grafo *(il grafo cresciuto, senza la nascita come evento)*;
+- (ii) la connessione geometrica di [M1346] *(R sul nodo di grado != 6)* proprio per il vuoto;
+- (iii) accettare che nessuna nascita e' invisibile, e far partire C'', C', C''' come confronto nel corpo fuso.
+
+**Le previsioni del guardiano:**
+- «CP2 passa per la coppia: 50%» -> NO;
+- «CP2-uno passa: 45%» -> NO;
+- «nessuna: 35%» -> **SI'**;
+- «se fallisce, su J radiale: 30%» -> SI', ma fallisce anche su rho e su delta.
