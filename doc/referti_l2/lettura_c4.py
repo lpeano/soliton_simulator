@@ -7,7 +7,7 @@ r"""**[M1236] C-4 ESTESO: LE LETTURE UGUALI PER C, C'', C', C'''** *(DECISIONE D
 Gli stati da 11500 a 18000 ogni 250 di ogni regola che c'e' *(C = `M0026/C` fino a 16250, poi `M0026/C_R3`)* e di S1 *(`M2034/coppia/d1L`)*:
 `R(k)`; il profilo radiale di `rho_psi`; la massa entro `r 10` contro S1; la mappa delle nascite rispetto all'asse `y`; il ritmo *(i numeri; il
 verdetto aspetta la cura di L1)*; `H` e `H + E_persa` dai log; la norma di `psi`; il respiro C4 su `[15500, 18000]` contro `d1L` e il verdetto di
-[M0026]. **Casi noti:** L-S1, L-nascite.
+[M0026]. **Casi noti:** L-S1, L-nascite; per le tre regole nuove *(cura di `925ff0c8`)* L-partenza e L-nascite.
 """
 import json
 import math
@@ -27,9 +27,11 @@ CTRL = os.path.join("E:" + os.sep, "soliton_simulator", "controllo")
 M26, LOGD = os.path.join(CTRL, "M0026"), os.path.join(CTRL, "M1446", "log")
 D_S1 = os.path.join(CTRL, "M2034", "coppia", "d1L")
 REGOLE = (("C", (os.path.join(M26, "C"), os.path.join(M26, "C_R3")), ("M0026_C.txt", "M0026_C_R3.txt")),
-          ("C'' (nodo, eredita' per lato)", (os.path.join(M26, "C_nodo_lato"),) * 2, ("M0026_C_nodo_lato.txt",) * 2),
-          ("C' (la coppia)", (os.path.join(M26, "C_coppia"),) * 2, ("M0026_C_coppia.txt",) * 2),
-          ("C''' (il nato vuoto)", (os.path.join(M26, "C_vuoto"),) * 2, ("M0026_C_vuoto.txt",) * 2))
+          ("C'' (nodo, eredita' per lato)", (os.path.join(M26, "C_nodo_lato"),) * 2, ("M1513_C_nodo_lato.txt",) * 2),
+          ("C' (la coppia)", (os.path.join(M26, "C_coppia"),) * 2, ("M1513_C_coppia.txt",) * 2),
+          ("C''' (il nato vuoto)", (os.path.join(M26, "C_vuoto"),) * 2, ("M1513_C_vuoto.txt",) * 2))
+# ### [M1513] (cura di 925ff0c8) le tre regole nuove PARTONO da qui (`corse_h2.F_DA`) e salvano da 11750: il loro k 11500 E' questo file
+PARTENZA = os.path.join(M26, "C", "stato_011500.npz")
 KS = list(range(11500, 18001, 250))
 PROFILO_K, ANELLO, R_MAX, R_DENTRO = (11500, 14000, 16250, 18000), 2.0, 30.0, 10.0
 OK = {}
@@ -87,6 +89,8 @@ def main():
     T = {}
     for nome, (d_a, d_b), logs in REGOLE:
         fs = [os.path.join(d_a if k <= 16250 else d_b, "stato_%06d.npz" % k) for k in KS]
+        if nome != "C":
+            fs[KS.index(11500)] = PARTENZA
         if not all(os.path.exists(f) for f in fs):
             print("### %s: gli stati non ci sono tutti (%d su %d): la regola si legge quando la corsa c'e'" % (nome, sum(os.path.exists(f) for f in fs), len(fs)))
             continue
@@ -94,6 +98,20 @@ def main():
     C = T["C"]
     esito("(L-S1) prima della prima nascita: C/stato_011500 = d1L/stato_011500 (psi_h AL BIT; R uguale)",
           np.array_equal(C["S"][11500]["psi"], S1[11500]["psi"]), "R %.12f contro %.12f" % (C["S"][11500]["R"], S1[11500]["R"]))
+    import hashlib
+    sha = hashlib.sha1(open(PARTENZA, "rb").read()).hexdigest()
+    for nome, (d_a, _d_b), logs in REGOLE[1:]:
+        if nome not in T:
+            continue
+        da = T[nome]["S"][11750]["meta"].get("da", "")
+        esito("(L-partenza) %s: il meta 'da' = M0026/C/stato_011500, e il suo sha1 = il .sha1 accanto" % nome[:3],
+              os.path.normcase(os.path.abspath(da)) == os.path.normcase(PARTENZA) and open(PARTENZA + ".sha1", encoding="utf-8").read().split()[0] == sha, sha[:8])
+        fin = [re.match(r"^### \S+: il codice (\d+); nascite (\d+)", r) for r in open(os.path.join(LOGD, logs[1]), encoding="utf-8", errors="replace")]
+        fin = [m for m in fin if m]
+        nl = int(fin[-1].group(2)) if fin else None
+        esito("(L-nascite) %s: il registro = meta di stato_018000 = la riga finale del log (codice 0)" % nome[:3],
+              bool(fin) and fin[-1].group(1) == "0" and len(T[nome]["B"]) == T[nome]["S"][18000]["meta"].get("nascite") == nl,
+              "%d, %s, %s (eventi: per C' una coppia = 2 nodi)" % (len(T[nome]["B"]), T[nome]["S"][18000]["meta"].get("nascite"), nl))
     nb = len([b for b in C["B"] if b["k"] <= 18000])
     esito("(L-nascite) il registro di C fino a 18000 = meta di C_R3/stato_018000 = 963", nb == C["S"][18000]["meta"].get("nascite") == 963, "%d, %s" % (nb, C["S"][18000]["meta"].get("nascite")))
     print("-" * 134)
