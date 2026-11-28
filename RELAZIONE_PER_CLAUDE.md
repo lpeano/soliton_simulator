@@ -30287,3 +30287,35 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 - **Le CP2-chi a 5000** *(zero, a, due)* sono partite fra le 17:16:34 e le 17:16:38.
 - **Una prima lettura, provvisoria e non un verdetto:** a 18000 C' ha 856 nodi nati, contro 963 di C. Le nascite di C'' e C''' a k 14000 *(193 e 214)* stanno vicino a quelle di C *(207)*.
 - **Le letture** *(`cp2_lungo.py lettura`; `lettura_c4.py` sulle quattro regole)* si fanno quando chiudono: le CP2 a 5000 fra pochi minuti, le lunghe C'' e C''' fra circa 2 ore *(un tasso di circa 4000 tick in 6300 s)*.
+
+## [M1513] CP2 A 5000 TICK: IL DIFETTO NON SI ASSESTA NE' CRESCE, OSCILLA CON AMPIEZZA COSTANTE PER 5000 TICK (IL NODO SOLO E LA COPPIA); LA COPPIA COSTA MENO PER NODO NATO (0.367 CONTRO 0.516) MA NON SI ASSESTA PRIMA; LA COPPIA NON E' «PREFERITA» *(scritto alle 2026-11-28 17:26)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp2_lungo.txt` *(`cp2_lungo.py lettura` a `921d7c11`, uscita 0; e i massimi per finestra con uno script sui `letture.json`)*. FISICA ACCESA: U(1), il lapse; spento `chi` *(`tick_GU`, [M1513] punto 2)*.
+
+**(alfa) SI ASSESTA?**
+- **Il criterio della carta** *(le pendenze delle rette, `[2500, 5000]` contro `[0, 500]`)*:
+  - **(a):** SI' formalmente *(i rapporti 0.011, 0.014, 0.022)*;
+  - **la coppia:** NO *(J 0.135)*;
+  - **la zero:** «NO» *(il rapporto di q1 e' 0.963)*, ma e' rumore contro rumore: la sua deriva e' all'arrotondamento *(1e-11)* e non c'e' transitorio.
+- **IL CRITERIO E' INGANNATO DALL'OSCILLAZIONE** *(il mio difetto di disegno: una retta su un segnale che oscilla ha pendenza piccola anche se l'oscillazione non decresce)*. I massimi per finestra di 1000 *(lo script)*:
+  - **(a):** max `|J|` 1.69e-2, 1.68e-2, 1.62e-2, 1.98e-2, 1.65e-2; max `delta` 7.44e-2 … 7.47e-2; `q1` 0.137 … 0.137;
+  - **la coppia:** max `|J|` 1.39e-2 … 1.24e-2; max `delta` 0.145 … 0.138; `q1` 0.170 … 0.167.
+- **LA LETTURA:** in entrambe l'ampiezza del disturbo e' COSTANTE per 5000 tick, entro circa il 20%: **non si smorza e non cresce.** Nei termini della lettera e' «oscilla senza decrescere: il difetto irradia» *(si scrive cosi')*. E' uno stato stazionario IN AMPIEZZA, non in valore: il vuoto sul grafo cresciuto respira attorno al difetto.
+- **Il tempo dell'assestamento:** nessuno *(None, per tutte e due)*.
+
+**(beta) IL COSTO** *(il DH della nascita + `H(5000) - H(0)` meno la zero)*:
+- **il nodo solo:** +0.5215 + (-0.0051) = +0.5164 per nodo;
+- **la coppia:** +0.7394 + (-0.0063) = +0.7331, cioe' **+0.3665 per nodo.**
+- **La coppia costa MENO per nodo nato** *(71% del nodo solo)*; il transitorio cede al vuoto circa l'1% del costo della nascita.
+
+**(gamma) IL VUOTO NUOVO AL DIFETTO** *(k 5000)*:
+- `rho_phi` dell'anello `[0, 2)` e' 5.463 col nodo solo, 5.083 con la coppia *(a k 0 erano 5.600 e 5.250)*; fuori, 6.000 entro 1e-2;
+- `delta` al difetto 0.065 e 0.032.
+- **La previsione «`rho` proporzionale al grado al nodo: 50%»:** a k 0 il nato di grado 4 porta l'anello centrale a 5.6, quello di grado 5 a 5.25. Dopo 5000 tick l'anello scende ancora *(5.46 e 5.08)*. Non e' verificabile per nodo con queste letture *(medie per anello)*: la lascio non valutata.
+
+**LA COPPIA PREFERITA?** *(la carta: costa meno per nodo E si assesta piu' in fretta)* **NO:** costa meno *(SI')*, ma nessuna delle due si assesta *(il tempo non c'e')*. **Il giudizio pieno aspetta le lunghe** *(C' contro C'' e C''')*.
+
+**Le previsioni del guardiano:**
+- «si assesta entro 5000, il nodo singolo: 55%» -> NO *(oscilla)*;
+- «la coppia: 55%» -> NO;
+- «la coppia costa meno per nodo nato: 50%» -> **SI'**.

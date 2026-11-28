@@ -1,0 +1,33 @@
+======================================================================================================================================
+[M1513] CP2 A 5000 TICK: (alfa) si assesta? (beta) quanto costa? (gamma) il vuoto nuovo al difetto
+======================================================================================================================================
+  zero (i nati []; DH della nascita +0.000000e+00):
+    q1 rho   pendenza [0, 500] 2.302e-15, [2500, 5000] 2.218e-15: il rapporto 0.963 (NO); a 500 1.151e-12, a 5000 1.115e-11
+    q2 J     pendenza [0, 500] 0.000e+00, [2500, 5000] 0.000e+00: il rapporto nan (ok); a 500 0.000e+00, a 5000 0.000e+00
+    q3 delta pendenza [0, 500] 8.882e-19, [2500, 5000] 0.000e+00: il rapporto 0.000 (ok); a 500 0.000e+00, a 5000 0.000e+00
+    (alfa) NON si assesta: il difetto irradia; il tempo dell'assestamento None
+    (beta) H(5000) - H(0) meno la zero: +0.000000e+00; il DH della nascita +0.000000e+00; per nodo nato +0.000000e+00
+    (gamma) rho per anello a 5000: 6.0000 6.0000 6.0000 6.0000 6.0000 6.0000 6.0000 6.0000 6.0000 6.0000; delta 0.000e+00
+  a (i nati [26244]; DH della nascita +5.214686e-01):
+    q1 rho   pendenza [0, 500] 2.314e-04, [2500, 5000] 2.594e-06: il rapporto 0.011 (ok); a 500 1.157e-01, a 5000 1.366e-01
+    q2 J     pendenza [0, 500] 1.565e-06, [2500, 5000] 2.269e-08: il rapporto 0.014 (ok); a 500 7.827e-04, a 5000 9.600e-04
+    q3 delta pendenza [0, 500] 8.647e-05, [2500, 5000] 1.903e-06: il rapporto 0.022 (ok); a 500 4.324e-02, a 5000 6.487e-02
+    (alfa) SI ASSESTA; il tempo dell'assestamento None
+    (beta) H(5000) - H(0) meno la zero: -5.057128e-03; il DH della nascita +5.214686e-01; per nodo nato +5.164115e-01
+    (gamma) rho per anello a 5000: 5.4634 6.0055 6.0000 6.0000 6.0003 6.0001 5.9999 6.0002 6.0000 6.0002; delta 6.487e-02
+  due (i nati [26244, 26245]; DH della nascita +7.393964e-01):
+    q1 rho   pendenza [0, 500] 2.699e-04, [2500, 5000] 3.928e-06: il rapporto 0.015 (ok); a 500 1.349e-01, a 5000 1.670e-01
+    q2 J     pendenza [0, 500] 3.582e-06, [2500, 5000] 4.830e-07: il rapporto 0.135 (NO); a 500 1.791e-03, a 5000 5.008e-03
+    q3 delta pendenza [0, 500] 1.019e-04, [2500, 5000] 1.905e-06: il rapporto 0.019 (ok); a 500 5.093e-02, a 5000 3.218e-02
+    (alfa) NON si assesta: il difetto irradia; il tempo dell'assestamento None
+    (beta) H(5000) - H(0) meno la zero: -6.331385e-03; il DH della nascita +7.393964e-01; per nodo nato +3.665325e-01
+    (gamma) rho per anello a 5000: 5.0830 6.0106 5.9998 5.9995 6.0015 5.9996 5.9997 6.0005 5.9997 6.0005; delta 3.218e-02
+### LA COPPIA PREFERITA (la carta: costa meno per nodo nato E si assesta piu' in fretta): NO (costa meno True, piu' in fretta False)
+======================================================================================================================================
+### I MASSIMI PER FINESTRA DI 1000 (uno script sui letture.json, dopo la lettura):
+a    max |J|   il massimo per finestra di 1000: [0,1000] 1.69e-02 [1000,2000] 1.68e-02 [2000,3000] 1.62e-02 [3000,4000] 1.98e-02 [4000,5000] 1.65e-02
+a    max delta il massimo per finestra di 1000: [0,1000] 7.44e-02 [1000,2000] 7.43e-02 [2000,3000] 7.54e-02 [3000,4000] 7.59e-02 [4000,5000] 7.47e-02
+a    q1 rho    il massimo per finestra di 1000: [0,1000] 1.37e-01 [1000,2000] 1.38e-01 [2000,3000] 1.37e-01 [3000,4000] 1.36e-01 [4000,5000] 1.37e-01
+due  max |J|   il massimo per finestra di 1000: [0,1000] 1.39e-02 [1000,2000] 1.31e-02 [2000,3000] 1.30e-02 [3000,4000] 1.45e-02 [4000,5000] 1.24e-02
+due  max delta il massimo per finestra di 1000: [0,1000] 1.45e-01 [1000,2000] 1.38e-01 [2000,3000] 1.35e-01 [3000,4000] 1.42e-01 [4000,5000] 1.38e-01
+due  q1 rho    il massimo per finestra di 1000: [0,1000] 1.70e-01 [1000,2000] 1.72e-01 [2000,3000] 1.68e-01 [3000,4000] 1.67e-01 [4000,5000] 1.67e-01
