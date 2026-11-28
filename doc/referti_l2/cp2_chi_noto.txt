@@ -1,0 +1,9 @@
+### D2: Campi.residuo assoluto in mattone (E:\soliton_lavoro\wt_mitosi\csv\solitone\mattone.py); solitone.mattone (E:\soliton_lavoro\wt_mitosi\csv\solitone\mattone.py)
+======================================================================================================================================
+[M1506] CP2-chi, I CASI NOTI: chi_eq e K-eq (il rilassamento a blocchi di 100 tick, fino a 2000)
+======================================================================================================================================
+  chi_eq 15.908437923886149 (-c0/m2 23.030150); max |F| alla radice 1.242e-15; rilassati 100 tick; l'ultimo blocco max |Delta chi| 1.776e-14
+  DEVE: (K-eq) da chi_eq: 100 tick senza nascita con max |Delta chi| < 1e-9 (senza rilassamento)                 PASSA rilassati 100 tick
+  DEVE: (K-eq') lo stato di partenza e' stazionario entro 1e-9 (dopo il rilassamento dichiarato)                 PASSA l'ultimo blocco 1.776e-14
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================

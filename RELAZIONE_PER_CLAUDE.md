@@ -30201,3 +30201,11 @@ Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M144
 - **Le tre lunghe restano FERME:** in [M1233] si fermano se nessuna passa CP2, e [M1506] non dice di lanciarle; non decido al posto di Luca.
 - **CP2-chi va in coda ORA:** la lettera la vuole «dopo le tre lunghe», ma le lunghe non sono in moto, quindi non le scavalca.
 - **La carta e' «CP2-chi»;** lo script e' `cp2_chi.py` *(noto: `chi_eq` con `brentq` e K-eq col rilassamento dichiarato; corsa per i quattro modi; lettura)*.
+
+## [M1506] K-eq PASSA SENZA RILASSAMENTO: chi_eq = 15.908437923886149 (-c0/m2 SAREBBE 23.030; IL TERMINE kappa N s Q PESA), max |F| 1.2e-15, 100 TICK CON max |Delta chi| 1.8e-14; LE QUATTRO CP2-chi IN CODA *(scritto alle 2026-11-28 15:13)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp2_chi_noto.txt` *(`cp2_chi.py noto` a `de599a03`; uscita 0, 2 DEVE su 2)*.
+- **`chi_eq` = 15.908437923886149**, la radice di `<forza(chi 1)> = 0` sul vuoto fresco. Senza `Q` sarebbe `-c0/m2` = 23.030150: **il vuoto pesa** *(il termine `kappa N s Q`)*. `max |F|` alla radice vale 1.242e-15, quindi `Q` e' uniforme sul toro.
+- **K-eq:** 100 tick da `chi_eq` con `max |Delta chi|` = 1.776e-14, **nessun rilassamento.** La previsione del guardiano *(70%)* e' **SI'**.
+
+**La coda:** `M1506_CP2chi_zero`, `_a`, `_ap`, `_due` *(`cp2_chi.py corsa <modo>`)*; l'impegnabile alle 15:12:54 e' di 29.95 GB liberi su 49.47 *(soglia 8)*.

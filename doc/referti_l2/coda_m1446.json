@@ -3042,6 +3042,46 @@
     "due"
    ],
    "note": "[M1226]/[M1233]/[M1249] CP2-due: il vuoto L 162 con la coppia, 500 tick di tick_GU (CP0 50171dc5), le letture ogni 50 in M1226/CP2_due; i casi noti 9/9 (cp2_vuoto_noto.txt); alle 14:48:34 C: 24.74 GB liberi, impegnabile 29.84 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1506_CP2chi_zero",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa",
+    "zero"
+   ],
+   "note": "[M1506] (DECISIONE DI LUCA 15:06) CP2-chi-zero: il vuoto L 162 a chi_eq 15.9084 (K-eq senza rilassamento), 500 tick di tick_chi_v2, le letture ogni 50 in M1226/CP2chi_zero; impegnabile nel registro (soglia 8)"
+  },
+  {
+   "nome": "M1506_CP2chi_a",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa",
+    "a"
+   ],
+   "note": "[M1506] (DECISIONE DI LUCA 15:06) CP2-chi-a: il vuoto L 162 a chi_eq 15.9084 (K-eq senza rilassamento), 500 tick di tick_chi_v2, le letture ogni 50 in M1226/CP2chi_a; impegnabile nel registro (soglia 8)"
+  },
+  {
+   "nome": "M1506_CP2chi_ap",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa",
+    "ap"
+   ],
+   "note": "[M1506] (DECISIONE DI LUCA 15:06) CP2-chi-ap: il vuoto L 162 a chi_eq 15.9084 (K-eq senza rilassamento), 500 tick di tick_chi_v2, le letture ogni 50 in M1226/CP2chi_ap; impegnabile nel registro (soglia 8)"
+  },
+  {
+   "nome": "M1506_CP2chi_due",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa",
+    "due"
+   ],
+   "note": "[M1506] (DECISIONE DI LUCA 15:06) CP2-chi-due: il vuoto L 162 a chi_eq 15.9084 (K-eq senza rilassamento), 500 tick di tick_chi_v2, le letture ogni 50 in M1226/CP2chi_due; impegnabile nel registro (soglia 8)"
   }
  ]
 }
