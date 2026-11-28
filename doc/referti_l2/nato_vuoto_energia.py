@@ -42,6 +42,20 @@ def H_del_log():
     return out
 
 
+import contextlib  # noqa: E402
+
+
+@contextlib.contextmanager
+def contesti():
+    """### [la cura di 98025851] i contesti di `corpo_fuso_mitosi.ciclo`: `col_nucleo(MV, P0)` e `forma_esplicita(FORMA_OGG)`. Nella corsa l'`H`
+    del log *(`salva`)* e le nascite *(`NS.nasci`)* stanno DENTRO `dopo`, cioe' dentro questi due."""
+    import ripresa_F0_v2 as RF
+    V2D = CFM.V2D
+    MV, P0 = V2D.NUC
+    with RF.col_nucleo(MV, P0), MV.forma_esplicita(V2D.F1.FORMA_OGG):
+        yield
+
+
 def carica(Z, f):
     """### lo stato `f` in memoria: cresciuto con `riprendi`; non cresciuto con `costruisci`, le chiavi, `A`, `E`, `chi` dal file, poi `converti`.
     `(C, P, X, Lp, H_prima_di_converti)`."""
@@ -49,7 +63,8 @@ def carica(Z, f):
         chiavi = set(z.files)
     if "ii" in chiavi:
         C, P, NS, Lp, _meta = CFM.riprendi(Z, f)
-        H = CFM.Energia(Z, P).H(C, NS.X, Lp)[0]
+        with contesti():
+            H = CFM.Energia(Z, P).H(C, NS.X, Lp)[0]
         return C, P, NS.X, Lp, H
     C, _info, _X0 = V6.costruisci(Z, 2, V6.STATO_G3)
     P, _Pon, _m0 = D.parametri(Z, C, True)
@@ -60,8 +75,9 @@ def carica(Z, f):
         C.campo.E[...] = z["campo_E"]
         X = {q: z[q].copy() for q in CT.CHIAVI_CHI}
     Lp = CT.Laplaciano(Z["mot"])
-    H = CFM.Energia(Z, P).H(C, X, Lp)[0]
-    CFM.converti(Z, C)
+    with contesti():
+        H = CFM.Energia(Z, P).H(C, X, Lp)[0]
+        CFM.converti(Z, C)                       # ### come la corsa: alla prima nascita, dentro ciclo
     return C, P, X, Lp, H
 
 
@@ -84,6 +100,8 @@ def main():
         with V6.GD.TC.scena() as Z:
             C, P, X, Lp, Hc = carica(Z, f)
             en = CFM.Energia(Z, P)
+            ctx = contesti()
+            ctx.__enter__()                          # ### le nascite rigiocate dentro i contesti di ciclo (la cura)
             H0 = en.H(C, X, Lp)[0]
             esito("(K-H) lo stato %d caricato: H = quello del log entro 1e-10 relativo" % ks, abs(Hc - HL[ks]) <= 1e-10 * abs(HL[ks]), "%+.10e contro %+.10e (dopo converti %+.10e)" % (Hc, HL[ks], H0))
             mot = Z["mot"]
@@ -120,6 +138,7 @@ def main():
                 print("    [nascita %2d] k %d (dallo stato %d, il lato %s): DH registrato %+.4e; rigiocata con la MEDIA %+.4e (la norma sul nato %.4e); col VUOTO %+.4e (max |psi| sul nato %.1e); la norma: prima %.12e, media %.12e, vuoto %.12e" % (
                     qn, b["k"], ks, b["scelto"], b["DH"], ris["media"][0], ris["media"][3], ris["vuoto"][0], ris["vuoto"][2], norma0, ris["media"][1], ris["vuoto"][1]))
                 sys.stdout.flush()
+            ctx.__exit__(None, None, None)
     print("-" * 134)
     R = righe
     dn_m = max(abs(r[4][1] / r[6] - 1) for r in R)
