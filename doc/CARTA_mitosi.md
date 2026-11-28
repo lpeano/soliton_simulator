@@ -617,3 +617,30 @@
 - **(CP-cont)** una coppia forzata su uno stato di C: `H + E_persa` prima e dopo, AL BIT con la formula;
 - **(CP-A)**, se N1 e' come proposto: `B` dei 6 triangoli = 0, il vecchio, 0 per lato, entro `1e-12`;
 - **poi CP0 e CP2;** C' solo dopo CP2 e dopo la chiusura di C_R3.
+
+
+## C''', IL NATO VUOTO: LA REGOLA DI psi DI OGGI, LA CONTABILITA', E IL PALETTO DELL'ENERGIA *([M1236], DECISIONE DI LUCA 2026-11-28 `12:36`, e il paletto delle `12:37`, dalla posta, guardiano `1305546e` e `8c5e4d0d`; scritta PRIMA dello script)* [[PROGETTO-MITOSI]]
+
+### LA REGOLA DI OGGI, DAL CODICE *(`mitosi_regola_v2.candidato`)*
+- `psi2 = nasci_array(ii, jj, a, nodi, st["psi_h"], "ampiezza")`:
+  - le estremita' del nato su `n - i` e `n - j` copiano quelle dell'arco tolto *(`y[2b] = x[2a+1]`, ...)*;
+  - su `n - k` e `n - l` vanno la MEDIA delle due estremita' di `k` *(e di `l`)* verso `i` e `j`, e la MEDIA delle estremita' di `i` e `j` verso `k`;
+  - poi **`_fattore(st["psi_h"], h_old, psi2, h_new)`**, dove `h_old` sono le estremita' dei nodi `i, j, k, l` prima e `h_new` quelle di `i, j, k, l, n` dopo. **La stella si riscala con un fattore reale, finche' `somma |psi|^2` e' quella di prima.**
+- Col flip lo stesso: `flip_array` *(le medie)*, poi `_fattore` sul quadrilatero.
+- **La norma di `psi` e' quindi CONSERVATA per costruzione a ogni nascita:** la nascita non aggiunge massa, la RIDISTRIBUISCE dalla stella al nato.
+- **La contabilita':** `DH = H(dopo) - H(prima)` con `energia_chi_v2`; `E_persa -= DH`. **Il numero sulle 602 nascite di C** *(la lettura a costo zero chiesta dalla lettera)* lo dice lo script, che rigioca le nascite e confronta la norma prima e dopo.
+
+### IL NATO VUOTO *(C''': `psi = 0` sul nato)*
+- Le estremita' del NATO *(le pari dei quattro archi nuovi: `ii = n`)* valgono 0 dopo `nasci_array`. Dopo il flip, l'estremita' del nato sull'arco `n - m` e' la media di due zeri, quindi 0.
+- **`_fattore` resta:** la stella si riscala alla norma di prima, e la massa del nato vuoto finisce sulle estremita' di `i, j, k, l` verso il nato. **La norma totale resta invariata.**
+- **Per questo paletto `phi` resta quello di C** *(la media)*. L'eredita' per lato aspetta N5, e la variabile qui e' `psi`.
+
+### IL PALETTO *(script `nato_vuoto_energia.py`, nessun tick)*
+- Le prime 20 nascite di `M0026/C/nascite.json` *(k 11588 e seguenti)*. Ognuna si rigioca SOLA sullo stato salvato prima *(11500 o 11750)*, col lato registrato, due volte: con la media *(la regola di C)* e col nato vuoto. Si confrontano DH con `energia_chi_v2`, la norma di `psi` prima e dopo, e il DH registrato *(lo stato e' fino a 250 tick prima: il confronto vero e' fra le due rigiocate)*.
+- **Il caricamento:** lo stato cresciuto con `corpo_fuso_mitosi.riprendi` *(importato, non modificato: C_R3 lo usa)*. Lo stato 11500, non cresciuto, si carica cosi': la scena e `costruisci` come a k 0, poi le chiavi, `A`, `E`, `chi`, `pi`, `theta_a` dal file, poi `converti` *(cio' che la corsa fece alla prima nascita)*.
+- **I casi noti:**
+  - (K-H) `H` dello stato caricato = l'`H` del log a quel `k`, entro le 10 cifre stampate;
+  - (K-norma) col nato vuoto la norma di `psi` dopo = prima, entro `1e-12` relativo;
+  - (K-zero) le estremita' del nato valgono esattamente 0, anche dopo il flip;
+  - (K-norma-media) con la media la norma e' invariata *(il fatto della regola di oggi)*.
+- **IL VERDETTO** *(la lettera)*: se DH > 0 col nato vuoto in PIU' DELLA META' delle 20, **FERMO**: C''' non parte, e la scelta (i)/(ii)/(iii) torna a Luca coi numeri. Altrimenti C''' puo' partire *(quando N5 e' deciso)*.
