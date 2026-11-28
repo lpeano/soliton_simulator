@@ -29845,3 +29845,25 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **`csv/_struttura_regole.py`:** il controllo dei rimandi PASSA *(profondita' 1)*. La conservazione FALLISCE, ma per una causa che c'era gia': il punto `1. RAGIONAMENTO PRELIMINARE`, ribattezzato `1. LE PREMESSE DAL CODICE` *(Luca, 2026-10-28)*, contro il blob vecchio `da79cc1`. Il mio titolo 14 risulta fra le aggiunte lecite.
 
 **Un errore di processo mio:** un comando di lettura conteneva `git stash list`. H-STASH l'ha BLOCCATO prima che partisse; e' la seconda volta in questa sessione.
+
+## [M1226] H2-1, LA CARTA DI H-2 CON LE SCELTE DECISE E LA REGOLA ARCO PER ARCO; QUATTRO SCELTE CHE D1-D7 NON COPRONO (N1 IL CAMPO A, N2 LE POSIZIONI E I VERSORI, N3 E E GAUSS; N4 DERIVATO): TORNANO A LUCA PRIMA DEL CODICE *(scritto alle 2026-11-28 12:32)* [[PROGETTO-MITOSI]]
+
+**La carta:** `doc/CARTA_mitosi.md`, «H-2, LE SCELTE DECISE E LA REGOLA ARCO PER ARCO».
+
+**D1-D7 scritti come decisi.** D1 per estremita':
+- `n1 - i` e `n2 - j` copiano le estremita' dell'arco tolto, come fa oggi `nasci_array` per `n - i`;
+- `n1 - n2` e' l'arco tolto tale e quale;
+- `n1 - k`, `n1 - l` hanno all'estremita' di `n1` quella di `i` verso `k`, `l`, e la controparte su `k`, `l` resta.
+
+**Due cose che la carta trova:**
+1. **CP-D1 vale a meno del gauge:** nel fresco la regola di Luca da' `s = -1` su tutti e sette gli archi, cioe' `A = C = -1`, non `+1` come in P3. L'invariante e' il cammino `A B C = s_ij` piu' il flusso dei 6, ed e' cosi' che CP-D1 si scrive.
+2. **In generale** il triangolo di lato ha flusso `theta_ij`, e quello di mezzo il flusso vecchio di `(i, j, k)`.
+
+**LE QUATTRO SCELTE CHE MANCANO** *(il codice le deve avere; D1-D7 non le decidono)*:
+- **(N1) il campo `A` sui sette archi.** La proposta, dal principio: `n1 - n2` eredita `A(i -> j)`, `i - n1` e `n2 - j` hanno 0, `n1 - k` copia `A(i -> k)`, e cosi' via. Il cammino si conserva, il flusso `B` di ogni lato va tutto nel triangolo di mezzo, e i triangoli di lato hanno 0. Alternative: (i) l'analogo alla lettera di D1, con `A(i -> j)` su tutti e tre gli archi del cammino *(il cammino vale `3 A`)*; (ii) i terzi;
+- **(N2) le posizioni** a 1/3 e 2/3 lungo `i - j` *(coerenti con D3)*, e i `vec` dalle posizioni;
+- **(N3) `E`** a 0 sui sette archi, poi Gauss come la singola;
+- **(N4) l'orientamento** dei 6 triangoli: derivato *(il ciclo di `T_k` con `i -> n1 -> n2 -> j`)*.
+- **Un vincolo del codice:** `posizioni.cresci` vuole un nodo per volta, quindi serve una `cresci` a due nodi fuori dal nucleo.
+
+**FERMO su H2-2** *(`regola_coppia` e i casi noti)* finche' Luca non decide N1-N3. **La ripresa C_R3 continua.**

@@ -580,3 +580,40 @@
 - **(D5) la nascita a coppia ha il flip?** Con sei triangoli e nessun flip *(la lettera)*, i gradi diventano `n1: 5`, `n2: 5`, `k` e `l` +1, `i` e `j` invariati. Il flip illegale non c'e' piu' *(la congettura)*, ma i gradi 5 sono una forma diversa del reticolo;
 - **(D6) il costo:** DH di una coppia si misura con `energia_chi_v2`, come una nascita. Si accetta sempre *(come oggi la nascita: nessun rifiuto per energia)*?
 - **(D7) CP2** *(la coppia invisibile al vuoto per 500 tick)*: la scena e' il vuoto fresco della scena del triangolo *(L 162)* senza materia, con UNA coppia forzata a mano sull'arco 39123. Le soglie sono quelle della lettera: `rho_phi` per anello entro `1e-9` a tick, `J_phi` radiale sotto `1e-6`, `Phi = +-pi` ovunque, la norma al bit a meno dei due nodi. Il tick e' quello di C *(`tick_chi_v2`, `chi = 0`)*, oppure quello del vuoto di [M0106]?
+
+
+## H-2, LE SCELTE DECISE E LA REGOLA ARCO PER ARCO *([M1226], DECISIONE DI LUCA 2026-11-28 `12:26`, dalla posta, guardiano `7886595c`; scritta PRIMA di `regola_coppia`)* [[PROGETTO-MITOSI]]
+
+**Il principio unico** *(Luca)*: **`n1` e' una copia del lato di `i`, `n2` del lato di `j`, e l'arco `n1 - n2` eredita l'arco tolto `i - j`.** La stella e' `i, k, j, l` *(`k` e `l` i due vicini comuni di `i - j`, dall'orientamento: `indici_nascita_v2`)*. Si toglie l'arco `i - j`, e i sette archi nuovi stanno in coda in quest'ordine: `n1 - i`, `n1 - n2`, `n2 - j`, `n1 - k`, `n1 - l`, `n2 - k`, `n2 - l`. **I triangoli** passano da 2 *(`ijk`, `ijl`)* a 6: `(i, n1, k)`, `(n1, n2, k)`, `(n2, j, k)`, `(i, n1, l)`, `(n1, n2, l)`, `(n2, j, l)`.
+
+### LA REGOLA, ARCO PER ARCO (le scelte di Luca)
+- **Una nota sul conto di D1 in generale** *(fasi qualunque, non solo `+-1`)*: il triangolo di lato `(i, n1, k)` ha flusso `theta_ij`, quello di mezzo `(n1, n2, k)` il flusso vecchio di `(i, j, k)`. Nel fresco fa `pi + pi + pi`.
+- **D1, `phi` per estremita'** *(`x[h]` il valore all'estremita' `h`; `h(x -> y)` l'estremita' di `x` sull'arco verso `y`; nessuna media fra estremita' diverse)*:
+  - `n1 - i`: all'estremita' di `n1` va `phi[h(j -> i)]`, a quella di `i` va `phi[h(i -> j)]`. **E' cio' che `nasci_array` fa oggi per `n - i`**: `y[2b] = x[2a+1]` *(l'estremita' di `j` dell'arco tolto)* e `y[2b+1] = x[2a]`. Lo stesso per `n2 - j`: a `n2` va `phi[h(i -> j)]`, a `j` va `phi[h(j -> i)]`;
+  - `n1 - n2`: a `n1` va `phi[h(i -> j)]`, a `n2` va `phi[h(j -> i)]` *(l'arco tolto, tale e quale)*;
+  - `n1 - k`, `n1 - l`: a `n1` va `phi[h(i -> k)]` *(rispettivamente `h(i -> l)`)*, a `k` va `phi[h(k -> i)]` *(rispettivamente `h(l -> i)`)*. «La controparte su `k`, `l` resta»: e' l'estremita' di `k` sull'arco verso `i`;
+  - `n2 - k`, `n2 - l`: lo stesso dal lato di `j`.
+  - **Il conto nel fresco** *(ogni arco ha `s = -1`)*: `s(n1, i) = s(i, j) = -1`, `s(n1, n2) = s_ij`, `s(n1, k) = s(i, k)`, ... Tutti `-1`, quindi i 6 triangoli hanno flusso `3 pi = pi`. Con le variabili della carta: `A = s(n1, i) = -1` e non `+1`. **Il caso noto CP-D1 della lettera** *(«A = C = +1, B = s_ij»)* **va letto a meno del gauge** su `n1` e `n2` *(`A -> -A` col gauge di `n1`, ecc.)*: l'invariante e' `A B C = s_ij` *(il cammino)* e il flusso dei 6. **CP-D1 si scrive cosi':** i segni della regola = P3 di `conto_parita.py` a meno del gauge su `n1` e `n2`, e il cammino `i - n1 - n2 - j` con segno `s_ij` AL BIT.
+- **D2, `psi`:** la stessa eredita' per lato, poi `_fattore` *(la normalizzazione di C-1)* sulla stella *(le estremita' dei nodi `i, j, k, l, n1, n2`)*. La norma aggiunta va nel log, accanto a DH.
+- **D3, `chi` e `pi`:** `n1` a 1/3 e `n2` a 2/3 lungo `i - j`: `chi_n1 = (2 chi_i + chi_j) / 3`, `chi_n2 = (chi_i + 2 chi_j) / 3`; lo stesso per `pi`.
+- **D4, `Theta`:** zero sui sette archi nuovi. Il `2 pi` dell'arco tolto sparisce col suo arco, come oggi *(`Contatore.cresci`)*.
+- **D5:** nessun flip. `n1` e `n2` hanno grado 5, `k` e `l` +1, `i` e `j` invariati.
+- **D6:** si accetta sempre; DH con `energia_chi_v2`; `E_persa -= H1 - H0`.
+- **D7:** CP0, poi CP2 col tick di C e `chi = 0`, sulla scena L 162 senza materia, l'arco 39123, 500 tick.
+
+### ### QUELLO CHE D1-D7 NON DECIDONO: QUATTRO SCELTE CHE IL CODICE DEVE AVERE (le proposte derivano dal principio, e tornano a Luca PRIMA del codice)
+- **(N1) il campo U(1) `A` sui sette archi.** **La proposta, dal principio:** `A(n1 -> n2) = A(i -> j)` *(l'arco tolto)*, `A(i -> n1) = A(n2 -> j) = 0`, `A(n1 -> k) = A(i -> k)`, `A(n1 -> l) = A(i -> l)`, `A(n2 -> k) = A(j -> k)`, `A(n2 -> l) = A(j -> l)`.
+  - **Il conto:** il cammino `i -> n1 -> n2 -> j` = `A(i -> j)`, conservato. Il flusso `B` di `(i, n1, k)` = `0 + A_ik + A_ki = 0`; di `(n1, n2, k)` = `A_ij + A_jk + A_ki` = il flusso VECCHIO di `(i, j, k)`; di `(n2, j, k)` = 0. Lo stesso dal lato di `l`. **Il flusso di ogni lato e' conservato, tutto nel triangolo di mezzo;** Gauss e' invariato, perche' `div E` non dipende da `A`.
+  - **Le alternative:** (i) l'analogo ALLA LETTERA di D1 *(per `phi` gli archi `n1 - i`, `n2 - j` copiano le estremita' dell'arco tolto, quindi `theta(i -> n1) = theta(i -> j)`)*: `A(i -> n1) = A(n1 -> n2) = A(n2 -> j) = A(i -> j)`. Allora il cammino vale `3 A(i -> j)` e non si conserva, e il flusso dei triangoli di lato e' `A(i -> j)` *(per `phi`, nel fresco, e' cio' che rende pi i triangoli di lato: `theta_ij = pi`)*. (ii) Dividere `A(i -> j)` in tre terzi sul cammino *(come la singola lo divide in due meta')*. Il flusso si conserva lo stesso, ma si distribuisce. Per la singola, oggi, `candidato` usa `A_n = [-Aa/2, Aa/2, ...]`: una divisione, non una copia.
+- **(N2) le posizioni e i versori:** `n1` a 1/3 e `n2` a 2/3 lungo `i - j` *(coerenti con D3; `posizioni.nuova` fa il punto medio per la singola)*. I vettori d'arco `vec` dei sette archi vengono dalle posizioni *(come `_v` nel candidato)*, e i versori `geo` sono la media normalizzata per lato *(come `nasci_array` in modo `"versore"`, ma per lato)*.
+- **(N3) `E` e la correzione di Gauss:** `E = 0` sui sette archi, poi la stessa correzione di Gauss del candidato *(`PB.gauss_sparso`)*. **Proposta: come la singola.**
+- **(N4) l'orientamento dei sei triangoli:** derivato, non scelto. Nel ciclo di `T_k` si sostituisce `i -> j` con `i -> n1 -> n2 -> j`, e i tre triangoli seguono quel verso *(come `nascita_ori`)*.
+- **Un vincolo del codice di oggi, non una scelta:** `posizioni.cresci` dice «una nascita per tick, un nodo (D-M4)» e alza con due nodi. Per la coppia serve una `cresci` a due nodi, fuori dal nucleo, nello stesso modo.
+
+### I CASI NOTI (DOPO LA DECISIONE SU N1-N3)
+- **(CP1)** sul fresco ideale: 6 triangoli a flusso pi, nessun arco con `|phi| < 1e-6`, il cammino con segno `s_ij`;
+- **(CP1-neg, DEVE FALLIRE)** con `B = -s_ij`: due triangoli NON a pi;
+- **(CP-D1)** come scritto sopra *(a meno del gauge)*;
+- **(CP-cont)** una coppia forzata su uno stato di C: `H + E_persa` prima e dopo, AL BIT con la formula;
+- **(CP-A)**, se N1 e' come proposto: `B` dei 6 triangoli = 0, il vecchio, 0 per lato, entro `1e-12`;
+- **poi CP0 e CP2;** C' solo dopo CP2 e dopo la chiusura di C_R3.
