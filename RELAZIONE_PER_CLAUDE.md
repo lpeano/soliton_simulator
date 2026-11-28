@@ -30155,3 +30155,7 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **K-Jneg:** `|J|` 2.938e-02, quindi lo zero puo' fallire.
 
 **La coda:** `M1226_CP2_zero`, `_a`, `_ap`, `_due` *(`cp2_vuoto.py corsa <modo>`)*. L'impegnabile alle 14:48:34 e' di 29.84 GB liberi su 49.47 *(soglia 8)*; C: ha 24.74 GB liberi. **A corse chiuse:** `cp2_vuoto.py lettura`, il verdetto di [M1233]; poi C'', C' e C''' in coda insieme *(`corse_h2.py`, `8afa89a6`)*.
+
+## [M1226] CP2 PARTITE: M1226_CP2_zero, _a, _ap APERTE DAL LANCIATORE (_due SEGUE NEL TETTO) *(scritto alle 2026-11-28 14:50)* [[PROGETTO-MITOSI]]
+
+Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M1446/log/M1226_CP2_*.txt`. **Durante le corse non si toccano** `cp2_vuoto.py`, `cp0_tick.py`, `nascita_coppia.py`, `mitosi_coppia.py`, `flusso_nascite.py`, `nato_vuoto_energia.py`, `corpo_fuso_mitosi.py` e i moduli che importano.
