@@ -1,0 +1,19 @@
+[TIMBRO] m1330_LA_gas.py  sha1-BYTE 738e713f  committato e pulito
+======================================================================================================================================
+[M1330] L-A, IL GAS: E_osc (la varianza di R attorno alla retta, finestre di 5 stati) contro R; C e S1 a k 11500-18000 ogni 250
+======================================================================================================================================
+### IL CASO NOTO: il gas sintetico E_osc ~ R^-2 sugli stessi k (la tendenza: la retta di R di C sulla corsa intera)
+  DEVE: (L-A noto) P  600: gamma = 2 entro il 5%                                                             ### FALLISCE gamma 1.0583 +- 0.3137 (5 finestre, log R su 0.695)
+  DEVE: (L-A noto) P  830: gamma = 2 entro il 5%                                                             PASSA gamma 2.0235 +- 0.0043 (5 finestre, log R su 0.698)
+  DEVE: (L-A noto) P 1300: gamma = 2 entro il 5%                                                             ### FALLISCE gamma 3.2473 +- 0.2432 (5 finestre, log R su 0.695)
+  DEVE: (L-A noto) P 2100: gamma = 2 entro il 5%                                                             ### FALLISCE gamma 4.4002 +- 1.5671 (5 finestre, log R su 0.717)
+--------------------------------------------------------------------------------------------------------------------------------------
+    la norma: C 1.9900238506e+06 ... 1.9900238506e+06; S1 1.9900238506e+06 ... 1.9900238506e+06
+  C: le finestre (R_med, E_osc): 12.449, 1.5930e-02; 15.626, 2.2807e-02; 17.074, 4.0507e-02; 21.070, 5.8070e-04; 24.944, 2.4660e-03
+    gamma 4.474 +- 2.771 (5 finestre NON sovrapposte; log R su 0.695)  ### il caso noto e' FALLITO: il numero NON vale
+    (lettura) scorrevoli: gamma 1.575 +- 1.135 su 23 finestre (l'errore sottostimato: le finestre si sovrappongono)
+  S1: le finestre (R_med, E_osc): 12.166, 1.4980e-03; 12.675, 1.1516e-01; 9.844, 3.7145e-01; 12.695, 5.6734e-02; 12.065, 4.3060e-02
+    gamma 9.012 +- 9.973 (5 finestre NON sovrapposte; log R su 0.254)  ### il caso noto e' FALLITO: il numero NON vale
+    (lettura) scorrevoli: gamma 8.387 +- 3.356 su 23 finestre (l'errore sottostimato: le finestre si sovrappongono)
+### 4 DEVE: 1 PASSANO, 3 FALLISCONO ['(L-A noto) P  600: gamma = 2 entro il 5%', '(L-A noto) P 1300: gamma = 2 entro il 5%', '(L-A noto) P 2100: gamma = 2 entro il 5%']
+======================================================================================================================================

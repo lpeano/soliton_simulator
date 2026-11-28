@@ -30384,3 +30384,14 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **Il bersaglio** *(par.1: le tre prove della gravita' a spinta)*: la prova 2 *(la legge)* in 2D da' 1/r; si decide solo in 3D.
 
 **La proposta** *(decisione di Luca)*: prima di passare, un **BILANCIO 2D** in un documento solo: chiuso, aperto, da trasferire, da rifare in 3D, con i numeri e i commit. **Criterio di chiusura della domanda:** Luca sceglie fra continuare la coda, fare il bilancio, o tutt'e due e in che ordine.
+
+### [M1330] (28/11, 2026-11-28 21:31) L-A, IL GAS: IL CASO NOTO FALLISCE (3 PERIODI SU 4): CON GLI STATI OGNI 250 IL METODO NON RISOLVE gamma. FERMO SU L-A; LA CODA CONTINUA CON L-B [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(le corse lette, C e S1)*: chi dinamico, U(1), lapse, F0; nascite accese in C, spente in S1; spento: niente. Nessun tick.
+
+`m1330_LA_gas.py` *(30c7eb02)*, uscita 1; `doc/referti_l2/m1330_LA_gas.txt`. Il task history `3c4f856a` fissava: il gas sintetico `E_osc ~ R^-2` sugli stessi k deve ridare gamma = 2 entro il 5% per TUTTI e quattro i periodi.
+- **Il caso noto:** P 600: gamma 1.06 +- 0.31; **P 830: 2.02 +- 0.004 (passa)**; P 1300: 3.25 +- 0.24; P 2100: 4.40 +- 1.57. **Passa solo per un periodo.** Il perche': con 5 stati per finestra *(1000 tick)* la varianza dei residui dipende da dove cade la fase dentro la finestra, e su 5 finestre questo rumore di campionamento e' piu' grande dell'effetto di R. **Lo strumento non distingue gamma da come l'oscillazione e' campionata.**
+- **I numeri di C e S1 si stampano ma NON valgono:** C gamma 4.5 +- 2.8; S1 9 +- 10 *(log R su 0.25: R e' fermo)*.
+- **Le norme:** C e S1 1.9900238506e6 a ogni k.
+- **Che cosa servirebbe:** R a ogni tick *(o almeno sotto il periodo)*. Gli stati non ce l'hanno, e la serie delle corse ha i centri dei due lobi, non R. **Ricavarlo vuol dire una corsa nuova**, che [M1330] esclude *(«nessuna corsa nuova»)*. **La scelta e' di Luca:** una ripresa di C da uno stato salvato con R a ogni tick, oppure L-A chiusa come «non misurabile a costo zero».
+- **La previsione del guardiano** *(«gamma fra 1 e 3 con barra sotto 0.5: 50%»)*: **NON VALUTABILE.**
