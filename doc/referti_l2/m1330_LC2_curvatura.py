@@ -103,15 +103,22 @@ def main():
         s = S[kb]
         nd = b["nodi"]
         c1, c2 = s["m1"][nd["n"]], s["m2"][nd["n"]]
-        mk = 0.5 * (scarto(s, nd["k"], c1, c2) + scarto(s, nd["l"], c1, c2))
-        ang_asse.append(angolo_y(mk))
+        # ### [M1330] (cura di 37bdc6e6) l'asse e' la direzione k - l (il quadrupolo): n e' il punto medio di k, l, e l'asse di prima era degenere
+        ang_asse.append(angolo_y(scarto(s, nd["k"], c1, c2) - scarto(s, nd["l"], c1, c2)))
         vv = [nd[x] for x in ("i", "j", "k", "l", "n", "m") if x in nd]
         p = sum((6 - int(s["g"][v])) * scarto(s, v, c1, c2) for v in vv)
         ang_dip.append(angolo_y(p))
         carica.append(sum(6 - int(s["g"][v]) for v in vv))
+    # ### il caso noto dell'asse: la prima nascita sul grafo di base, k - l perpendicolare a i - j
+    n0 = B[0]["nodi"]
+    sb = {"m1": m1s, "m2": m2s}
+    u = scarto(sb, n0["k"], m1s[n0["i"]], m2s[n0["i"]]) - scarto(sb, n0["l"], m1s[n0["i"]], m2s[n0["i"]])
+    w = scarto(sb, n0["j"], m1s[n0["i"]], m2s[n0["i"]])
+    cosu = float(abs(np.dot(u, w)) / (np.hypot(*u) * np.hypot(*w)))
+    esito("(C2 noto) l'asse: sul grafo di base, per la prima nascita, k - l e' perpendicolare a i - j", cosu <= 1e-9, "|cos| %.2e" % cosu)
     a = np.array(ang_asse)
     ad = np.array([x for x in ang_dip if np.isfinite(x)])
-    print("### le %d nascite: l'ASSE da n al punto medio di k, l contro l'asse y (isotropia: un terzo per terzo)" % len(B))
+    print("### le %d nascite: l'ASSE k - l (il quadrupolo, cura di 37bdc6e6) contro l'asse y (isotropia: un terzo per terzo)" % len(B))
     print("    l'asse: sotto 30 gradi %.3f, 30-60 %.3f, sopra 60 %.3f; la mediana %.1f gradi" % (np.mean(a < 30), np.mean((a >= 30) & (a <= 60)), np.mean(a > 60), float(np.median(a))))
     print("    il dipolo dai gradi (i, j, k, l, n, m nel primo stato dopo): sotto 30 %.3f, 30-60 %.3f, sopra 60 %.3f (%d con p != 0); la carica dei sei nodi: %s" % (
         np.mean(ad < 30), np.mean((ad >= 30) & (ad <= 60)), np.mean(ad > 60), len(ad), " ".join("%d:%d" % (x, y) for x, y in zip(*np.unique(carica, return_counts=True)))))
