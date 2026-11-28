@@ -753,3 +753,29 @@
 - **(gamma) IL VUOTO NUOVO AL DIFETTO:** `rho_phi` per anello a 5000 *(e al nodo nato: il grado contro `rho`)* e `delta` al difetto.
 - **La coppia e' preferita** *(la soglia della lettera, fissata qui)* se costa MENO PER NODO NATO del nodo singolo **E** si assesta PIU' IN FRETTA. Il giudizio pieno aggiunge cio' che fa nel corpo fuso *(C' contro C'' e C''', con le letture di C-4 in una tabella sola)*.
 - **CP2-chi** *(500 tick, in corsa dalle 15:13)*: si legge con le soglie secche *(stampate)* e con l'assestamento dove i 500 tick bastano. Se servono, i 5000 tick sono un passo dopo, dichiarato.
+
+## LA CONNESSIONE DI SPIN, STRATO 0 *([M1346], DECISIONE DI LUCA 2026-11-28 `13:46`, dalla posta, guardiano `7e6d1a2b`; il task history `19ae8301`; scritta PRIMA del codice. Nessuna corsa, nucleo intatto)* [[PROGETTO-MITOSI]]
+
+- **L'IDEA** *(Luca, 13:28-13:45, la voce 23 della CODA)*: la materia senta la curvatura che le nascite creano. **Il tick non cambia:** moneta, Grover, spostamento con U, vuoto e chi restano com'e'. **Cambia solo il contenuto di `geo.U`**, e `geo.n` se serve per la coerenza: **`U = e^{ieA} R`, con R in SU(2).**
+- **LE PREMESSE, dalla funzione:**
+  - **lo spostamento usa U come 2x2 piena** *(`flussi_parziali.hop_psi`, `motore_numba.k_hop`)*: e' unitario per qualunque U unitaria;
+  - **`bande.controllo_C_completa` MISURA `det U - 1`, non lo impone;**
+  - **`_u1_prototipo.scrivi_U` scrive `U00 = U11 = u`, e cancellerebbe R** *(R e' diagonale con `U00 != U11`)*. Lo stesso fa il candidato delle nascite *(`mitosi_regola_v2.candidato`)*;
+  - **`ori_cicli` sono i TRIANGOLI ORIENTATI** *(`campo_orientato`)*: l'ordine dei vicini di un nodo si ricava da loro;
+  - **`geo.n` e' il versore nel piano verso il vicino** *(`_triangoli.versori`)*.
+- **LA DEFINIZIONE** *(della posta)*:
+  - in ogni nodo `v` i vicini, nell'ordine antiorario dei triangoli orientati, stanno a `phi_v(w_k) = 2 pi k / g_v` dal riferimento;
+  - sull'arco `i -> j`, `omega_ij = phi_i(j) - phi_j(i) - pi`, ridotto in `(-pi, pi]` *(in aritmetica intera: `omega / 2pi = (k_i g_j - k_j g_i)/(g_i g_j) - 1/2`)*;
+  - **`R_ij = exp(-i omega_ij sigma_z / 2)`**, `R_ji = R_ij^dagger`. Zero parametri.
+- **IL RIFERIMENTO** *(la gauge)*: il vicino col versore `geo.n` piu' vicino all'angolo 0. Sul regolare `omega = 0` esatto e `R = I` al bit. **Il piano entra solo qui, e l'olonomia non ne dipende** *(CS4)*.
+- **IL VERSO** *(dichiarato)*: i giri sono antiorari *(come i triangoli orientati)*. L'angolo di olonomia e' la rotazione del vettore trasportato, `- sum omega` *(lo spin ruota con il riferimento)*. Come rotazione vale modulo 2 pi, come elemento di SU(2) modulo 4 pi; il segno SU(2) *(la struttura di spin)* si legge a parte.
+- **DOVE STA LA CURVATURA** *(un conto, prima dei numeri)*:
+  - con angoli uguali `2 pi / g`, il vettore trasportato attorno a un triangolo ruota di `2 pi sum_{v in t} (1/g_v - 1/6)`: **la curvatura e' sulle FACCE;**
+  - attorno al giro dei vicini di un nodo, `hol(v) = delta_v + sum_{w ~ v} (2/g_w) delta_w`, con `delta = (6 - g) pi / 3`;
+  - **`hol = delta` solo per un difetto ISOLATO.** La somma su tutto il toro e' 0 comunque.
+- **CHE COSA RESTA IDENTICO, e perche'** *(il piatto)*: sul reticolo regolare `R = I` al bit, quindi `U = e^{ieA} R` e' la U di oggi al bit, e ogni corsa fatta finora resta quella che e'. R differisce da I solo sugli archi che toccano un nodo di grado diverso da 6.
+- **LE MIE PREVISIONI** *(prima)*:
+  - S0-2: nessun pezzo del nucleo assume U diagonale: 90%;
+  - S0-3: `geo.n` intrinseca = posizioni sul regolare entro 1e-15: 85%; sul cresciuto diversa *(il piano e la geometria intrinseca si separano)*: 95%;
+  - CS3 (a)-(c) passano al primo giro: 60%; **il CS3 letterale su tutti i nodi di 18000 FALLISCE** *(per il conto)*: 95%;
+  - CS2: gli archi con R != I a 18000 sono fra il 5% e il 10%: 40%, perche' 1269 nodi di grado diverso da 6 per circa 6 archi fanno circa il 9-10% di 81621 archi *(una stima)*.
