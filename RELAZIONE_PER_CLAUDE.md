@@ -30333,3 +30333,15 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 **Le due lunghe ancora in corsa** *(tappe, 18:46)*: **C''** `M1513_C_nodo_lato` a **k 16000** *(553 nascite, n 26797)*; **C'''** `M1513_C_vuoto` a **k 15750** *(510 nascite)*, con l'ultima nascita a k 15992. Il fine e' 18000, a circa 1750 tick in 84 minuti: verso le 20:30. Allora `lettura_c4.py` sulle quattro regole e il verdetto di H-2.
 
 **Una domanda per Luca, col criterio di chiusura:** il criterio di assestamento sulle pendenze e' ingannato due volte su due. Propongo la lettura dell'inviluppo *(ultima finestra sulla prima, sotto 1/10)* come criterio. **Si chiude quando Luca lo accetta o ne da' un altro**; finche' no, riporto le due letture affiancate.
+
+### [M1513] (28/11, 2026-11-28 20:28) C'' E C''' CHIUSE A 18000; lettura_c4 NON LE LEGGE: DUE DIFETTI DELLO SCRIPT [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(le tre lunghe)*: chi dinamico *(`tick_chi_v2`)*, U(1), lapse, F0, le nascite *(la regola di ciascuna)*; spento: niente.
+
+**Le tre lunghe sono FINITE a k 18000, uscita 0:** C' alle 17:16, C''' alle 20:19 *(973 nascite)*, C'' alle 20:27 *(1015 nascite)*; il lanciatore e' uscito da solo, coda vuota. K-R' e' passato in tutte e tre *(altrimenti l'uscita sarebbe stata 1)*.
+
+**`lettura_c4.py` (d93c37af) le salta tutte e tre:** «gli stati non ci sono tutti (26 su 27)». I due difetti sono MIEI, dello script scritto prima delle corse:
+1. **lo stato a k 11500** lo cerca nella cartella della regola; le corse *(`corse_h2.py`)* PARTONO da `M0026/C/stato_011500` e salvano da 11750: il k 11500 di ogni regola E' quello di C;
+2. **i log** li cerca come `M0026_C_nodo_lato.txt` ecc.; si chiamano `M1513_C_nodo_lato.txt` ecc. La lettura dell'energia sarebbe uscita **vuota in silenzio**.
+
+Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo C, identico a `9d7d3b10`)*. **La cura e' il commit dopo**, con due casi noti nuovi: la partenza comune *(lo sha1 di `C/stato_011500` = quello del file da cui `corse_h2` e' partita)* e le nascite *(il meta di `stato_018000` = la riga finale del log)*.

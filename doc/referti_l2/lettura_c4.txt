@@ -1,9 +1,11 @@
+[TIMBRO] corpo_fuso_mitosi_lettura.py  sha1-BYTE bbf18046  committato e pulito
+[TIMBRO] lettura_c4.py  sha1-BYTE d93c37af  committato e pulito
 ======================================================================================================================================
 [M1236] C-4 ESTESO: le letture uguali per C, C'', C', C''' e S1 (d1L), da k 11500 a 18000 ogni 250; nessun tick
 ======================================================================================================================================
-### C'' (nodo, eredita' per lato): gli stati non ci sono tutti (0 su 27): la regola si legge quando la corsa c'e'
-### C' (la coppia): gli stati non ci sono tutti (0 su 27): la regola si legge quando la corsa c'e'
-### C''' (il nato vuoto): gli stati non ci sono tutti (0 su 27): la regola si legge quando la corsa c'e'
+### C'' (nodo, eredita' per lato): gli stati non ci sono tutti (26 su 27): la regola si legge quando la corsa c'e'
+### C' (la coppia): gli stati non ci sono tutti (26 su 27): la regola si legge quando la corsa c'e'
+### C''' (il nato vuoto): gli stati non ci sono tutti (26 su 27): la regola si legge quando la corsa c'e'
   DEVE: (L-S1) prima della prima nascita: C/stato_011500 = d1L/stato_011500 (psi_h AL BIT; R uguale)             PASSA R 11.368610513036 contro 11.368610513036
   DEVE: (L-nascite) il registro di C fino a 18000 = meta di C_R3/stato_018000 = 963                              PASSA 963, 963
 --------------------------------------------------------------------------------------------------------------------------------------
@@ -52,4 +54,3 @@
     C      il respiro 0.2742 (0.902 di S1); senza la tendenza 0.0418 (0.300 di S1); IL VERDETTO C4 (la definizione di Luca): FA SPAZIO MA NON SI RAFFREDDA
 ### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
 ======================================================================================================================================
-uscita 0

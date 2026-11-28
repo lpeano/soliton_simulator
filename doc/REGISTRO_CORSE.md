@@ -1647,3 +1647,5 @@
 - {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1513_CP2chi5000_zero", "ora": "2026-11-28T18:11:54+01:00", "punto": "uscita 0"}
 - {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1513_CP2chi5000_a", "ora": "2026-11-28T18:13:20+01:00", "punto": "uscita 0"}
 - {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1513_CP2chi5000_due", "ora": "2026-11-28T18:14:00+01:00", "punto": "uscita 0"}
+- {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1513_C_vuoto", "ora": "2026-11-28T20:19:50+01:00", "punto": "uscita 0"}
+- {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1513_C_nodo_lato", "ora": "2026-11-28T20:27:34+01:00", "punto": "uscita 0"}
