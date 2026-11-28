@@ -91,6 +91,17 @@ def main():
           "%.2e" % max(risultati["U in SU(2) x U(1) casuale"]))
     esito("(A DEVE FALLIRE) U non unitaria in posto: la norma di psi NON conservata (scarto > 1e-6)", risultati["U NON unitaria in posto (DEVE FALLIRE)"][0] > 1e-6,
           "%.2e" % risultati["U NON unitaria in posto (DEVE FALLIRE)"][0])
+    # ### (aggiunto dopo il primo giro, 5bc405b1: la norma finale con U = I e con U casuale coincideva alla cifra) la U in posto ENTRA nel passo?
+    psi_dopo = []
+    for casuale in (False, True):
+        inc, mot, st, par = TR.scena(TR.TRIANGOLI, LATO, DTAU, TR.X)
+        st["psi_h"][...] = st["psi_h"] * np.exp(1j * np.random.default_rng(9).uniform(-np.pi, np.pi, st["psi_h"].shape))
+        if casuale:
+            mot.geo.U[...] = su2_casuale(rng, inc.m)
+        TR.camminata(st, mot, par)
+        psi_dopo.append(st["psi_h"].copy())
+    dd = float(np.max(np.abs(psi_dopo[0] - psi_dopo[1])))
+    esito("(A sonda) la U scritta in posto ENTRA nel passo: lo stesso psi dopo una camminata con U = I e con U casuale DIFFERISCE (> 1e-3)", dd > 1e-3, "max |differenza| %.3e" % dd)
     nv = mot.geo.n.copy()
     try:
         MO.Geometria(nv, 1.05 * su2_casuale(rng, inc.m))
