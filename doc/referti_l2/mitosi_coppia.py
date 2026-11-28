@@ -122,8 +122,9 @@ def estremita_lato(ii, jj, a, nodi, x, lato):
 def flip_lato(ii2, jj2, nodi, x_, y_, m_, z, s):
     """### N6 = (b6) ([M1333], Luca 13:33): `flip_array` per `phi` della nascita singola «per lato», SENZA medie. Sul grafo dopo la nascita
     *(`ii2`, `jj2`)* si toglie `x_ - y_` e si aggiunge `n -> m_` in coda. Il nodo del lato `s` *(`i` per (a), `j` per (a'))*: se sta nel lato girato
-    `{x_, y_}` si usa lui; altrimenti il nodo del lato girato che e' suo vicino *(dichiarato in carta)*. L'estremita' di `n` = `z[h(n -> t)]`, quella di
-    `m_` = `z[h(m_ -> t)]`, con `t` quel nodo."""
+    `{x_, y_}` si usa lui; altrimenti il nodo del lato girato che e' suo vicino *(dichiarato in carta)*. ### [M1353] (b6'), Luca 13:53: **l'arco girato
+    `n - m_` EREDITA L'ARCO TOLTO `t - u`** *(`u` l'altro capo)*: l'estremita' di `n` = `z[h(t -> u)]`, quella di `m_` = `z[h(u -> t)]`. *(La (b6) di
+    [M1333], `z[h(n -> t)]` e `z[h(m_ -> t)]`, fallisce CP-flip: `3291329b`.)*"""
     ii2, jj2 = np.asarray(ii2), np.asarray(jj2)
     n = nodi["n"]
     if s in (x_, y_):
@@ -138,6 +139,7 @@ def flip_lato(ii2, jj2, nodi, x_, y_, m_, z, s):
     keep[e] = False
     y = np.zeros((2 * m2,) + z.shape[1:], dtype=z.dtype)
     y[:2 * (m2 - 1)] = z[np.repeat(keep, 2)]
-    y[2 * (m2 - 1)] = z[MR.h_in(ii2, jj2, n, t)]
-    y[2 * (m2 - 1) + 1] = z[MR.h_in(ii2, jj2, m_, t)]
+    u = y_ if t == x_ else x_
+    y[2 * (m2 - 1)] = z[MR.h_in(ii2, jj2, t, u)]
+    y[2 * (m2 - 1) + 1] = z[MR.h_in(ii2, jj2, u, t)]
     return y

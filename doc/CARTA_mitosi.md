@@ -687,3 +687,10 @@
 - `psi` nel flip resta come in C-1 *(la media, poi `_fattore`)*: N5 e N6 cambiano SOLO `phi`.
 - **Il caso noto (CP-flip):** nel fresco ideale, dopo il nodo per lato e il flip con (b6), su tutti e quattro i lati e per (a) e (a'): l'arco girato ha `s = -1`, nessun arco del nato ha `|phi| < 1e-6`, e i triangoli del nato sono a pi.
 - **Il commit `8ea20903`** *(un merge del 24 novembre con le etichette «[M1330-A2] [M1333]» senza il giorno)* NON e' l'esecuzione di questo mandato: e' una collisione di etichette di un altro giorno.
+
+## N6 = (b6'): L'ARCO GIRATO EREDITA L'ARCO TOLTO *([M1353], DECISIONE DI LUCA 2026-11-28 `13:53`, dalla posta, guardiano `43f83b1a`; corregge «N6 = (b6)»; scritta PRIMA della correzione di `flip_lato`)* [[PROGETTO-MITOSI]]
+
+- Nel flip della nascita singola «per lato», **l'arco girato `n - m` eredita l'arco tolto `t - u`**: all'estremita' di `n` va quella di `t` sull'arco tolto, all'estremita' di `m` quella di `u`.
+- `t` e' il capo dal lato del nodo da cui il nato ha ereditato (N5), con la stessa regola di prima quando quel nodo non sta nel lato girato.
+- E' lo stesso principio di D1 per la coppia. La (b6) di [M1333] falliva CP-flip 8 su 8 *(`3291329b`)*.
+- I casi noti restano CP-flip e CP-flip-neg, ora con (b6').
