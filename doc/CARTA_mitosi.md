@@ -694,3 +694,31 @@
 - `t` e' il capo dal lato del nodo da cui il nato ha ereditato (N5), con la stessa regola di prima quando quel nodo non sta nel lato girato.
 - E' lo stesso principio di D1 per la coppia. La (b6) di [M1333] falliva CP-flip 8 su 8 *(`3291329b`)*.
 - I casi noti restano CP-flip e CP-flip-neg, ora con (b6').
+
+
+## CP0 E CP2: IL TICK, LA SCENA, LE LETTURE E LE SOGLIE *([M1058] punto 5, [M1226] D7, [M1233], [M1249], [M1333]; DECISIONI DI LUCA; scritta PRIMA degli script)* [[PROGETTO-MITOSI]]
+
+### CP0, i due tick sullo stesso stato
+- **La scena:** quella del triangolo, L 162 *(`TC.scena`)*, **senza materia**: `MT.vuoto_fresco(Z, t0)` *(come `eotvos_aggregati.semina_agg`)* e `psi = 0`, col campo `PO.campi(Z, rho_c, e)`.
+- **Il tick di C:** `tick_chi_v2(Z["z"], C.campo, P, Lp, X)` con `chi = pi = 0` all'inizio *(`P` dalla scena della coppia, `D.parametri`: costanti)*.
+- **Il tick del vuoto di [M0106]:** `MT.PBR.tick_GU(Z["z"], Z["s"], C.legge, C.e0, C.campo)` dentro `con_rampa(1.0)` *(`controllo_senza_bordo.corsa_senza_bordo().passo`, senza i conti)*.
+- **Il caso noto:** 10 tick per ognuno, dallo STESSO stato copiato. DEVE: `phi_h`, `psi_h`, `A`, `E` uguali AL BIT. **Se no** *(la lettera)*: si scrive dove e di quanto differiscono, e CP2 si fa col tick di [M0106].
+- **Che cosa mi aspetto:** che NON coincidano. `tick_chi_v2` fa la fase (a) *(`CT.fase_a`)* e la mezza spinta del campo, e `chi` evolve per la sua forza anche nel vuoto, se `c0` non e' 0. Lo scrivo prima.
+
+### CP2, il vuoto con UNA nascita forzata, 500 tick
+- **La scena:** quella di CP0, col campo convertito *(`corpo_fuso_mitosi.converti`)*. L'arco 39123 *(il centro)*.
+- **Le quattro corse corte** *(stessa scena, stesso tick, stesse soglie)*:
+  - **CP2-zero:** nessuna nascita *(il riferimento)*;
+  - **CP2-uno (a)** e **CP2-uno (a')**: il nodo singolo «per lato», SENZA flip *(`nas`: una nascita forzata col candidato senza lato)*;
+  - **CP2-due:** la coppia.
+- **Le letture, ogni 50 tick, per anello di 2 attorno al punto medio dell'arco** *(fino a r 20)*:
+  - **`rho_phi`** per nodo = `somma |phi|^2` sulle sue estremita'. **DEVE:** la media per anello si scosta da quella a `k 0` della stessa corsa di meno di `1e-9 k` *(la deriva del vuoto puro di [M0106], per tick)*;
+  - **`J_phi` radiale:** la fase per nodo `theta = arg somma conj(phi_0) phi` *(`phi_0` = lo stato subito dopo la nascita)*; su ogni arco `J = (rho_i + rho_j)/2 * wrap(theta_j - theta_i) / |vec|`, proiettata sul raggio dal punto medio. **DEVE:** `|media per anello| < 1e-6`;
+  - **il flusso:** `delta = pi - |Phi|` *(`flusso_nascite.delta_di`)* su tutte le placchette. **DEVE:** max `delta < 1e-9`;
+  - **la norma** di `phi` *(somma su tutte le estremita')*. **DEVE:** `|N(k) - N(0)| / N(0) < 1e-12`.
+- **IL VERDETTO DI H-2** *([M1233])*:
+  - CP2-uno e CP2-due passano: la coppia non e' necessaria all'invisibilita';
+  - passa solo CP2-due: la coppia e' la regola;
+  - non passa nessuna: FERMO, e si scrive dove.
+  - **(a) contro (a'):** se una passa e l'altra no, oppure le letture differiscono oltre le soglie, la regola a un nodo e' CHIRALE.
+- **CP2-zero deve passare le soglie**, altrimenti le soglie non sono quelle del vuoto: FERMO.
