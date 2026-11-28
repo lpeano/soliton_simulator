@@ -30085,3 +30085,15 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 **Le regole di H-2 sono ora tutte decise e provate a livello di array:** la coppia *(`coppia_noto`, 8/8)* e il nodo «per lato» con il suo flip *(`flip_lato_noto`, 9/9)*.
 
 **Il prossimo pezzo:** l'innesto nel motore *(la coppia a due nodi e il nodo «per lato» in `candidato`/`applica`)*, CP-cont, CP0, CP2 *(uno (a), uno (a'), due)*, poi C'', C' e C''' in coda.
+
+## [M1401] LETTA (DECISIONE DI LUCA 14:01): LA CONNESSIONE DI BERRY, B-0 (C'E' TESSITURA DI SPIN?), LETTURA A COSTO ZERO, NESSUNA ACCENSIONE; IN CODA DOPO [M1346] *(scritto alle 2026-11-28 14:02)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1401_M1401.md` *(guardiano `0e56e889`)*. Idempotenza: `git log --all --grep "[M1401"` trova SOLO la posta.
+
+**L'ordine, come le lettere lo fissano:**
+1. l'innesto nel motore della coppia e del nodo «per lato» *(il pezzo dopo; tutte le regole sono decise e provate sugli array: `coppia_noto` 8/8, `flip_lato_noto` 9/9)*, con CP-cont;
+2. CP0, CP2 *(uno (a), uno (a'), due)*;
+3. C'', C' e C''' in coda;
+4. mentre girano: [M1330] *(L-A, L-B, L-C2)*, [M1346] *(lo strato 0 geometrico)*, poi [M1401] *(B-0)*.
+
+**Una nota per B-0** *(da confermare quando lo si scrive)*: lo spinore per nodo come `spin()` degli schemi e' la somma sulle estremita' di `psi_h` *(`st["psi"]` per nodo e' tutto zero nella regola: lo asserisce `applica`)*, quindi `n` si calcola da `psi_h`. Lo dichiaro nella carta di B-0.
