@@ -30046,3 +30046,19 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **Idempotenza:** `git log --all --grep "[M1333"` trova la posta e il commit `8ea20903`. **Quel commit e' un merge del 24 novembre** con le etichette «[M1330-A2] [M1333]» senza il giorno: **una collisione di etichette di un altro giorno, NON l'esecuzione di questo mandato.**
 - **La carta:** «N6 = (b6)». Quando `s` non sta nel lato girato, si usa il nodo del lato che gli e' vicino *(per (a): `k` su `j - k`, `l` su `j - l`)*. `psi` nel flip resta come in C-1.
 - **Il codice:** `mitosi_coppia.flip_lato` *(nuova)* e `flip_lato_noto.py` *(CP-flip sugli 8 casi, e CP-flip-neg col `flip_array` di oggi)*.
+
+## [M1333] CP-flip FALLISCE 8 SU 8 CON LA MIA LETTURA DI (b6): s(n - m) = +1 E DUE TRIANGOLI A delta = pi. UNA SONDA DA' 8 SU 8 CON LA LETTURA (b6'), «n - m EREDITA L'ARCO TOLTO DAL LATO DI t». LA SCELTA DELLA LETTURA E' DI LUCA *(scritto alle 2026-11-28 13:39)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/flip_lato_noto_fallito.txt` *(`flip_lato_noto.py` e `mitosi_coppia.flip_lato` a `700c894d`; uscita 1, 1 DEVE su 9)*.
+- **CP-flip FALLISCE in tutti gli 8 casi** *((a) e (a'), i quattro lati)*: `s(n - m) = +1`, `|phi|` min 1 *(nessun buco)*, `delta` max 3.1 *(due triangoli NON a pi)*.
+- **CP-flip-neg PASSA** *(il `flip_array` di oggi fa buchi in 8 casi su 8)*.
+
+**Il perche', dal conto:** la mia lettura di (b6) mette all'estremita' di `n` la sua verso `t` e a quella di `m` la sua verso `t`. Siccome gli archi `n - t` e `m - t` hanno `s = -1`, viene `s(n, m) = f(t -> n) f(t -> m)`: il prodotto delle due estremita' di `t` verso `n` e verso `m`, che nel fresco sono UGUALI. **E' lo stesso inciampo della media, visto allo specchio.**
+
+**La lettura (b6')** *(una sonda fuori dal repo, sullo stesso fresco e gli stessi 8 casi)*: **l'arco girato `n - m` EREDITA L'ARCO TOLTO `t - u`** *(`u` l'altro nodo del lato girato)*. All'estremita' di `n` va quella di `t` sull'arco tolto, all'estremita' di `m` quella di `u`. **8 casi su 8:** `s(n - m) = -1`, `|phi|` min 1.0, `delta` max 4.4e-16. E' lo stesso principio di D1 per la coppia *(«l'arco `n1 - n2` eredita l'arco tolto»)*, e `t` resta «dal lato del nodo da cui il nato ha ereditato».
+
+**LA DOMANDA A LUCA:**
+- (b6) come l'ho letta *(le estremita' di `n` e `m` verso `t`)*: CP-flip fallisce;
+- (b6') *(`n - m` eredita l'arco tolto, `n` dal capo `t`, `m` dal capo `u`)*: CP-flip passa nella sonda.
+
+**FERMO su C'' e C'''** finche' Luca non sceglie. Non tocca la coppia *(nessun flip)* ne' CP2-uno *(una nascita senza flip)*.
