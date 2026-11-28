@@ -30062,3 +30062,14 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - (b6') *(`n - m` eredita l'arco tolto, `n` dal capo `t`, `m` dal capo `u`)*: CP-flip passa nella sonda.
 
 **FERMO su C'' e C'''** finche' Luca non sceglie. Non tocca la coppia *(nessun flip)* ne' CP2-uno *(una nascita senza flip)*.
+
+## [M1346] LETTA (DECISIONE DI LUCA 13:46): LA CONNESSIONE DI SPIN, STRATO 0 (CARTA, VERIFICHE A E B, connessione_spin.py ISOLATA, CS1-CS6, LA CARTA DELLO STRATO 1); NESSUN LANCIO. **ASPETTA LA SUA PRECONDIZIONE:** «DOPO CHE CP2 E LE TRE CORSE LUNGHE SONO IN CODA» *(scritto alle 2026-11-28 13:47)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1346_M1346.md` *(guardiano `7e6d1a2b`)*. Idempotenza: `git log --all --grep "[M1346"` trova SOLO la posta.
+
+**La precondizione della lettera non e' ancora vera:**
+- **CP2** *(uno (a), uno (a'), due)* aspetta l'inserimento nel motore della coppia e del nodo «per lato», e CP0. E' il prossimo pezzo, non bloccato da decisioni;
+- **C''** e **C'''** aspettano la scelta di Luca fra (b6) e (b6') *(`3291329b`)*; **C'** aspetta CP2.
+- [M1346] quindi resta in coda dietro di loro, come la lettera chiede. **L'ordine** *(la precedenza delle corse, scritta da Luca in [M1330] e [M1346])*: l'innesto nel motore, CP0, CP2, le tre corse in coda, poi [M1330] L-A/L-B/L-C2 e [M1346] strato 0 mentre le corse girano.
+
+**Una nota per lo strato 0** *(gia' letta, da confermare in S0-2)*: `scrivi_U` scrive solo la diagonale *(L-C1, `0027dc9d`)*, e il candidato costruisce `U3` con la sola diagonale. Con `R` acceso anche le NASCITE dovranno scrivere `U = e^{ieA} R` sugli archi nuovi, e oggi non lo fanno: e' un punto della carta dello strato 1.
