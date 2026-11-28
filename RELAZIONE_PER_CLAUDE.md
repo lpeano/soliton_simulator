@@ -30512,3 +30512,39 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
   - **Errore mio di disegno del controllo:** il segno sbagliato «su un verso» si vede solo su un arco percorso al contrario CON omega diverso da 0.
   - **La cura che propongo** *(un commit a se', dopo il via)*: il segno sbagliato su TUTTI e due i versi oppure, dentro la definizione della posta, sul verso che porta l'omega. In alternativa lo stesso CS6 in una gauge ruotata *(CS4)*, dove anche gli archi inversi portano omega.
 - **Il mio seguito** *(`L-DOPO-STOP`: si lavora la coda)*: S0-5 e' solo carta e non dipende da CS6, e [M1401] B-0 e' indipendente. Li faccio. **La cura di CS6 aspetta Luca.**
+
+### [M1401] (28/11, 2026-11-28 22:32) B-0, LA CONNESSIONE DI BERRY: NEI CORPI SENZA NASCITE LA TESSITURA NON C'E' (|Omega| 1e-5 - 3e-4 sr ENTRO R); IN C A 18000 C'E' DAPPERTUTTO (0.71 sr): LE NASCITE RIMESCOLANO LO SPIN. [M1330], [M1346], [M1401] FATTE: FERMO [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(le corse lette)*: chi dinamico, U(1), lapse, F0; le nascite in C; spento: niente. Nessun tick; la connessione NON si accende.
+
+`m1401_berry_B0.py` *(`f573d4d3`; il task history `8459b817`)*, uscita 0, **6 DEVE su 6**; `doc/referti_l2/m1401_berry_B0.txt`.
+- **I casi noti:** (B1) W = 2 al bit; (B2) |Omega| = pi/2, W = sqrt 2, Van Oosterom pi/2; (B3) il verso opposto cambia il segno di Omega e non W; (B4) la rotazione globale entro 5e-13; (B4-bis) W e Van Oosterom entro 4.2e-13; (B5, DEVE FALLIRE) l'asse quasi antipodale cambia di 1.49 col rumore, w 1.4e-8.
+- **La definizione dichiarata:** il Bloch del nodo viene da `S = sum psi_h`. «`spin()` negli schemi» non esiste nel codice di oggi *(il task history)*. Nessun nodo escluso in nessuno stato; nessun arco antipodale.
+
+| lo stato | R | |Omega| entro R: mediana *(sr)* | p90 | W < 1.9 entro R | archi w < 0.1 | p entro R | la frase |
+|---|---|---|---|---|---|---|---|
+| S1 a 18000 | 9.36 | 1.21e-4 | 2.67e-3 | 0.000 | 0.062 | 0.947 | NON C'E' |
+| S1 a 54000 | 12.37 | 3.37e-4 | 4.34e-3 | 0.000 | 0.050 | 0.943 | NON C'E' |
+| 2M *(giro 3r, 6000)* | 5.62 | 1.10e-5 | 4.08e-5 | 0.000 | 0.033 | 0.946 | NON C'E' |
+| **C a 18000** *(963 nascite)* | 26.69 | **0.709** | 3.57 | 0.530 | 0.005 | **0.704** | **C'E'** |
+| M *(accoppiato, giro 3, 6000)* | 6.10 | 6.24e-6 | 2.13e-5 | 0.000 | 0.036 | 0.942 | NON C'E' |
+
+- **Per anello** *(la mediana di |Omega| per anello di 4)*: nei corpi senza nascite |Omega| cresce verso fuori. In S1 a 18000: 1.1e-5 al centro, 3.8e-3 a r 16-20, 0.16-0.23 oltre r 32. Nel 2M e in M sale a 0.1-0.4 gia' oltre r 16. **La tessitura c'e' nelle CODE, non nei corpi.**
+  - **Un limite, dichiarato:** nelle code l'ampiezza e' piccola, e non ho letto |S|^2 per anello. La tessitura lontana puo' essere rumore di piccole ampiezze. Si chiuderebbe con |S|^2 per anello accanto a |Omega|.
+- **In C** |Omega| e' alto a ogni raggio *(0.5-1.15 per anello)* e la polarizzazione scende a 0.70. Il corpo con le nascite ha la direzione dello spin rimescolata. La materia prima per una connessione di Berry c'e' DOVE NASCE spazio, non nei corpi fermi.
+- **Le previsioni del guardiano:**
+  - «nel corpo fuso c'e' tessitura, la mediana entro R sopra 0.1 sr: 55%» **NO** *(1.2e-4 e 3.4e-4)*;
+  - «nel punto fisso M sotto 0.02 sr: 60%» **SI'** *(6.2e-6)*;
+  - «gli archi con w < 0.1 nel corpo fuso sotto il 20%: 60%» **SI'** *(6.2% e 5.0%)*.
+- **La voce 24 della CODA** *(«la connessione di Berry: lo strato 1 di U», con l'esito di B-0)* e' del guardiano, sul ramo `guardiano`, dove CC non scrive: l'esito e' questo paragrafo. **Nessun mandato di accensione:** e' una decisione di Luca a serie chiusa, dopo lo strato 0 geometrico *(che e' FERMO su CS6)*.
+
+**IL BILANCIO DELLA FILA** *(l'ordine di `05415ca5`)*:
+- **[M1330]:** L-A FERMO *(il caso noto: con gli stati ogni 250 gamma non si misura)*; L-B1 fatta col difetto del vuoto lontano; L-B2 FERMO *(lo strumento non separa rumore e deriva)*; L-C2 fatta.
+- **[M1346]:** S0-1, S0-2, S0-3, S0-5 fatte; **S0-4 FERMO su CS6** *(il controllo negativo non distingue nella gauge dal versore)*.
+- **[M1401]:** B-0 fatta.
+
+**LE DECISIONI CHE ASPETTANO LUCA:**
+1. L-A: una corsa con R a ogni tick, oppure chiusa come non misurabile a costo zero;
+2. L-B2: il predittore t *(media su barra)* come cura;
+3. CS6: il segno sbagliato sul verso che porta omega, o in una gauge ruotata;
+4. il criterio di assestamento sull'inviluppo *(dalle 18:47)*.
