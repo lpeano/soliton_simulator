@@ -779,3 +779,24 @@
   - S0-3: `geo.n` intrinseca = posizioni sul regolare entro 1e-15: 85%; sul cresciuto diversa *(il piano e la geometria intrinseca si separano)*: 95%;
   - CS3 (a)-(c) passano al primo giro: 60%; **il CS3 letterale su tutti i nodi di 18000 FALLISCE** *(per il conto)*: 95%;
   - CS2: gli archi con R != I a 18000 sono fra il 5% e il 10%: 40%, perche' 1269 nodi di grado diverso da 6 per circa 6 archi fanno circa il 9-10% di 81621 archi *(una stima)*.
+
+## LA CONNESSIONE DI SPIN, LA CARTA DELLO STRATO 1 *([M1346] S0-5; SOLO CARTA: nessun codice di corsa, nessun lancio; parte solo a serie chiusa, col via di Luca e dopo la cura di CS6)* [[PROGETTO-MITOSI]]
+
+- **La riga della corsa** *(par.15)*: «FISICA ACCESA: chi dinamico, U(1), lapse, F0, nascite si', **la connessione di spin R**; spento: niente». **R e' un pezzo nuovo e si accende da solo:** una corsa con R contro la stessa senza, dallo stesso stato, con tutto il resto uguale al bit.
+- **PRIMA di accendere** *(le trappole trovate nello strato 0)*:
+  1. **`_u1_prototipo.scrivi_U` e `mitosi_regola_v2.candidato` scrivono `U = u I` e cancellerebbero R** *(S0-2)*: vanno cambiati in modo che scrivano `u R`, con un collaudo che lo dimostra *(sul regolare, al bit identico a oggi)*;
+  2. **`geo.n` va reso intrinseco** *(`(cos, sin, 0)` di `2 pi k / g` dal riferimento)*: sul regolare e' identico al bit *(S0-3: 3.3e-16)*, sul cresciuto no *(99 percentile 48 gradi)*. Con `geo.n` planare la moneta e il trasporto ruoterebbero lo spin in due riferimenti diversi. **E' una seconda accensione, e va separata:** prima `geo.n` intrinseco da solo, poi R;
+  3. **la cura di CS6** *(il controllo negativo che oggi non distingue)*;
+  4. **R a ogni nascita:** le nascite cambiano i gradi, quindi R va ricalcolata sugli archi della stella dei nodi toccati *(n, i, j, k, l, m e i loro vicini)*. Il costo e' locale, e serve un collaudo che la ricalcolata locale sia uguale alla ricalcolata intera.
+- **LE TRE CORSE** *(della posta; le previsioni mie, prima)*:
+  - **(i) C ripetuta da 11500 con R accesa, contro C.** Prima della prima nascita *(11588)* R = I, quindi la corsa e' C AL BIT: e' il caso noto della corsa, come K-R'. Dopo, R != I sul 6% degli archi attorno ai nati.
+    - **Le letture:** R(k), i lobi, il ritmo, le nascite contro l'asse y, C4.
+    - **Le previsioni:** la sequenza delle nascite si separa da C entro poche centinaia di tick: 85%. Il verdetto C4 resta «FA SPAZIO MA NON SI RAFFREDDA»: 70%.
+  - **(ii) Il vuoto con una coppia forzata e R accesa** *(CP2 con la connessione)*.
+    - **La mia previsione e' che NON MISURI NIENTE:** il vuoto phi non usa U *(lo spostamento scalare e' una permutazione)* e nel vuoto psi = 0, quindi R non ha su cosa agire. **CP2 con R = CP2 senza, AL BIT: 95%.**
+    - Se e' cosi', (ii) e' un caso noto, non una misura: «R non tocca il vuoto».
+  - **(iii) Il caso noto dinamico:** un pacchetto di psi che gira attorno a un nodo di grado 5 ISOLATO torna con lo spin ruotato di 60 gradi rispetto a uno che gira attorno a un grado 6.
+    - **Serve un difetto isolato:** sul toro la somma dei deficit e' 0, quindi un 5 vuole un 7 lontano *(una coppia 5-7 separata)*.
+    - **La lettura:** la fase relativa delle due componenti di psi, `arg(psi_0 / psi_1)`, prima e dopo il giro.
+    - **La previsione:** 60 gradi entro la larghezza del pacchetto: 60%. La moneta mescola le componenti a ogni tick, e la rotazione pura si legge solo se il giro e' adiabatico.
+- **Che cosa NON dira' lo strato 1** *(il piano 2D/3D, sez. A)*: in 2D R ruota solo attorno a sigma_z, cioe' e' abeliana. La piena SU(2) delle rotazioni dello spazio c'e' solo in 3D: lo strato 1 in 2D misura il caso abeliano.
