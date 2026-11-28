@@ -1,0 +1,14 @@
+======================================================================================================================================
+[M1333] N6 = (b6): CP-flip sul vuoto fresco (l'arco 39123); nessun tick
+======================================================================================================================================
+  DEVE: (CP-flip) (a) il lato girato 13041 - 13204 (m 13042): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 0.0e+00
+  DEVE: (CP-flip) (a) il lato girato 13203 - 13204 (m 13366): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 4.4e-16
+  DEVE: (CP-flip) (a) il lato girato 13203 - 13040 (m 13202): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 0.0e+00
+  DEVE: (CP-flip) (a) il lato girato 13041 - 13040 (m 12878): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 0.0e+00
+  DEVE: (CP-flip) (a') il lato girato 13041 - 13204 (m 13042): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 4.4e-16
+  DEVE: (CP-flip) (a') il lato girato 13203 - 13204 (m 13366): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 4.4e-16
+  DEVE: (CP-flip) (a') il lato girato 13203 - 13040 (m 13202): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 4.4e-16
+  DEVE: (CP-flip) (a') il lato girato 13041 - 13040 (m 12878): s(n - m) = -1, nessun buco sul nato, i 5 triangoli a pi PASSA s -1; |phi| min 1.000e+00; delta max 4.4e-16
+  DEVE: (CP-flip-neg) DEVE FALLIRE: col flip_array di oggi (la media) l'arco n - m ha buchi                      PASSA 8 casi su 8
+### 9 DEVE: 9 PASSANO, 0 FALLISCONO []
+======================================================================================================================================

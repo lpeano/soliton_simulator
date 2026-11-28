@@ -30073,3 +30073,15 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - [M1346] quindi resta in coda dietro di loro, come la lettera chiede. **L'ordine** *(la precedenza delle corse, scritta da Luca in [M1330] e [M1346])*: l'innesto nel motore, CP0, CP2, le tre corse in coda, poi [M1330] L-A/L-B/L-C2 e [M1346] strato 0 mentre le corse girano.
 
 **Una nota per lo strato 0** *(gia' letta, da confermare in S0-2)*: `scrivi_U` scrive solo la diagonale *(L-C1, `0027dc9d`)*, e il candidato costruisce `U3` con la sola diagonale. Con `R` acceso anche le NASCITE dovranno scrivere `U = e^{ieA} R` sugli archi nuovi, e oggi non lo fanno: e' un punto della carta dello strato 1.
+
+## [M1353] LETTA E FATTA (DECISIONE DI LUCA 13:53): N6 = (b6'); flip_lato CORRETTA; CP-flip 9 SU 9 *(scritto alle 2026-11-28 14:00)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1353_M1353.md` *(guardiano `43f83b1a`)*; idempotenza verificata.
+- **La correzione** e' in `fe5b51c0`: l'arco girato `n - m` eredita l'arco tolto `t - u`.
+- **Il referto** `doc/referti_l2/flip_lato_noto.txt` *(uscita 0)*:
+  - **CP-flip passa in 8 casi su 8**, (a) e (a') sui quattro lati: `s(n - m) = -1`, `|phi|` min 1.000, `delta` max 4.4e-16;
+  - **CP-flip-neg** *(il `flip_array` di oggi)* fa buchi in 8 casi su 8, quindi fallisce come deve.
+
+**Le regole di H-2 sono ora tutte decise e provate a livello di array:** la coppia *(`coppia_noto`, 8/8)* e il nodo «per lato» con il suo flip *(`flip_lato_noto`, 9/9)*.
+
+**Il prossimo pezzo:** l'innesto nel motore *(la coppia a due nodi e il nodo «per lato» in `candidato`/`applica`)*, CP-cont, CP0, CP2 *(uno (a), uno (a'), due)*, poi C'', C' e C''' in coda.
