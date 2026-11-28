@@ -722,3 +722,19 @@
   - non passa nessuna: FERMO, e si scrive dove.
   - **(a) contro (a'):** se una passa e l'altra no, oppure le letture differiscono oltre le soglie, la regola a un nodo e' CHIRALE.
 - **CP2-zero deve passare le soglie**, altrimenti le soglie non sono quelle del vuoto: FERMO.
+
+## CP2-chi: L'INVISIBILITA' CON TUTTA LA FISICA, DAL VUOTO ALL'EQUILIBRIO DI chi *([M1506], DECISIONE DI LUCA 2026-11-28 `15:06`, dalla posta, guardiano `f6af2cf0`; scritta PRIMA dello script)* [[PROGETTO-MITOSI]]
+
+- **Le quattro CP2 di `tick_GU`** *(chiuse, `ded5dd03`)* **si leggono come «invisibile a phi e ad A»:** NON lo sono *(il verdetto parziale)*. **Il verdetto di H-2 si da' con CP2 E CP2-chi.**
+- **Il tick:** quello di C *(`tick_chi_v2`: `chi` e `pi` dinamici, il campo U(1), nessuna materia)*, dentro i contesti di `ciclo`. La scena e le nascite forzate sono quelle di CP2 *(`cp2_vuoto`: il residuo assoluto di D2 per il candidato)*.
+- **`chi_eq`:** dalla forza di `chi_tick.forza`, `F = c2 Lp(chi) - m2 chi + kappa N (s Q - e0 rho) - c0` con `N = exp(-kappa chi)`. Con `chi` uniforme e `rho = 0` il Laplaciano e' 0, e `chi_eq` e' la radice di `<F(chi 1)> = 0` *(la media sui nodi; `Q` dal vuoto fresco con `cs = s N(chi)`; `scipy.optimize.brentq`)*. Si stampano il numero, `max |F|` alla radice *(Q uniforme?)* e il termine `-c0/m2` *(senza Q)*.
+- **(K-eq)** da `chi = chi_eq`, `pi = 0`: 100 tick senza nascita, DEVE `max |Delta chi| < 1e-9`. **Se no:** si rilassa a blocchi di 100 tick *(fino a 2000)* finche' un blocco ha `max |Delta chi| < 1e-9`, e si dichiara quanti tick. Lo stato rilassato e' la partenza di tutte e quattro le corse.
+- **Le quattro corse** *(500 tick, letture ogni 50, gli anelli di CP2)*: zero, (a), (a'), due. Le letture sono quelle di CP2 *(`rho_phi`, `J_phi`, `delta`, la norma)* piu':
+  - **l'ammaccatura** `|chi - chi_eq|` media per anello;
+  - **`|pi|`** medio per anello.
+- **Le soglie:**
+  - quelle di CP2 per `phi`;
+  - **l'ammaccatura** per anello non oltre 2 volte la deriva residua di «zero» allo stesso tick e nello stesso anello;
+  - **`|pi|`** per anello sotto `1e-9`.
+- **Se CP2 e CP2-chi divergono** *(invisibile a phi ma non a chi, o viceversa)*: si scrive «la nascita lascia un'impronta gravitazionale», e quanta.
+- **L'ordine:** la lettera vuole CP2-chi in coda DOPO le tre lunghe. Le tre lunghe sono FERME *(`ded5dd03`: CP2 non passa e la scelta e' di Luca)*, quindi **CP2-chi va in coda ora:** non scavalca nessuna corsa in moto. Le tre lunghe NON le lancio al posto di Luca.

@@ -30191,3 +30191,13 @@ Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M144
 - «CP2-uno passa: 45%» -> NO;
 - «nessuna: 35%» -> **SI'**;
 - «se fallisce, su J radiale: 30%» -> SI', ma fallisce anche su rho e su delta.
+
+## [M1506] LETTA (DECISIONE DI LUCA 15:06): CP2-chi. LA CARTA E LO SCRIPT; IL VERDETTO DI H-2 SI DA' CON CP2 E CP2-chi; LE TRE LUNGHE RESTANO FERME, CP2-chi VA IN CODA ORA *(scritto alle 2026-11-28 15:09)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1506_M1506.md` *(guardiano `f6af2cf0`)*; idempotenza verificata. **La lettera e' scritta mentre CP2 girava:** tratta le quattro CP2 come «in corso», e le lunghe come gia' in moto.
+
+**Che cosa ne faccio:**
+- **CP2** *(chiuse, `ded5dd03`)* e' il verdetto parziale «NON invisibile a phi e ad A». **Il verdetto di H-2 aspetta CP2-chi.**
+- **Le tre lunghe restano FERME:** in [M1233] si fermano se nessuna passa CP2, e [M1506] non dice di lanciarle; non decido al posto di Luca.
+- **CP2-chi va in coda ORA:** la lettera la vuole «dopo le tre lunghe», ma le lunghe non sono in moto, quindi non le scavalca.
+- **La carta e' «CP2-chi»;** lo script e' `cp2_chi.py` *(noto: `chi_eq` con `brentq` e K-eq col rilassamento dichiarato; corsa per i quattro modi; lettura)*.
