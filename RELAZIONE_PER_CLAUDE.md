@@ -30395,3 +30395,26 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **Le norme:** C e S1 1.9900238506e6 a ogni k.
 - **Che cosa servirebbe:** R a ogni tick *(o almeno sotto il periodo)*. Gli stati non ce l'hanno, e la serie delle corse ha i centri dei due lobi, non R. **Ricavarlo vuol dire una corsa nuova**, che [M1330] esclude *(«nessuna corsa nuova»)*. **La scelta e' di Luca:** una ripresa di C da uno stato salvato con R a ogni tick, oppure L-A chiusa come «non misurabile a costo zero».
 - **La previsione del guardiano** *(«gamma fra 1 e 3 con barra sotto 0.5: 50%»)*: **NON VALUTABILE.**
+
+### [M1330] (28/11, 2026-11-28 21:37) L-B: (B1) IL CALDO FA CRESCERE THETA PIU' PIANO DEL FREDDO (0.62 AL CENTRO, 0.98 LONTANO), E IL VUOTO LONTANO NON E' UGUALE (2% A 6 SIGMA); (B2) IL CASO NOTO «SOLO RUMORE» FALLISCE: FERMO SU B2 [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(le corse lette, S1 e S2)*: chi dinamico, U(1), lapse, F0; nascite spente; spento: niente. Nessun tick.
+
+`m1330_LB_calore.py` *(5afc17ae)*, uscita 1, 3 DEVE su 5; `doc/referti_l2/m1330_LB_calore.txt`.
+
+**(B1)** S1 caldo *(d1T, 52 stati da 18250 a 31000, R 9.32)* contro S2 freddo *(giro_3r, 25 stati da 0 a 6000, R 4.68)*. **Stessa norma**, 1.9900238506e6. Il caso noto dello strumento PASSA *(il rapporto 2 al bit su 24 anelli)*.
+- **Il rapporto caldo/freddo della mediana di |DTheta|/250 e' SOTTO 1 dappertutto:** 0.62 +- 0.03 in [0, 4), 0.78 in [8, 12), 0.89 in [20, 24), poi 0.98 da r 36 a 80.
+- **Nel caldo Theta cresce PIU' PIANO, non piu' in fretta.** Il p90 ha lo stesso andamento.
+- **Il caso noto «il vuoto lontano a 1 entro 2 sigma» FALLISCE:** fra r 28 e 64 il rapporto e' 0.958-0.984, con errori 0.003-0.008, cioe' a 5-14 sigma. Il vuoto lontano NON e' uguale nel caldo e nel freddo: c'e' un 2% di differenza che arriva fino a r 64.
+- **Il task history lo scriveva come difetto dichiarato, non FERMO:** e' una scoperta, non uno strumento rotto. Il rapporto vicino al corpo si legge con questo difetto.
+- **Un limite che dichiaro:** il confronto e' allo stesso RAGGIO, ma i due corpi hanno R diversi *(9.3 contro 4.7)*. Il freddo e' piu' compatto, e il suo gradiente di lapse piu' ripido potrebbe da solo dare un Theta piu' rapido vicino al centro. A raggio scalato su R il confronto direbbe un'altra cosa: non l'ho fatto, perche' non era nella carta.
+
+**(B2)** Il bersaglio torna: **1596 archi** con |Theta(18000)| > 2 pi. Theta(6250): massimo 2.75, nessun arco gia' sopra 2 pi.
+- **I casi noti:** «solo deriva» PASSA *(AUC media 1.000, fluttuante 0.505)*. **«Solo rumore» FALLISCE:** fluttuante 0.925, media 0.908, la differenza 0.017 contro la soglia 0.10.
+- **Il perche' era scritto prima:** la media stimata su n incrementi vale circa sigma/sqrt(n), quindi segue anche lei sigma. **Lo strumento NON separa una passeggiata a caso da una deriva.** FERMO su B2.
+- **I numeri di S1 si stampano ma NON valgono:** predittiva, AUC media 0.999, fluttuante 0.990; Spearman 0.992 contro 0.733.
+- **Una cura possibile, da decidere, non fatta:** un predittore che separi davvero, per esempio la media divisa per la sua barra *(t = mean sqrt(n) / std)*, che in una passeggiata a caso NON cresce con sigma. Decide Luca: la soglia del caso noto cambierebbe dopo un fallimento, quindi la scelta non e' mia.
+
+**Le previsioni del guardiano:**
+- L-B1 «nel caldo Theta cresce piu' di 3 volte che nel freddo entro 2R: 60%»: **NO**, al centro il caldo e' 0.62 del freddo;
+- L-B2 «la fluttuante predice meglio della media: 55%»: **NON VALUTABILE** *(il caso noto e' fallito)*.
