@@ -30097,3 +30097,22 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 4. mentre girano: [M1330] *(L-A, L-B, L-C2)*, [M1346] *(lo strato 0 geometrico)*, poi [M1401] *(B-0)*.
 
 **Una nota per B-0** *(da confermare quando lo si scrive)*: lo spinore per nodo come `spin()` degli schemi e' la somma sulle estremita' di `psi_h` *(`st["psi"]` per nodo e' tutto zero nella regola: lo asserisce `applica`)*, quindi `n` si calcola da `psi_h`. Lo dichiaro nella carta di B-0.
+
+## H2-2, L'INNESTO NEL MOTORE: 9 SU 9. LA COPPIA ENTRA NEL MOTORE COME IL CANDIDATO (P9 = 0), F3, n + 2 E m + 6, chi A 1/3 E 2/3 AL BIT, Theta 0, LA NORMA, H + E_persa, IL CAMMINO DI A AL BIT, UN TICK DOPO; IL NODO «PER LATO» E IL NATO VUOTO ANCHE *(scritto alle 2026-11-28 14:22)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/innesto_noto.txt` *(`innesto_noto.py` e `nascita_coppia.py` a `02c9666d`; uscita 0)*. Su `M0026/C/stato_016250`, dentro i contesti di `ciclo`, sull'arco 49349 *(16787 - 16949, `|Theta|` 6.2794)*.
+
+**CP-cont, la coppia:**
+- **P9 = 0.0**, cioe' `H` riletto dal motore = `H` del candidato; F3 passa;
+- `n` da 26846 a 26848, `m` da 80538 a 80544;
+- `chi` dei nati -108.855234 e -108.146421, a 1/3 e 2/3 AL BIT; `Theta = 0` sui sette;
+- la norma di `psi` cambia di 0.0;
+- **DH = -3.1755**, con `H + E_persa` = +1.0599117331e+05 prima e dopo;
+- **il cammino di `A` = `A(i -> j)` AL BIT** *(-330.94639985134)*;
+- un tick dopo gira, col residuo 6.9e-16.
+
+**CP-lato (a)** *(R3, `regola_lato`)*: P9 0.0; il lato scelto e' 1; **la fase del nato su `n - k`, `n - l` = quella di `i` verso `k`, `l`** *(lo scarto massimo e' 4.6e-17, nessuna media)*. DH = +1.8987.
+
+**CP-vuoto** *(il nato vuoto)*: `psi` = 0 su tutte le estremita' del nato; P9 0.0; DH = -11.337.
+
+**Il pezzo dopo:** CP0, poi CP2 *(la carta e' `5be8aff9`)*.

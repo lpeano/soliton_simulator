@@ -1,0 +1,20 @@
+======================================================================================================================================
+[M1226]/[M1249]/[M1353] H-2: I CASI NOTI DELL'INNESTO NEL MOTORE (da E:\soliton_simulator\controllo\M0026\C\stato_016250.npz)
+======================================================================================================================================
+  la coppia sull'arco 49349 (16787 - 16949), |Theta| 6.2794; n 26846, m 80538; H +8.0205288409e+04
+    [coppia 603] k 16250, l'arco 49349 (forzata (CP-cont)): n1 26846, n2 26847 a r 13.26; chi -108.8552 -108.1464; DH -3.1755e+00 (H_chi +1.4336e+00); P9 0.0e+00; |Ec| 2.052e-01; la norma +0.0e+00; E_persa +2.578906e+04 (1.8 s)
+  DEVE: (CP-cont) P9 entro 1e-12 e F3 (dentro nasci); n + 2 nodi, m + 6 archi; chi, pi, theta seguono il grafo   PASSA P9 0.0e+00; n 26846 -> 26848, m 80538 -> 80544
+  DEVE: (CP-cont) chi e pi dei nati a 1/3 e 2/3 lungo i - j AL BIT (D3)                                          PASSA chi -108.855234 -108.146421
+  DEVE: (CP-cont) Theta = 0 sui sette archi nuovi (D4)                                                           PASSA [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  DEVE: (CP-cont) la norma di psi invariata entro 1e-12 relativo (_fattore sulla stella)                         PASSA 0.00e+00
+  DEVE: (CP-cont) H + E_persa invariato entro 1e-9 relativo (la contabilita' D6)                                 PASSA DH -3.175470e+00; H + E_persa +1.0599117331e+05 -> +1.0599117331e+05
+  DEVE: (CP-cont) il cammino di A i -> n1 -> n2 -> j = A(i -> j) di prima AL BIT (N1; poi Gauss tocca E, non A)  PASSA np.float64(-330.94639985134) contro np.float64(-330.94639985134)
+  DEVE: (CP-cont) un tick dopo la coppia gira e C.residuo() e' finito                                            PASSA residuo 6.92245431655284e-16
+--------------------------------------------------------------------------------------------------------------------------------------
+    [nascita 603] k 16250, l'arco 49349 (forzata (CP-lato)): n 26846 a r 13.26; chi_n -108.5008; DH +1.8987e+00 (H_chi +9.3123e-01); P9 0.0e+00; |Ec| 3.253e-01; E_persa +2.578399e+04 (11.8 s)
+  DEVE: (CP-lato) (a): P9 (dentro nasci); la fase del nato su n - k, n - l = quella di i verso k, l, entro 1e-12 (nessuna media) PASSA P9 0.0e+00; il lato 1; gli archi controllati 2, scarto max 4.6e-17
+--------------------------------------------------------------------------------------------------------------------------------------
+    [nascita 603] k 16250, l'arco 49349 (forzata (CP-lato)): n 26846 a r 13.26; chi_n -108.5008; DH -1.1337e+01 (H_chi +1.0194e+00); P9 0.0e+00; |Ec| 3.317e-01; E_persa +2.579722e+04 (10.7 s)
+  DEVE: (CP-vuoto) il nato vuoto: psi = 0 su tutte le estremita' del nato; P9 (dentro nasci)                     PASSA max |psi| 0.0e+00; P9 0.0e+00
+### 9 DEVE: 9 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
