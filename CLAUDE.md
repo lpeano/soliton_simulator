@@ -365,3 +365,11 @@ I video e gli stati che si passano al guardiano o a Luca vanno sulla release **`
 non tracciati e il `.gitignore` restano. Il nome del file porta l'etichetta davanti (`M0026_C_...`); gli aggiornamenti: stesso nome, `--clobber`.
 
 > **IL DETTAGLIO:** **`doc/REGOLE/par14.md`**.
+
+## 15. LA FISICA ACCESA *(Luca, [M1638] 2026-11-28 16:38)*
+
+Ogni pezzo di fisica che Luca dichiara «aggiunto» RIMANE (oggi: chi dinamico, U(1), lapse, F0, nascite dove decise, toro, g_e = 0): **nessun pezzo si spegne
+per far quadrare una soglia** -- se un test non e' misurabile si cambia il punto di partenza o la misura, mai la fisica, e la scelta va a Luca. Ogni
+mandato con una corsa porta la riga «FISICA ACCESA: ...; spento: ...», e ogni carta o script dichiara in testa il tick e i pezzi accesi: una differenza e' FERMO.
+
+> **IL DETTAGLIO:** **`doc/REGOLE/par15.md`**.

@@ -30257,3 +30257,15 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 - «se una sola, il singolo: 60%» -> non applicabile *(tutte e due)*.
 
 **Un difetto mio di stampa:** il rapporto «ammaccatura / zero» esce 1e297 dove la deriva della zero e' 0 esatto *(la divisione per 1e-300)*. Il criterio *(ammaccatura <= 2 x zero)* e' calcolato giusto; i valori assoluti stanno nel referto.
+
+## [M1638] FATTO (DECISIONE DI LUCA 16:38): IL PARAGRAFO 15 «LA FISICA ACCESA» IN CLAUDE.md, COL DETTAGLIO IN doc/REGOLE/par15.md; LA RIGA «FISICA ACCESA» PER LE CORSE IN MOTO E IN CODA *(scritto alle 2026-11-28 16:41)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1638_M1638.md` *(guardiano `f42b2f54`, dopo l'errore n.270 `6535ec89`)*; idempotenza verificata.
+- **CLAUDE.md** passa da 367 a 375 righe; il paragrafo 15 ha tre righe, e il dettaglio e' in `doc/REGOLE/par15.md`.
+- **`_struttura_regole.py`:** i rimandi PASSANO; la conservazione fallisce per la causa di prima *(il punto 1 ribattezzato il 2026-10-28)*; il titolo 15 risulta fra le aggiunte.
+
+**LA RIGA, per le corse in moto e in coda** *(la regola, punto 3)*:
+- **le lunghe** `M1513_C_nodo_lato`, `_coppia`, `_vuoto`: FISICA ACCESA: chi dinamico *(`tick_chi_v2`)*, U(1), lapse, F0, nascite SI' *(per decisione: R3 e la regola della corsa)*, toro, `g_e = 0`; spento: niente;
+- **CP2 a 5000** `M1513_CP2lungo_*`: FISICA ACCESA: U(1), il lapse *(la legge `rho_c`)*, nascite NO *(una forzata a k 0)*; **spento: chi** *(il tick e' `tick_GU`)*. **La decisione che lo autorizza:** [M1513] punto 2, Luca 15:13 *(«stessa scena, stesso tick_GU»)*, che segue la clausola di [M1226] D7 su CP0 *(l'errore n.270 del guardiano)*;
+- **CP2-chi a 5000** `M1513_CP2chi5000_*` *(in coda)*: FISICA ACCESA: chi dinamico, U(1), lapse, nascite NO *(una forzata)*; spento: niente.
+- **Le corse in moto NON si toccano** *(la lettera)*.
