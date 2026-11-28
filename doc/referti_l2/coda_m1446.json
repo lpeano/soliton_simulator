@@ -3139,6 +3139,36 @@
     "due"
    ],
    "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2 a 5000 tick, la coppia; K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_CP2chi5000_zero",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa_lunga",
+    "zero"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2-chi a 5000 tick, zero (il criterio di assestamento); in M1226/CP2chi5000_zero; alle 15:59:47 impegnabile 26.32 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_CP2chi5000_a",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa_lunga",
+    "a"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2-chi a 5000 tick, a (il criterio di assestamento); in M1226/CP2chi5000_a; alle 15:59:47 impegnabile 26.32 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_CP2chi5000_due",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_chi.py",
+    "corsa_lunga",
+    "due"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2-chi a 5000 tick, due (il criterio di assestamento); in M1226/CP2chi5000_due; alle 15:59:47 impegnabile 26.32 GB liberi su 49.47 (soglia 8)"
   }
  ]
 }

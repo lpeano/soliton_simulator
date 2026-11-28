@@ -131,9 +131,13 @@ def noto():
     return 0 if not fall else 1
 
 
-def corsa(modo):
+def corsa(modo, lunga=False):
+    """### `lunga` ([M1513], la carta «DOPO CP2»): 5000 tick, letture ogni 250, in `CP2chi5000_<modo>`."""
+    global N_TICK, OGNI
+    if lunga:
+        N_TICK, OGNI = 5000, 250
     avvia()
-    d_out = os.path.join(D_OUT + "_" + modo)
+    d_out = os.path.join((D_OUT + "5000" if lunga else D_OUT) + "_" + modo)
     os.makedirs(d_out, exist_ok=True)
     f_out = os.path.join(d_out, "letture.json")
     assert not os.path.exists(f_out), "%s c'e' gia'" % f_out
@@ -192,12 +196,49 @@ def lettura():
     return 0 if not fall else 1
 
 
+def lettura_lunga():
+    """### [M1513] (alfa) sulle CP2-chi a 5000 tick: le pendenze di `q1` rho, `q2` J, `q3` delta, `q4` l'ammaccatura, `q5` |pi| su `[2500, 5000]`
+    contro `[0, 500]` *(sotto 1/10: si assesta)*; il tempo *(la prima finestra `[k, k + 1000]` da cui tutte restano sotto 1/10)*; i valori a 5000."""
+    import cp2_lungo as CL
+    import _presidio
+    _presidio.avvia(__file__)
+    print("=" * 134)
+    print("[M1513] CP2-chi A 5000 TICK: (alfa) si assesta? (le pendenze su [2500, 5000] contro [0, 500], sotto 1/10)")
+    print("=" * 134)
+    for modo in ("zero", "a", "due"):
+        f = os.path.join(D_OUT + "5000_" + modo, "letture.json")
+        if not os.path.exists(f):
+            print("### %s: la corsa non c'e'" % modo)
+            continue
+        S = {int(k): v for k, v in json.load(open(f, encoding="utf-8"))["serie"].items()}
+        ks = sorted(S)
+        q = {"q1 rho": [max(abs(S[k]["rho"][i] - S[0]["rho"][i]) for i in range(len(CP2.ANELLI))) for k in ks], "q2 J": [max(abs(x) for x in S[k]["J"]) for k in ks],
+             "q3 delta": [S[k]["delta"] for k in ks], "q4 amm": [max(S[k]["amm"]) for k in ks], "q5 pi": [max(S[k]["pi"]) for k in ks]}
+        ass = True
+        print("  %s:" % modo)
+        for nome, v in q.items():
+            p0, p1 = CL.pendenza(ks, v, 0, 500), CL.pendenza(ks, v, 2500, 5000)
+            ok = (p0 == 0 and p1 == 0) or (p0 > 0 and p1 / p0 < 0.1)
+            ass = ass and ok
+            print("    %-8s pendenza [0, 500] %.3e, [2500, 5000] %.3e (il rapporto %.3f, %s); a 500 %.3e, a 5000 %.3e" % (nome, p0, p1, p1 / p0 if p0 > 0 else float("nan"), "ok" if ok else "NO", v[ks.index(500)], v[-1]))
+        t_ass = None
+        for kk in ks:
+            if kk + 1000 > ks[-1]:
+                break
+            if all(CL.pendenza(ks, v, j, j + 1000) <= 0.1 * CL.pendenza(ks, v, 0, 500) or CL.pendenza(ks, v, 0, 500) == 0 for v in q.values() for j in ks if kk <= j and j + 1000 <= ks[-1]):
+                t_ass = kk
+                break
+        print("    (alfa) %s; il tempo %s; l'ammaccatura per anello a 5000: %s" % ("SI ASSESTA" if ass else "NON si assesta", t_ass, " ".join("%.2e" % x for x in S[ks[-1]]["amm"])))
+    print("=" * 134)
+    return 0
+
+
 def main(argv):
     a = argparse.ArgumentParser()
-    a.add_argument("modo", choices=("noto", "corsa", "lettura"))
+    a.add_argument("modo", choices=("noto", "corsa", "lettura", "corsa_lunga", "lettura_lunga"))
     a.add_argument("quale", nargs="?", choices=CP2.MODI)
     x = a.parse_args(argv)
-    return noto() if x.modo == "noto" else (corsa(x.quale) if x.modo == "corsa" else lettura())
+    return {"noto": noto, "lettura": lettura, "lettura_lunga": lettura_lunga}[x.modo]() if x.modo in ("noto", "lettura", "lettura_lunga") else corsa(x.quale, lunga=(x.modo == "corsa_lunga"))
 
 
 if __name__ == "__main__":
