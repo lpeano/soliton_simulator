@@ -30319,3 +30319,17 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 - «si assesta entro 5000, il nodo singolo: 55%» -> NO *(oscilla)*;
 - «la coppia: 55%» -> NO;
 - «la coppia costa meno per nodo nato: 50%» -> **SI'**.
+
+### [M1513] (28/11, 2026-11-28 18:47) LE CP2-chi A 5000 TICK, LETTE; IL k DI C'' E C''' [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(le CP2-chi)*: chi dinamico *(`tick_chi_v2`, il vuoto a `chi_eq` di [M1506])*, U(1), lapse, F0, una nascita forzata; spento: niente.
+
+**Le tre CP2-chi a 5000 tick sono FINITE** *(uscita 0, 18:11-18:14; le righe CHIUSO nel registro)*. Lette con `cp2_chi.py lettura_lunga` *(`doc/referti_l2/cp2_chi_lungo.txt`)* e con i massimi per finestra di 1000 tick *(`finestre_m1513.py`, committato in `70fe38f4` PRIMA del suo output: in `bf5445bd` lo stesso conto venne da uno script non committato, ed era un buco di provenienza, ora sanato)*.
+
+- **Il criterio delle pendenze** *(quello della carta)*: (a) «SI ASSESTA» *(rapporti 0.004-0.062)*; due «NO» *(solo q5 pi, 0.342)*; zero «NO», ma a livello di macchina *(rho 9e-12, J 2e-15)*: e' l'accumulo d'arrotondamento.
+- **L'inviluppo** *(i massimi per finestra, ultima sulla prima)*: (a) rho 0.972, J 1.308, delta 1.121, ammaccatura 1.394, pi 1.502; due rho 0.968, J 1.403, delta 0.956, ammaccatura 1.410, pi 2.733. **L'ampiezza NON cala:** il «si'» delle pendenze per (a) e' lo stesso inganno dell'oscillazione gia' dichiarato per le CP2 senza chi. **Con chi acceso il quadro e' quello di `bf5445bd`: il difetto oscilla e non si smorza in 5000 tick**; l'ammaccatura di chi e |pi| hanno un inviluppo che anzi cresce un poco *(1.4-2.7)*.
+- **L'ammaccatura a 5000** *(anello per anello)*: (a) da 1.45e-3 a 3.26e-4, due da 2.71e-3 a 6.15e-4: la coppia lascia in chi circa il doppio, come a 500 tick, e a lungo raggio.
+
+**Le due lunghe ancora in corsa** *(tappe, 18:46)*: **C''** `M1513_C_nodo_lato` a **k 16000** *(553 nascite, n 26797)*; **C'''** `M1513_C_vuoto` a **k 15750** *(510 nascite)*, con l'ultima nascita a k 15992. Il fine e' 18000, a circa 1750 tick in 84 minuti: verso le 20:30. Allora `lettura_c4.py` sulle quattro regole e il verdetto di H-2.
+
+**Una domanda per Luca, col criterio di chiusura:** il criterio di assestamento sulle pendenze e' ingannato due volte su due. Propongo la lettura dell'inviluppo *(ultima finestra sulla prima, sotto 1/10)* come criterio. **Si chiude quando Luca lo accetta o ne da' un altro**; finche' no, riporto le due letture affiancate.

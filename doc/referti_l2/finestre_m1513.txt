@@ -1,0 +1,35 @@
+[TIMBRO] finestre_m1513.py  sha1-BYTE 8daa2960  committato e pulito
+======================================================================================================================================
+[M1513] I MASSIMI PER FINESTRA DI 1000 TICK (k = 0 escluso: e' lo stato appena nato); l'ultima sulla prima
+======================================================================================================================================
+  CP2lungo zero:
+    q1 rho   1.725e-12 3.929e-12 6.152e-12 8.439e-12 1.115e-11; l'ultima sulla prima 6.467
+    q2 J     0.000e+00 7.970e-31 0.000e+00 0.000e+00 0.000e+00; l'ultima sulla prima nan
+    q3 delta 0.000e+00 0.000e+00 0.000e+00 0.000e+00 0.000e+00; l'ultima sulla prima nan
+  CP2lungo a:
+    q1 rho   1.261e-01 1.370e-01 1.376e-01 1.369e-01 1.366e-01; l'ultima sulla prima 1.084
+    q2 J     1.689e-02 1.683e-02 1.616e-02 1.981e-02 1.645e-02; l'ultima sulla prima 0.974
+    q3 delta 7.440e-02 7.425e-02 7.544e-02 7.594e-02 7.474e-02; l'ultima sulla prima 1.005
+  CP2lungo due:
+    q1 rho   1.477e-01 1.703e-01 1.716e-01 1.684e-01 1.670e-01; l'ultima sulla prima 1.130
+    q2 J     1.393e-02 1.307e-02 1.304e-02 1.448e-02 1.244e-02; l'ultima sulla prima 0.893
+    q3 delta 1.455e-01 1.382e-01 1.352e-01 1.422e-01 1.377e-01; l'ultima sulla prima 0.946
+  CP2chi5000 zero:
+    q1 rho   2.261e-12 6.367e-12 5.335e-12 9.304e-12 9.422e-12; l'ultima sulla prima 4.167
+    q2 J     5.988e-16 1.239e-15 1.477e-15 1.865e-15 2.748e-15; l'ultima sulla prima 4.589
+    q3 delta 3.952e-14 6.084e-14 8.926e-14 1.035e-13 1.283e-13; l'ultima sulla prima 3.247
+    q4 amm   1.813e-12 1.181e-11 1.319e-11 7.788e-12 2.332e-11; l'ultima sulla prima 12.860
+    q5 pi    7.708e-15 1.333e-14 1.951e-14 2.467e-14 2.828e-14; l'ultima sulla prima 3.669
+  CP2chi5000 a:
+    q1 rho   1.365e-01 1.363e-01 1.364e-01 1.347e-01 1.327e-01; l'ultima sulla prima 0.972
+    q2 J     1.405e-02 1.661e-02 1.514e-02 1.484e-02 1.838e-02; l'ultima sulla prima 1.308
+    q3 delta 6.557e-02 7.271e-02 7.749e-02 8.084e-02 7.349e-02; l'ultima sulla prima 1.121
+    q4 amm   1.533e-03 2.102e-03 1.558e-03 1.734e-03 2.136e-03; l'ultima sulla prima 1.394
+    q5 pi    3.578e-06 3.759e-06 3.557e-06 5.689e-06 5.375e-06; l'ultima sulla prima 1.502
+  CP2chi5000 due:
+    q1 rho   1.661e-01 1.674e-01 1.705e-01 1.654e-01 1.608e-01; l'ultima sulla prima 0.968
+    q2 J     9.561e-03 1.284e-02 1.045e-02 9.921e-03 1.341e-02; l'ultima sulla prima 1.403
+    q3 delta 1.466e-01 1.354e-01 1.319e-01 1.342e-01 1.402e-01; l'ultima sulla prima 0.956
+    q4 amm   2.853e-03 3.945e-03 2.930e-03 3.246e-03 4.024e-03; l'ultima sulla prima 1.410
+    q5 pi    5.504e-06 8.608e-06 1.259e-05 7.605e-06 1.505e-05; l'ultima sulla prima 2.733
+======================================================================================================================================
