@@ -30039,3 +30039,10 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 **Il seguito:**
 - H-2 ha la precedenza *(l'applicazione nel motore, CP0, CP2)*; C'' e C''' aspettano N6 *(`837a598b`)*.
 - **Le letture L-A** *(il gas: E_osc contro R, gamma)*, **L-B** *(il calore come grilletto di Theta: S1 contro S2; media contro fluttuazione)* **e L-C2** *(i gradi, il deficit angolare, Gauss-Bonnet, i dipoli)* vengono mentre le corse girano, ognuna con lo script e i casi noti prima dei numeri.
+
+## [M1333] LETTA (DECISIONE DI LUCA 13:33): N6 = (b6), IL FLIP DALLO STESSO LATO DI N5; LA CARTA, mitosi_coppia.flip_lato E IL CASO NOTO CP-flip PRIMA DEI NUMERI *(scritto alle 2026-11-28 13:36)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1333_M1333.md` *(guardiano `abd35a21`)*.
+- **Idempotenza:** `git log --all --grep "[M1333"` trova la posta e il commit `8ea20903`. **Quel commit e' un merge del 24 novembre** con le etichette «[M1330-A2] [M1333]» senza il giorno: **una collisione di etichette di un altro giorno, NON l'esecuzione di questo mandato.**
+- **La carta:** «N6 = (b6)». Quando `s` non sta nel lato girato, si usa il nodo del lato che gli e' vicino *(per (a): `k` su `j - k`, `l` su `j - l`)*. `psi` nel flip resta come in C-1.
+- **Il codice:** `mitosi_coppia.flip_lato` *(nuova)* e `flip_lato_noto.py` *(CP-flip sugli 8 casi, e CP-flip-neg col `flip_array` di oggi)*.

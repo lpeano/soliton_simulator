@@ -117,3 +117,27 @@ def estremita_lato(ii, jj, a, nodi, x, lato):
         y[2 * (b + r)] = x[MR.h_in(np.asarray(ii), np.asarray(jj), s, c)]
         y[2 * (b + r) + 1] = x[MR.h_in(np.asarray(ii), np.asarray(jj), c, s)]
     return y
+
+
+def flip_lato(ii2, jj2, nodi, x_, y_, m_, z, s):
+    """### N6 = (b6) ([M1333], Luca 13:33): `flip_array` per `phi` della nascita singola «per lato», SENZA medie. Sul grafo dopo la nascita
+    *(`ii2`, `jj2`)* si toglie `x_ - y_` e si aggiunge `n -> m_` in coda. Il nodo del lato `s` *(`i` per (a), `j` per (a'))*: se sta nel lato girato
+    `{x_, y_}` si usa lui; altrimenti il nodo del lato girato che e' suo vicino *(dichiarato in carta)*. L'estremita' di `n` = `z[h(n -> t)]`, quella di
+    `m_` = `z[h(m_ -> t)]`, con `t` quel nodo."""
+    ii2, jj2 = np.asarray(ii2), np.asarray(jj2)
+    n = nodi["n"]
+    if s in (x_, y_):
+        t = s
+    else:
+        cand = [v for v in (x_, y_) if v in MR.vicini(ii2, jj2, s)]
+        assert len(cand) == 1, "(b6): il lato girato %s non ha UN solo vicino di %d: %s" % ((x_, y_), s, cand)
+        t = cand[0]
+    e = MR.arco_fra(ii2, jj2, x_, y_)
+    m2 = len(ii2)
+    keep = np.ones(m2, dtype=bool)
+    keep[e] = False
+    y = np.zeros((2 * m2,) + z.shape[1:], dtype=z.dtype)
+    y[:2 * (m2 - 1)] = z[np.repeat(keep, 2)]
+    y[2 * (m2 - 1)] = z[MR.h_in(ii2, jj2, n, t)]
+    y[2 * (m2 - 1) + 1] = z[MR.h_in(ii2, jj2, m_, t)]
+    return y

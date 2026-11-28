@@ -679,3 +679,11 @@
   - CP2-uno si fa DUE volte: (a), e la speculare **(a')** tutto dal lato di `j`.
   - Se (a) e (a') differiscono oltre le soglie di CP2, la regola a un nodo e' CHIRALE: si scrive, ed e' un argomento per la coppia, dove il lato e' intrinseco.
 - **L'ordine:** CP0, poi CP2-uno (a) e (a'), poi CP2-due; poi C'', C' e C''' in coda insieme.
+
+## N6 = (b6): IL FLIP DELLA NASCITA SINGOLA «PER LATO» *([M1333], DECISIONE DI LUCA 2026-11-28 `13:33`, dalla posta, guardiano `abd35a21`; scritta PRIMA di `flip_lato`)* [[PROGETTO-MITOSI]]
+
+- Sull'arco girato `n - m` l'estremita' di `n` e quella di `m` ereditano dal lato del nodo `s` da cui il nato ha ereditato *(`s = i` per (a), `s = j` per (a'))*: `phi[h(n -> t)]` e `phi[h(m -> t)]`, con `t = s` se `s` sta nel lato girato `{x, y}`.
+- **Se `s` NON sta nel lato girato** *(per (a), i lati `j - k` e `j - l`)*, `t` e' il nodo del lato girato che e' vicino di `s`: per `j - k` e' `k`, per `j - l` e' `l` *(i soli vicini di `i` fra i due)*. **Dichiarato:** una sola arbitrarieta' (N5), propagata.
+- `psi` nel flip resta come in C-1 *(la media, poi `_fattore`)*: N5 e N6 cambiano SOLO `phi`.
+- **Il caso noto (CP-flip):** nel fresco ideale, dopo il nodo per lato e il flip con (b6), su tutti e quattro i lati e per (a) e (a'): l'arco girato ha `s = -1`, nessun arco del nato ha `|phi| < 1e-6`, e i triangoli del nato sono a pi.
+- **Il commit `8ea20903`** *(un merge del 24 novembre con le etichette «[M1330-A2] [M1333]» senza il giorno)* NON e' l'esecuzione di questo mandato: e' una collisione di etichette di un altro giorno.
