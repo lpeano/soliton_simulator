@@ -30418,3 +30418,18 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 **Le previsioni del guardiano:**
 - L-B1 «nel caldo Theta cresce piu' di 3 volte che nel freddo entro 2R: 60%»: **NO**, al centro il caldo e' 0.62 del freddo;
 - L-B2 «la fluttuante predice meglio della media: 55%»: **NON VALUTABILE** *(il caso noto e' fallito)*.
+
+### [M1330] (28/11, 2026-11-28 21:42) L-C2: GAUSS-BONNET PASSA A OGNI STATO; L'ASSE DELLE NASCITE COME L'HO DISEGNATO E' DEGENERE (NaN PER IL 70%): ERRORE MIO, LA CURA NEL COMMIT DOPO [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA** *(la corsa letta, C)*: chi dinamico, U(1), lapse, F0, le nascite *(R3)*; spento: niente. Nessun tick.
+
+`m1330_LC2_curvatura.py` *(aba356a3)*, uscita 0, 3 DEVE su 3; `doc/referti_l2/m1330_LC2_curvatura.txt`.
+- **I casi noti:** il grafo di base ha tutti i gradi 6 *(V 26244, E 78732)*; il DEVE FALLIRE con un arco tolto da' +2.
+- **Gauss-Bonnet sul toro:** `sum (6 - g) = 0` ed `E = 3 V` a OGNI stato da 11500 a 18000 *(27 stati)*. Le nascite restano una triangolazione del toro. La previsione del guardiano *(95%)* e' **SI'**.
+- **I gradi a 18000** *(V 27207)*: 4: 51; 5: 658; 6: 25938; 7: 397; 8: 129; 9: 32; 10: 1; 11: 1. A 12000 erano 4: 4; 5: 28; 7: 23; 8: 5; 9: 1.
+- **Per lobo** *(dal `centro_coppia`)*: la carica e' Q = +-1 o 0 *(a 18000: -1 e +1)*.
+  - Il dipolo si avvicina all'asse y fra 15000 e 17000 *(gli angoli 10.9 e 2.8, 20.1 e 12.0, 6.4 e 12.3)*; a 18000 e' 33 e 35. I due lobi hanno dipoli quasi opposti *(dy < 0 verso +y, dy >= 0 verso -y)*.
+  - **Con Q = +-1 il dipolo dipende dall'origine:** spostarla di 10 passi lo cambia di 10, l'ordine di |p|. **Questa lettura e' debole, e lo scrivo.**
+- **L'ASSE PER NASCITA, come l'ho disegnato nel task history** *(da n al punto medio di k, l)*: **E' DEGENERE.** Il nato sta a meta' dell'arco i - j, e k, l sono i due vertici simmetrici, quindi il loro punto medio COINCIDE con n. Viene NaN per circa il 70% delle nascite *(le frazioni stampate sommano a 0.30)*, e il resto e' spostato dalle nascite vicine. **Errore mio:** la figura «n positivo, k e l negativi» e' un QUADRUPOLO *(la carica dei sei nodi e' -1 nella moda)*, non un dipolo, e il suo asse e' la direzione **k - l**.
+- **Il dipolo dai gradi** *(i, j, k, l, n, m)*: sotto 30 gradi 0.486, 30-60 0.165, sopra 60 0.349, su 877 nascite con p != 0.
+- **La cura nel commit dopo:** l'asse = la direzione k - l, senza verso; un caso noto con una nascita a geometria nota; la mediana senza NaN.

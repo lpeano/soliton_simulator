@@ -1,0 +1,30 @@
+[TIMBRO] m1330_LC2_curvatura.py  sha1-BYTE 13892174  committato e pulito
+======================================================================================================================================
+[M1330] L-C2, LA CURVATURA DELLE NASCITE: i gradi, il deficit 6 - g (unita' di 60 gradi), Gauss-Bonnet, i dipoli; C da 11500 a 18000 ogni 250
+======================================================================================================================================
+### i casi noti
+  DEVE: (C2 noto) il grafo di base: tutti i gradi 6, sum (6 - g) = 0, E = 3 V                                PASSA V 26244, E 78732
+  DEVE: (C2 DEVE FALLIRE) il grafo di base con un arco tolto: sum (6 - g) = +2, NON zero                     PASSA sum 2
+--------------------------------------------------------------------------------------------------------------------------------------
+  DEVE: (C2 Gauss-Bonnet) sum (6 - g) = 0 ed E = 3 V a OGNI stato (27 stati)                                 PASSA rotti: nessuno
+### la distribuzione dei gradi; per lobo (dy < 0, dy >= 0 dal centro_coppia 91.693, 103.545) la carica Q e il dipolo p (unita' 60 gradi x passo)
+    k 12000: V 26278; i gradi 4:4 5:28 6:26217 7:23 8:5 9:1; dy<0 Q +1, p (+5.1, +6.5), |p| 8.2, l'angolo con y 38.2; dy>=0 Q -1, p (-6.6, -5.6), |p| 8.6, l'angolo con y 49.6
+    k 13000: V 26365; i gradi 4:8 5:87 6:26186 7:68 8:13 9:3; dy<0 Q -1, p (+11.9, +13.5), |p| 18.0, l'angolo con y 41.5; dy>=0 Q +1, p (-12.4, -12.6), |p| 17.7, l'angolo con y 44.6
+    k 14000: V 26451; i gradi 4:9 5:151 6:26147 7:122 8:19 9:3; dy<0 Q +0, p (-9.0, +16.5), |p| 18.8, l'angolo con y 28.7; dy>=0 Q +0, p (+7.5, -13.0), |p| 15.0, l'angolo con y 30.0
+    k 15000: V 26624; i gradi 4:15 5:267 6:26109 7:174 8:54 9:5; dy<0 Q -1, p (+3.4, +17.8), |p| 18.1, l'angolo con y 10.9; dy>=0 Q +1, p (+0.6, -11.7), |p| 11.7, l'angolo con y 2.8
+    k 16000: V 26806; i gradi 4:30 5:383 6:26063 7:234 8:81 9:14 11:1; dy<0 Q -1, p (+4.9, +13.5), |p| 14.3, l'angolo con y 20.1; dy>=0 Q +1, p (+1.6, -7.4), |p| 7.6, l'angolo con y 12.0
+    k 17000: V 27004; i gradi 4:40 5:527 6:25980 7:332 8:102 9:22 11:1; dy<0 Q -1, p (+1.2, +10.4), |p| 10.5, l'angolo con y 6.4; dy>=0 Q +1, p (+1.3, -6.1), |p| 6.2, l'angolo con y 12.3
+    k 18000: V 27207; i gradi 4:51 5:658 6:25938 7:397 8:129 9:32 10:1 11:1; dy<0 Q -1, p (+5.7, +8.7), |p| 10.4, l'angolo con y 33.1; dy>=0 Q +1, p (-0.9, -1.3), |p| 1.6, l'angolo con y 34.5
+--------------------------------------------------------------------------------------------------------------------------------------
+### le 963 nascite: l'ASSE da n al punto medio di k, l contro l'asse y (isotropia: un terzo per terzo)
+    l'asse: sotto 30 gradi 0.156, 30-60 0.000, sopra 60 0.142; la mediana nan gradi
+    il dipolo dai gradi (i, j, k, l, n, m nel primo stato dopo): sotto 30 0.486, 30-60 0.165, sopra 60 0.349 (877 con p != 0); la carica dei sei nodi: -7:1 -5:6 -4:23 -3:78 -2:209 -1:326 0:234 1:78 2:6 3:2
+    [11000, 12000):  34 nascite; l'asse sotto 30 gradi 0.000, sopra 60 0.118
+    [12000, 13000):  87 nascite; l'asse sotto 30 gradi 0.000, sopra 60 0.287
+    [13000, 14000):  86 nascite; l'asse sotto 30 gradi 0.012, sopra 60 0.221
+    [14000, 15000): 173 nascite; l'asse sotto 30 gradi 0.133, sopra 60 0.168
+    [15000, 16000): 182 nascite; l'asse sotto 30 gradi 0.209, sopra 60 0.104
+    [16000, 17000): 197 nascite; l'asse sotto 30 gradi 0.213, sopra 60 0.117
+    [17000, 18000): 204 nascite; l'asse sotto 30 gradi 0.225, sopra 60 0.088
+### 3 DEVE: 3 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
