@@ -1,0 +1,30 @@
+[TIMBRO] m1346_verifica_A.py  sha1-BYTE 8684b127  committato e pulito
+======================================================================================================================================
+[M1346] S0-2, LA VERIFICA A: la tabella per funzione, e la sonda con U in SU(2) x U(1) casuale su una scena a triangoli 8 x 8, 20 camminate
+======================================================================================================================================
+    primo_ordine/flussi_parziali.py        hop_psi                            einsum 'aji,aj->ai' con conj(U) e 'aij,aj->ai' con U: la 2x2 PIENA             -> generica
+    primo_ordine/motore_numba.py           k_hop                              U[a,0,0], U[a,1,0], U[a,0,1], U[a,1,1] uno per uno, coniugati sul verso inverso -> generica
+    primo_ordine/motore.py                 _spostamento_trasporto             chiama FP.hop_psi; il docstring: unitario per qualunque U unitaria             -> generica
+    primo_ordine/motore.py                 Geometria.__init__                 assert U^dagger U = I entro 1e-12, forma (m, 2, 2)                             -> generica (controlla l'unitarieta', non la diagonale)
+    primo_ordine/motore.py                 elicita                            s . n con geo.n; U non entra                                                   -> non usa U
+    primo_ordine/energia.py                corrente (il flusso J)             einsum 'aij,aj->ai' con U, 'aji,aj->ai' con conj(U)                            -> generica
+    primo_ordine/energia_pesata.py         termini_di_h                       il termine incrociato einsum 'ai,aji,aj->a' con conj(U): la 2x2 PIENA          -> generica
+    primo_ordine/crescita_dati.py          geometria                          copia U_v[...] = geo_U[...] la matrice intera; i nuovi da iniziali['geo_U']    -> generica
+    primo_ordine/checkpoint.py             salva                              d['trasporto'] = geo.U.copy(): l'array intero                                  -> generica
+    primo_ordine/_collauda_checkpoint.py   (la ripresa)                       np.array_equal(ripreso.geo.U, mot.geo.U)                                       -> generica
+    primo_ordine/_collauda_motore.py       (la crescita)                      array_equal della U degli archi vivi; la forma (m, 2, 2)                       -> generica
+    primo_ordine/bande.py                  coniuga_U / controllo_C_completa   sigma_y U* sigma_y; MISURA mean |det U - 1| (non lo impone)                    -> generica
+    csv/_u1_prototipo.py                   scrivi_U (FUORI dal nucleo)        U[:,0,0] = U[:,1,1] = u: scrive la diagonale SCALARE                           -> ASSUME U = u I: cancellerebbe R (lo strato 1)
+    doc/referti_l2/mitosi_regola_v2.py     candidato (FUORI dal nucleo)       U3 a zero con la sola diagonale u                                              -> ASSUME U = u I per gli archi nuovi (lo strato 1)
+  DEVE: (A) nessun pezzo del NUCLEO (primo_ordine/) assume U diagonale o reale (la tabella)                  PASSA nel nucleo: 0; fuori dal nucleo: 2 (lo strato 1)
+--------------------------------------------------------------------------------------------------------------------------------------
+    U = I (il controllo)                       la norma di psi: 3.839999999999999e+01 -> 3.839999999999946e+01 (scarto relativo 1.39e-14); di phi: scarto 8.77e-15; max |U^dagger U - I| 0.00e+00
+    U in SU(2) x U(1) casuale                  la norma di psi: 3.839999999999999e+01 -> 3.839999999999946e+01 (scarto relativo 1.39e-14); di phi: scarto 8.77e-15; max |U^dagger U - I| 6.66e-16
+    U NON unitaria in posto (DEVE FALLIRE)     la norma di psi: 3.839999999999999e+01 -> 4.300260325393570e+01 (scarto relativo 1.20e-01); di phi: scarto 8.77e-15; max |U^dagger U - I| 1.03e-01
+  DEVE: (A sonda) U = I: la norma di psi e di phi conservata entro 1e-12                                     PASSA 1.39e-14
+  DEVE: (A sonda) U in SU(2) x U(1) casuale (piena, non diagonale): la norma conservata entro 1e-12          PASSA 1.39e-14
+  DEVE: (A DEVE FALLIRE) U non unitaria in posto: la norma di psi NON conservata (scarto > 1e-6)             PASSA 1.20e-01
+  DEVE: (A sonda) la U scritta in posto ENTRA nel passo: lo stesso psi dopo una camminata con U = I e con U casuale DIFFERISCE (> 1e-3) PASSA max |differenza| 2.955e-01
+  DEVE: (A DEVE FALLIRE) Geometria rifiuta una U non unitaria                                                PASSA 
+### 6 DEVE: 6 PASSANO, 0 FALLISCONO []
+======================================================================================================================================

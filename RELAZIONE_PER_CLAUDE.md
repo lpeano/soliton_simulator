@@ -30455,3 +30455,26 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **B1** con il difetto del vuoto lontano *(2% a 5-14 sigma)*.
 - **B2 FERMO:** lo strumento non separa rumore e deriva; la cura possibile e' il predittore t, e decide Luca.
 - **C2 fatta.**
+
+### [M1346] (28/11, 2026-11-28 22:06) S0-2, LA VERIFICA A: NESSUN PEZZO DEL NUCLEO ASSUME U DIAGONALE; LA SONDA CON U IN SU(2) x U(1) CASUALE CONSERVA LA NORMA A 1.4e-14; FUORI DAL NUCLEO DUE PEZZI LA ASSUMONO (scrivi_U, IL CANDIDATO DELLE NASCITE) [[PROGETTO-MITOSI]]
+
+**La ricevuta e una correzione** *(vale per [M1330] e [M1346])*. Il titolo del paragrafo L-C2 delle 21-22 dice «le prime 207 nascite»: **sono 121** *(34 + 87, in [11000, 13000); il messaggio di `3f3b1207` ha il numero giusto)*. Il task history di [M1346] e' `19ae8301`, la carta S0-1 `7b5cf7f0`. Idempotenza: `git log --all --grep "[M1346"` trova solo la posta, la ricevuta `180805ff` e la domanda `bfa421fb`.
+
+**FISICA ACCESA:** nessuna corsa. La sonda gira il tick di `csv/_triangoli` *(materia e vuoto, l'ORDINE intero)* su una scena 8 x 8 in memoria; il nucleo non e' toccato.
+
+`m1346_verifica_A.py` *(`03dd2563`)*, uscita 0, **6 DEVE su 6**; `doc/referti_l2/m1346_verifica_A.txt`.
+- **La tabella, per funzione** *(la lettura del codice)*. **Generiche, con U come 2x2 piena:**
+  - `flussi_parziali.hop_psi`, `motore_numba.k_hop`, `motore._spostamento_trasporto`;
+  - `energia.corrente`, `energia_pesata.termini_di_h`;
+  - `crescita_dati.geometria`, `checkpoint.salva`, i collaudi della ripresa e della crescita, `bande.coniuga_U`.
+  - `Geometria` impone l'unitarieta', non la diagonale; `elicita` non usa U.
+- **Fuori dal nucleo ASSUMONO `U = u I`:** `csv/_u1_prototipo.scrivi_U` e `mitosi_regola_v2.candidato`. **Nello strato 1 cancellerebbero R:** vanno cambiati prima di accenderla.
+- **La sonda** *(20 camminate)*:
+  - la norma di psi e di phi e' conservata a 1.39e-14 sia con U = I sia con U casuale, piena;
+  - la U scritta in posto ENTRA nel passo: lo stesso psi dopo una camminata differisce di 0.296 fra le due U;
+  - **i due DEVE FALLIRE passano:** con una U non unitaria in posto la norma sbaglia del 12%, e `Geometria` la rifiuta.
+- **La previsione del guardiano** *(«nessun pezzo del nucleo assume U diagonale: 75%»)*: **SI'.** La mia *(90%)*: SI'.
+- **Un mio errore di procedura in questo pezzo, dichiarato:**
+  - un commit dello script e' stato rifiutato *(H-NON-TRACCIATI: il referto del primo giro non era tracciato)*, e il rigiro e' partito lo stesso, perche' il comando non guardava l'esito del commit;
+  - **il referto cosi' prodotto portava il timbro «MODIFICATO rispetto a HEAD», e l'ho buttato.** Lo script e' stato committato in `03dd2563` e il referto rigirato;
+  - d'ora in poi il rigiro parte solo dopo «COMMIT OK».
