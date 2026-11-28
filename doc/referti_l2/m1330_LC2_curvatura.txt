@@ -1,4 +1,4 @@
-[TIMBRO] m1330_LC2_curvatura.py  sha1-BYTE 13892174  committato e pulito
+[TIMBRO] m1330_LC2_curvatura.py  sha1-BYTE e038d7e1  committato e pulito
 ======================================================================================================================================
 [M1330] L-C2, LA CURVATURA DELLE NASCITE: i gradi, il deficit 6 - g (unita' di 60 gradi), Gauss-Bonnet, i dipoli; C da 11500 a 18000 ogni 250
 ======================================================================================================================================
@@ -16,15 +16,18 @@
     k 17000: V 27004; i gradi 4:40 5:527 6:25980 7:332 8:102 9:22 11:1; dy<0 Q -1, p (+1.2, +10.4), |p| 10.5, l'angolo con y 6.4; dy>=0 Q +1, p (+1.3, -6.1), |p| 6.2, l'angolo con y 12.3
     k 18000: V 27207; i gradi 4:51 5:658 6:25938 7:397 8:129 9:32 10:1 11:1; dy<0 Q -1, p (+5.7, +8.7), |p| 10.4, l'angolo con y 33.1; dy>=0 Q +1, p (-0.9, -1.3), |p| 1.6, l'angolo con y 34.5
 --------------------------------------------------------------------------------------------------------------------------------------
-### le 963 nascite: l'ASSE da n al punto medio di k, l contro l'asse y (isotropia: un terzo per terzo)
-    l'asse: sotto 30 gradi 0.156, 30-60 0.000, sopra 60 0.142; la mediana nan gradi
+  DEVE: (C2 noto) l'asse: sul grafo di base, per la prima nascita, k - l e' perpendicolare a i - j           PASSA |cos| 0.00e+00
+### le 963 nascite: l'ASSE k - l (il quadrupolo, cura di 37bdc6e6) contro l'asse y (isotropia: un terzo per terzo)
+    l'asse: sotto 30 gradi 0.533, 30-60 0.100, sopra 60 0.368; la mediana 30.0 gradi
     il dipolo dai gradi (i, j, k, l, n, m nel primo stato dopo): sotto 30 0.486, 30-60 0.165, sopra 60 0.349 (877 con p != 0); la carica dei sei nodi: -7:1 -5:6 -4:23 -3:78 -2:209 -1:326 0:234 1:78 2:6 3:2
-    [11000, 12000):  34 nascite; l'asse sotto 30 gradi 0.000, sopra 60 0.118
-    [12000, 13000):  87 nascite; l'asse sotto 30 gradi 0.000, sopra 60 0.287
-    [13000, 14000):  86 nascite; l'asse sotto 30 gradi 0.012, sopra 60 0.221
-    [14000, 15000): 173 nascite; l'asse sotto 30 gradi 0.133, sopra 60 0.168
-    [15000, 16000): 182 nascite; l'asse sotto 30 gradi 0.209, sopra 60 0.104
-    [16000, 17000): 197 nascite; l'asse sotto 30 gradi 0.213, sopra 60 0.117
-    [17000, 18000): 204 nascite; l'asse sotto 30 gradi 0.225, sopra 60 0.088
-### 3 DEVE: 3 PASSANO, 0 FALLISCONO []
+    il reticolo di base: gli angoli che l'asse k - l puo' avere con y (perpendicolari ai 6 archi del nodo i): [0.0, 60.0]
+    l'istogramma dell'asse a 10 gradi (0-10, ..., 80-90): 0.329 0.117 0.086 0.000 0.100 0.000 0.305 0.060 0.002
+    [11000, 12000):  34 nascite; l'asse sotto 30 gradi 1.000, sopra 60 0.000
+    [12000, 13000):  87 nascite; l'asse sotto 30 gradi 1.000, sopra 60 0.000
+    [13000, 14000):  86 nascite; l'asse sotto 30 gradi 0.895, sopra 60 0.058
+    [14000, 15000): 173 nascite; l'asse sotto 30 gradi 0.497, sopra 60 0.405
+    [15000, 16000): 182 nascite; l'asse sotto 30 gradi 0.445, sopra 60 0.423
+    [16000, 17000): 197 nascite; l'asse sotto 30 gradi 0.391, sopra 60 0.497
+    [17000, 18000): 204 nascite; l'asse sotto 30 gradi 0.348, sopra 60 0.510
+### 4 DEVE: 4 PASSANO, 0 FALLISCONO []
 ======================================================================================================================================

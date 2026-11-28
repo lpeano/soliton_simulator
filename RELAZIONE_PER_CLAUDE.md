@@ -30433,3 +30433,25 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **L'ASSE PER NASCITA, come l'ho disegnato nel task history** *(da n al punto medio di k, l)*: **E' DEGENERE.** Il nato sta a meta' dell'arco i - j, e k, l sono i due vertici simmetrici, quindi il loro punto medio COINCIDE con n. Viene NaN per circa il 70% delle nascite *(le frazioni stampate sommano a 0.30)*, e il resto e' spostato dalle nascite vicine. **Errore mio:** la figura «n positivo, k e l negativi» e' un QUADRUPOLO *(la carica dei sei nodi e' -1 nella moda)*, non un dipolo, e il suo asse e' la direzione **k - l**.
 - **Il dipolo dai gradi** *(i, j, k, l, n, m)*: sotto 30 gradi 0.486, 30-60 0.165, sopra 60 0.349, su 877 nascite con p != 0.
 - **La cura nel commit dopo:** l'asse = la direzione k - l, senza verso; un caso noto con una nascita a geometria nota; la mediana senza NaN.
+
+### [M1330] (28/11, 2026-11-28 21:49) L-C2 DOPO LA CURA: L'ASSE k - l DELLE NASCITE STA LUNGO L'ASSE DELLA COPPIA PIU' DI QUANTO IL RETICOLO DAREBBE (0.53 CONTRO 1/3); LE PRIME 207 NASCITE TUTTE LUNGO y. [M1330] CHIUSA: L-A FERMO, B2 FERMO, B1 CON UN DIFETTO, C2 FATTA [[PROGETTO-MITOSI]]
+
+`m1330_LC2_curvatura.py` *(la cura `d9124263`, la lettura in piu' `52ba905d`)*, uscita 0, **4 DEVE su 4**; c'e' un caso noto nuovo: sul grafo di base k - l e' perpendicolare a i - j, |cos| 0.
+- **Il reticolo di base ammette per l'asse k - l solo DUE angoli con y: 0 gradi** *(una delle tre direzioni degli archi)* **e 60 gradi** *(le altre due)*. **L'isotropia sul reticolo** *(direzioni equiprobabili)* **da' 1/3 a 0 e 2/3 a 60.** La soglia «sotto 30» e il riferimento «un terzo per terzo» del task history si leggono contro questo, e lo dichiaro: la lettura e' stata aggiunta dopo i numeri, nessuna soglia e' cambiata.
+- **L'istogramma a 10 gradi** *(963 nascite; le posizioni cresciute allargano i due picchi)*: 0-10 0.329; 10-20 0.117; 20-30 0.086; 40-50 0.100; 60-70 0.305; 70-80 0.060; 80-90 0.002. **Vicino a 0** *(sotto 30)* **0.533, contro 1/3 dell'isotropia.**
+- **Per 1000 tick:** [11000, 13000) 1.000 sotto 30 *(121 nascite su 121)*; [13000, 14000) 0.895; poi 0.497, 0.445, 0.391, 0.348 *(da 14000 a 18000)*. **Le nascite cominciano TUTTE lungo y, e col tempo vanno verso l'isotropia del reticolo** *(a 17000-18000, 0.348 contro 1/3)*.
+- **Il dipolo dai gradi** *(i, j, k, l, n, m)* da' lo stesso segno: 0.486 sotto 30 gradi.
+
+**Le previsioni del guardiano su [M1330], tutte:**
+- L-A «gamma fra 1 e 3, barra sotto 0.5: 50%»: NON VALUTABILE *(il caso noto e' fallito)*;
+- L-B1 «nel caldo Theta piu' di 3 volte che nel freddo entro 2R: 60%»: **NO** *(0.62)*;
+- L-B2 «la fluttuante predice meglio: 55%»: NON VALUTABILE *(il caso noto e' fallito)*;
+- L-C1 «U solo fase: 90%»: **SI'** *(`0027dc9d`)*;
+- L-C2 «Gauss-Bonnet 0 a ogni k: 95%»: **SI'**;
+- L-C2 «i dipoli si allineano lungo l'asse della coppia: 60%»: **SI' in parte**. La figura e' un quadrupolo; il suo asse sta lungo y nel 53% contro il 33% isotropo, del tutto all'inizio, e meno col tempo.
+
+**[M1330] e' chiusa cosi':**
+- **L-A FERMO:** con gli stati ogni 250 non si misura; R a ogni tick vorrebbe una corsa nuova, e decide Luca.
+- **B1** con il difetto del vuoto lontano *(2% a 5-14 sigma)*.
+- **B2 FERMO:** lo strumento non separa rumore e deriva; la cura possibile e' il predittore t, e decide Luca.
+- **C2 fatta.**
