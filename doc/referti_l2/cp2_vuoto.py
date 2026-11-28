@@ -45,6 +45,22 @@ def esito(che, ok, nota=""):
     sys.stdout.flush()
 
 
+def residuo_assoluto(g, rho):
+    """### [la cura di 871c7b2e] D2 per il CANDIDATO nel vuoto: `max |div E - e (rho - media)|`, senza la divisione per `e max rho` *(nel vuoto
+    `max rho = 0`)*. Una diagnostica: non entra nella scelta ne' in `H`."""
+    G = g.div() - g.e * (rho - rho.mean())
+    return float(np.max(np.abs(G)))
+
+
+def d2_cp2():
+    """### SOLO in CP2: `MV2.d2()` *(`Campi.residuo` assoluto, come F)* e il residuo del candidato assoluto *(`mitosi_regola.residuo` e il nome
+    importato in `mitosi_regola_v2`)*."""
+    import mitosi_vuoto_v2 as MV2
+    MV2.d2()
+    MR.residuo = residuo_assoluto
+    MR2.residuo = residuo_assoluto
+
+
 def regola_nas(Z, C, a, giro="stella"):
     """### la nascita forzata SENZA flip: il candidato `nas` *(nessun lato)*; `R` con le chiavi che `NasciteChi.nasci` legge."""
     nas = MR2.candidato(Z, C, a, None, giro)
@@ -120,6 +136,7 @@ def noto():
     for f in ("cp0_tick.py", "nascita_coppia.py", "flusso_nascite.py"):
         _presidio.avvia(os.path.join(_QUI, f))
     _presidio.avvia(__file__)
+    d2_cp2()
     print("=" * 134)
     print("[M1226] CP2, I CASI NOTI DELLE LETTURE E DELLE TRE NASCITE FORZATE (nessun tick)")
     print("=" * 134)
@@ -151,6 +168,7 @@ def corsa(modo):
     for f in ("cp0_tick.py", "nascita_coppia.py", "flusso_nascite.py"):
         _presidio.avvia(os.path.join(_QUI, f))
     _presidio.avvia(__file__)
+    d2_cp2()
     d_out = os.path.join(D_CP2, "CP2_" + modo)
     os.makedirs(d_out, exist_ok=True)
     f_out = os.path.join(d_out, "letture.json")
