@@ -738,3 +738,18 @@
   - **`|pi|`** per anello sotto `1e-9`.
 - **Se CP2 e CP2-chi divergono** *(invisibile a phi ma non a chi, o viceversa)*: si scrive «la nascita lascia un'impronta gravitazionale», e quanta.
 - **L'ordine:** la lettera vuole CP2-chi in coda DOPO le tre lunghe. Le tre lunghe sono FERME *(`ded5dd03`: CP2 non passa e la scelta e' di Luca)*, quindi **CP2-chi va in coda ora:** non scavalca nessuna corsa in moto. Le tre lunghe NON le lancio al posto di Luca.
+
+## DOPO CP2: IL VUOTO SENTE LA CURVATURA; CP2 A 5000 TICK; IL VERDETTO DI H-2 RISCRITTO IN (alfa)-(gamma) *([M1513], DECISIONE DI LUCA 2026-11-28 `15:13`, dalla posta, guardiano `a5ba0c38`; scritta PRIMA dei numeri)* [[PROGETTO-MITOSI]]
+
+- **IL VUOTO SENTE LA CURVATURA** *(un fatto, `ded5dd03`)*. Il vuoto fresco e' stazionario sul reticolo di grado 6; un nodo di grado 4 o 5 rompe la stazionarieta' sotto il tick, qualunque fase gli si metta. Per la prima volta il vuoto `phi` sente la geometria *(la curvatura combinatoria)*.
+- **Le tre lunghe partono ORA** *(la via (iii))*: C'', C' e C''' da `M0026/C/stato_011500` a 18000 *(`corse_h2.py`)*, per il confronto nel corpo fuso.
+- **CP2 prolungate** *(`cp2_lungo.py`, che importa `cp2_vuoto` senza toccarlo: le CP2-chi lo usano)*: zero, (a) e due, 5000 tick di `tick_GU`, letture ogni 250. **Le tre grandezze** per ogni `k`:
+  - `q1(k) = max` sugli anelli di `|rho(k) - rho(0)|`;
+  - `q2(k) = max |J|` sugli anelli;
+  - `q3(k) = max delta` del flusso.
+  In piu' l'energia del vuoto `H(k)` *(`energia_chi_v2` con `chi = 0`, quella delle nascite)*.
+- **(alfa) SI ASSESTA** se, per TUTTE e tre le grandezze, `|pendenza|` della retta su `[2500, 5000]` e' sotto `1/10` di quella su `[0, 500]`. **Il tempo dell'assestamento** e' il primo `k` *(a passi di 250)* dal quale la pendenza sulla finestra `[k, k + 1000]` resta sotto `1/10` di quella iniziale. Altrimenti: «il difetto irradia» *(si scrive se crescono o oscillano)*.
+- **(beta) IL COSTO:** l'energia del transitorio, `[H(5000) - H(0)]` della corsa meno lo stesso della zero, e il DH della nascita a k 0. Per nodo nato: diviso 1 o 2.
+- **(gamma) IL VUOTO NUOVO AL DIFETTO:** `rho_phi` per anello a 5000 *(e al nodo nato: il grado contro `rho`)* e `delta` al difetto.
+- **La coppia e' preferita** *(la soglia della lettera, fissata qui)* se costa MENO PER NODO NATO del nodo singolo **E** si assesta PIU' IN FRETTA. Il giudizio pieno aggiunge cio' che fa nel corpo fuso *(C' contro C'' e C''', con le letture di C-4 in una tabella sola)*.
+- **CP2-chi** *(500 tick, in corsa dalle 15:13)*: si legge con le soglie secche *(stampate)* e con l'assestamento dove i 500 tick bastano. Se servono, i 5000 tick sono un passo dopo, dichiarato.

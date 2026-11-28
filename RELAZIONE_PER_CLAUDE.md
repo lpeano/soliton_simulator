@@ -30209,3 +30209,9 @@ Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M144
 - **K-eq:** 100 tick da `chi_eq` con `max |Delta chi|` = 1.776e-14, **nessun rilassamento.** La previsione del guardiano *(70%)* e' **SI'**.
 
 **La coda:** `M1506_CP2chi_zero`, `_a`, `_ap`, `_due` *(`cp2_chi.py corsa <modo>`)*; l'impegnabile alle 15:12:54 e' di 29.95 GB liberi su 49.47 *(soglia 8)*.
+
+## [M1513] LETTA (DECISIONE DI LUCA 15:13): LE TRE LUNGHE PARTONO; CP2 ZERO, (a) E DUE A 5000 TICK (SI ASSESTA?); IL VERDETTO DI H-2 IN (alfa)-(gamma); «IL VUOTO SENTE LA CURVATURA». LA CARTA CON LE SOGLIE PRIMA DEI NUMERI *(scritto alle 2026-11-28 15:15)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1513_M1513.md` *(guardiano `a5ba0c38`)*; idempotenza verificata. **La carta:** «DOPO CP2». Le soglie di (alfa)-(gamma) sono fissate li', prima dei numeri.
+- **CP2-chi e' in corsa** *(le quattro aperte dalle 15:13)* e importa `cp2_vuoto.py`: il prolungamento va in `cp2_lungo.py`, che lo importa soltanto.
+- **Il tetto:** 3 lunghe + 3 CP2 lunghe + 4 CP2-chi = 10. L'impegnabile si misura prima di metterle in coda.
