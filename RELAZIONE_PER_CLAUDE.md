@@ -30345,3 +30345,7 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 2. **i log** li cerca come `M0026_C_nodo_lato.txt` ecc.; si chiamano `M1513_C_nodo_lato.txt` ecc. La lettura dell'energia sarebbe uscita **vuota in silenzio**.
 
 Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo C, identico a `9d7d3b10`)*. **La cura e' il commit dopo**, con due casi noti nuovi: la partenza comune *(lo sha1 di `C/stato_011500` = quello del file da cui `corse_h2` e' partita)* e le nascite *(il meta di `stato_018000` = la riga finale del log)*.
+
+### [M1513] (28/11, 2026-11-28 20:34) lettura_c4 DOPO LA CURA (3b8044ca): I SETTE CASI NOTI PASSANO, POI SI ROMPE SULLA MAPPA DELLE NASCITE DI C' [[PROGETTO-MITOSI]]
+
+`lettura_c4.py` (7ded7236), uscita 1. **Passano** L-S1, L-nascite di C, e per C'', C', C''' L-partenza *(sha1 7f1c9089)* e L-nascite *(1015, 428, 973 eventi, uguali nel registro, nel meta di `stato_018000` e nel log)*. Escono R(k) e il profilo per tutte e quattro, e la mappa e il ritmo di C e C''. **Poi si rompe:** per C' il campo `pos` di una nascita e' la COPPIA di posizioni `[[x1, y1], [x2, y2]]`, e lo script lo legge come un punto *(TypeError)*. Difetto mio, terzo di questo script. Il referto parziale e' committato cosi'; **la cura nel commit dopo**: un nato = una voce *(per C' due per evento)*, cosi' la mappa e il ritmo contano NODI per tutte le regole. In piu' l'etichetta dei casi noti, tagliata a 3 caratteri, scrive «C''» anche per C''': si corregge insieme.
