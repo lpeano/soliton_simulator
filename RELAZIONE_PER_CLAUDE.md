@@ -29896,3 +29896,14 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **L'altra previsione,** «lati scartati > 20, senza flip o rifiutate <= 2, 60%»: 6 lati scartati e 0 senza flip, quindi **NO** sulla prima meta' *(6 < 20)*.
 
 **La riga CHIUSO** e' in `doc/REGISTRO_CORSE.md`. **Il seguito su C:** le letture C-4 a quattro regole *([M1236])*, oggi per la sola C; il respiro su `[15500, 18000]`; il video fino a 18000 sulla release `media`.
+
+## [M1236] IL PALETTO DELL'ENERGIA, PRIMO GIRO: K-H FALLISCE (H CARICATO 7.249e5 CONTRO 1.0699e5 DEL LOG). L'ENERGIA E' CALCOLATA FUORI DAI CONTESTI DEL CICLO (col_nucleo, forma_esplicita): I DH RIGIOCATI NON VALGONO (ERRORE MIO) *(scritto alle 2026-11-28 12:49)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/nato_vuoto_energia_fallito.txt` *(`nato_vuoto_energia.py` a `115058c9`, blob `65626608`; uscita 1)*.
+- **K-H FALLISCE sui due stati:**
+  - 11500: `+7.2489941661e+05` contro `+1.0698657564e+05` del log;
+  - 11750: `+7.2476054535e+05` contro `+1.0581315752e+05`.
+- **K-norma, K-norma-media e K-zero PASSANO** *(2.2e-16, 2.2e-16 e 0)*: la norma e' conservata con la media e col nato vuoto, e le estremita' del nato vuoto sono 0.
+- **La causa, dal codice:** nella corsa `salva` *(che scrive l'`H` del log)* e `NS.nasci` *(che calcola H0, H1 e il candidato)* girano dentro `dopo`, cioe' dentro `ciclo`, cioe' dentro `RF.col_nucleo(MV, P0)` e `MV.forma_esplicita(V2D.F1.FORMA_OGG)`. Il mio script calcola `energia_chi_v2` FUORI da quei contesti, quindi con un'altra forma dei termini.
+- **I numeri del primo giro** *(19 rigiocate; DH > 0 col vuoto 2 e con la media 4; i DH medi -62.5 e -40.3)* **NON VALGONO.** Non li uso per il paletto.
+- **La cura** *(un commit a se')*: lo stesso calcolo dentro i due contesti, come `ciclo`. K-H deve passare prima di leggere qualunque DH.
