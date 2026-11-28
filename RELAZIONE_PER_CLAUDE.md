@@ -29867,3 +29867,21 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **Un vincolo del codice:** `posizioni.cresci` vuole un nodo per volta, quindi serve una `cresci` a due nodi fuori dal nucleo.
 
 **FERMO su H2-2** *(`regola_coppia` e i casi noti)* finche' Luca non decide N1-N3. **La ripresa C_R3 continua.**
+
+## [M1233] E [M1236] LETTE (DECISIONI DI LUCA 12:33 E 12:36): CP2 DUE VOLTE (UNO E DUE); C'' E C' IN CODA; C''' IL NATO VUOTO E LE LETTURE C-4 PER QUATTRO REGOLE. N1-N3 RESTANO APERTI, E PER IL NODO SINGOLO «PER LATO» SERVE UNA SCELTA IN PIU' *(scritto alle 2026-11-28 12:37)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1233_M1233.md` *(guardiano `d9e7b114`)* e `2026-11-28_1236_M1236.md` *(`1305546e`)*. Idempotenza: `git log --all --grep` trova SOLO la posta.
+
+**Che cosa si puo' fare SUBITO** *(senza decisioni nuove)*:
+- la contabilita' della norma di `psi` nelle nascite di C *([M1236]: la regola di oggi dal codice e il numero)*;
+- a C_R3 chiusa *(oggi e' a k 17883)*: la riga CHIUSO, le letture C-4 di C, e il video fino a 18000 sulla release `media`.
+
+**Che cosa aspetta Luca:**
+1. **N1-N3 della carta di H-2** *(`3c8d940b`)*: il campo `A` sui sette archi, le posizioni a 1/3 e 2/3, `E` e Gauss. **Ne' [M1233] ne' [M1236] li decidono.** Senza N1-N3 la coppia non si scrive, e quindi niente CP1, CP2-due e C'.
+2. **(N5, nuova) il nodo singolo «con l'eredita' per lato»** *(CP2-uno, C'', C''')*. Per la coppia il lato e' chiaro *(`n1` da `i`, `n2` da `j`)*. Per UN nodo, sugli archi `n - k` e `n - l`, l'estremita' del nato eredita quella di `i` *(`h(i -> k)`)* o quella di `j` *(`h(j -> k)`)*? Tutte e due danno `s = -1` nel fresco *(CP-arco passa in ogni caso)*, ma fuori dal fresco sono diverse. Le vie:
+   - (a) tutto dal lato di `i`;
+   - (b) `n - k` dal lato di `i` e `n - l` dal lato di `j`;
+   - (c) dal lato dell'estremo dell'arco con `|Theta|` maggiore.
+   E per `n - i`, `n - j`: come oggi *(`nasci_array` copia le estremita' dell'arco tolto)*.
+   **Senza N5 non si scrivono CP2-uno, C'' e C'''.**
+3. **Un'osservazione sull'ordine di [M1233]:** CP2-uno e CP2-due vanno prima di C'', C' e C'''. Tutti e tre dipendono da N1-N3 e da N5.
