@@ -29989,3 +29989,19 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **C''' puo' partire** quando la sua regola c'e' *(N5 (a) per `phi`: ora deciso)*.
 
 **I due giri falliti prima di questo** *(`98025851`: l'energia fuori dai contesti del ciclo; `b5d69e0f`: `U` non riscritto)* sono miei errori, entrambi presi da K-H.
+
+## [M1249] H2-2, I CASI NOTI A LIVELLO DI ARRAY: 8 SU 8 -- LA COPPIA (CP1, CP1-neg, CP-D1, CP-A AL BIT, CP-ori, CP-vec) E IL NODO «PER LATO» (CP-arco (a) E (a')) *(scritto alle 2026-11-28 13:09)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/coppia_noto.txt` *(`coppia_noto.py` a `a2cb9bed`; `mitosi_coppia.py` a `1e5a1322`; uscita 0)*. Sul vuoto fresco della scena, l'arco 39123 *(i 13041, j 13203, k 13204, l 13040)*.
+- **CP1:** i 6 triangoli nuovi a pi *(delta 0)*, nessun arco nuovo sotto `1e-6`, il cammino col segno `s_ij`;
+- **CP1-neg** *(deve fallire, e fallisce)*: con `B` rovesciato, `(n1, n2, k)` e `(n1, n2, l)` vanno a `delta = pi`;
+- **CP-D1:** i sette archi hanno `s = -1`, uguale a P3 a meno del gauge;
+- **CP-A** *(un `A` casuale su ogni arco del toro)*: il cammino `i -> n1 -> n2 -> j` = `A(i -> j)` AL BIT *(-0.8192120132240146)*; `B` dei triangoli di lato e' 0 esatto, quello di mezzo e' il vecchio *(-1.916676 e 2.198174)*;
+- **CP-ori:** i triangoli passano da 52488 a 52492 *(+4)*, 6 nuovi, ogni arco nuovo percorso nei due versi;
+- **CP-vec:** la chiusura e' 5.6e-17;
+- **CP-arco (a) e (a'):** il nodo solo dal lato di `i` *(e di `j`)* ha i 4 archi con `s = -1`, i 4 triangoli a pi *(delta <= 4.4e-16)*, nessun buco. **(a) e (a') differiscono in 4 estremita' su 157470;** la chiralita' si legge in CP2.
+
+**Che cosa manca prima di CP2:**
+- **l'applicazione nel MOTORE vero:** la coppia cresce di due nodi *(`mot.cresci` con 2, le posizioni a 1/3 e 2/3 invece di `posizioni.cresci` che ne vuole uno, il campo orientato con `ori_coppia`, `A` da `A_coppia`, `E = 0` e Gauss, `psi` per lato e `_fattore`, `chi` e `pi` a 1/3 e 2/3, `Theta` 0)*; lo stesso per il nodo «per lato» *(la `candidato` di oggi con `estremita_lato` al posto della media su `phi`)*;
+- **CP-cont** *(P9: `H` del candidato = `H` riletto dal motore, entro `1e-12`)*;
+- **CP0** e **CP2**.

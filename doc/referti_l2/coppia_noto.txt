@@ -1,0 +1,16 @@
+======================================================================================================================================
+[M1226]/[M1249] H2-2: I CASI NOTI DELLA COPPIA E DEL NODO «PER LATO» (l'arco 39123 del vuoto fresco); nessun tick
+======================================================================================================================================
+  la stella: i 13041, j 13203, k 13204, l 13040; n1 26244, n2 26245
+  DEVE: (CP1) i 6 triangoli nuovi a flusso pi, nessun arco nuovo con |phi| < 1e-6, il cammino i - n1 - n2 - j col segno s_ij PASSA triangoli [(13040, 13041, 26244), (13040, 13203, 26245), (13040, 26244, 26245), (13041, 13204, 26244), (13203, 13204, 26245), (13204, 26244, 26245)]; delta ['0.0e+00', '0.0e+00', '4.4e-16', '0.0e+00', '0.0e+00', '0.0e+00']; |phi| min 1.000e+00; cammino -1, s_ij -1
+  DEVE: (CP1-neg) DEVE FALLIRE: B = -s_ij (l'estremita' di n2 su n1 - n2 rovesciata): due triangoli NON a pi     PASSA delta ['0.00', '0.00', '3.14', '0.00', '0.00', '3.14']
+  DEVE: (CP-D1) i sette archi con s = -1 (P3 a meno del gauge su n1, n2): il cammino = s_ij e i 6 a pi           PASSA s [-1, -1, -1, -1, -1, -1, -1]
+  DEVE: (CP-A) A casuale: il cammino i -> n1 -> n2 -> j = A(i -> j) AL BIT; B di lato 0 e di mezzo il vecchio entro 1e-12 PASSA cammino np.float64(-0.8192120132240146) contro np.float64(-0.8192120132240146); B di lato max 0.0e+00; mezzo -1.916676 / 2.198174 contro -1.916676 / 2.198174
+  DEVE: (CP-ori) ogni arco nuovo percorso nei due versi dai suoi due triangoli; i triangoli +4                   PASSA triangoli 52488 -> 52492; nuovi 6
+  DEVE: (CP-vec) i vettori d'arco chiudono ogni triangolo nuovo entro 1e-12                                      PASSA max 5.6e-17
+--------------------------------------------------------------------------------------------------------------------------------------
+  DEVE: (CP-arco, (a)) il nodo solo dal lato di i: i 4 archi nuovi con s = -1, i 4 triangoli a pi, nessun buco   PASSA s [-1, -1, -1, -1]; delta ['0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00']; |phi| min 1.000e+00
+  DEVE: (CP-arco, (a')) il nodo solo dal lato di j: i 4 archi nuovi con s = -1, i 4 triangoli a pi, nessun buco  PASSA s [-1, -1, -1, -1]; delta ['4.4e-16', '0.0e+00', '0.0e+00', '0.0e+00']; |phi| min 1.000e+00
+  (a) contro (a'): 4 estremita' diverse su 157470 (nel fresco: entrambe a pi; la chiralita' si legge in CP2)
+### 8 DEVE: 8 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
