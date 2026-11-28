@@ -1,0 +1,18 @@
+======================================================================================================================================
+[M1506] CP2-chi, LA LETTURA: le soglie di CP2 {'rho_per_tick': 1e-09, 'J': 1e-06, 'delta': 1e-09, 'norma': 1e-12}; l'ammaccatura <= 2 x la deriva di zero; |pi| < 1e-9
+======================================================================================================================================
+  CP2-chi-zero: phi: rho ok, max |J| 5.99e-16, max delta 3.24e-14, la norma 2.44e-13 -> ok; chi: l'ammaccatura max 1.000e+00 volte zero (ok), max |pi| 4.15e-15 -> ok
+  CP2-chi-a   : phi: rho NO, max |J| 1.41e-02, max delta 1.33e-01, la norma 1.51e-13 -> NO; chi: l'ammaccatura max 1.444e+297 volte zero (NO), max |pi| 1.45e-05 -> NO
+  CP2-chi-ap  : phi: rho NO, max |J| 1.41e-02, max delta 1.33e-01, la norma 1.51e-13 -> NO; chi: l'ammaccatura max 1.444e+297 volte zero (NO), max |pi| 1.45e-05 -> NO
+  CP2-chi-due : phi: rho NO, max |J| 3.26e-02, max delta 1.71e-01, la norma 1.50e-13 -> NO; chi: l'ammaccatura max 2.702e+297 volte zero (NO), max |pi| 2.87e-05 -> NO
+  DEVE: (CP2-chi-zero) il vuoto senza nascite passa le soglie di phi                                             PASSA 
+### IL VERDETTO (CP2 di tick_GU: nessuna passa, ded5dd03; CP2-chi: phi {'zero': True, 'a': False, 'ap': False, 'due': False}, chi {'zero': True, 'a': False, 'ap': False, 'due': False})
+### 1 DEVE: 1 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
+### I VALORI ASSOLUTI DELL'AMMACCATURA (uno script sui letture.json, dopo la lettura):
+zero ammaccatura max 2.746e-13 (anello [0,2) a 500: 1.964e-13); |pi| max 4.150e-15; ammaccatura a 500 per anello: 1.96e-13 1.96e-13 2.00e-13 2.05e-13 2.14e-13 2.22e-13 2.36e-13 2.52e-13 2.60e-13 2.75e-13
+a    ammaccatura max 1.512e-03 (anello [0,2) a 500: 1.512e-03); |pi| max 1.455e-05; ammaccatura a 500 per anello: 1.51e-03 1.17e-03 9.98e-04 8.88e-04 8.02e-04 7.35e-04 6.80e-04 6.33e-04 5.93e-04 5.56e-04
+ap   ammaccatura max 1.512e-03 (anello [0,2) a 500: 1.512e-03); |pi| max 1.455e-05; ammaccatura a 500 per anello: 1.51e-03 1.17e-03 9.98e-04 8.88e-04 8.02e-04 7.35e-04 6.80e-04 6.33e-04 5.93e-04 5.56e-04
+due  ammaccatura max 2.822e-03 (anello [0,2) a 500: 2.822e-03); |pi| max 2.868e-05; ammaccatura a 500 per anello: 2.82e-03 2.16e-03 1.86e-03 1.65e-03 1.50e-03 1.37e-03 1.27e-03 1.19e-03 1.11e-03 1.05e-03
+zero: ammaccatura max 2.746e-13 (la deriva del vuoto a chi_eq)
+a contro ap identici in tutte le letture: False

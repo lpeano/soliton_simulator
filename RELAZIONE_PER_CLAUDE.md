@@ -30229,3 +30229,31 @@ Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e
 **Durante le corse non si toccano:** `corse_h2.py`, `cp2_lungo.py`, `cp2_chi.py`, `cp2_vuoto.py`, `cp0_tick.py`, `nascita_coppia.py`, `mitosi_coppia.py`, `flusso_nascite.py`, `nato_vuoto_energia.py`, `corpo_fuso_mitosi.py`, `mitosi_regola*.py` e i moduli che importano.
 
 **A corse chiuse:** la lettura di CP2-chi; la lettura (alfa)-(gamma) delle CP2 a 5000; C-4 a quattro regole *(`lettura_c4.py`)* sulle lunghe; il verdetto di H-2 riscritto *([M1513])*.
+
+## [M1506] CP2-chi, LA LETTURA: LO STESSO VERDETTO DI CP2 (ZERO PASSA TUTTO; (a), (a') E LA COPPIA NO, SU phi E SU chi). LA NASCITA AMMACCA chi A LUNGO RAGGIO, CIRCA IN PROPORZIONE AI NODI NATI: L'IMPRONTA GRAVITAZIONALE C'E' *(scritto alle 2026-11-28 15:56)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp2_chi.txt` *(`cp2_chi.py lettura` a `de599a03`, uscita 0; e i valori assoluti con uno script sui `letture.json`)*.
+
+**Su `phi`** *(le soglie di CP2)*:
+- la zero passa *(J 6.0e-16, delta 3.2e-14, la norma 2.4e-13)*;
+- (a) e (a') no *(J 1.41e-02, delta 0.133)*; la coppia no *(J 3.26e-02, delta 0.171)*.
+- **Col tick di C il disturbo di `phi` e' dello stesso ordine di quello di `tick_GU`** *(`ded5dd03`)*.
+
+**Su `chi`** *(l'IMPRONTA)*:
+- la zero ha una deriva massima di 2.7e-13, e `|pi|` 4.2e-15;
+- **(a):** l'ammaccatura `|chi - chi_eq|` a k 500 va da 1.51e-03 *(r < 2)* a 5.56e-04 *(r 18-20)*; `|pi|` max 1.5e-05;
+- **la coppia:** da 2.82e-03 a 1.05e-03; `|pi|` max 2.9e-05;
+- **la coppia ammacca circa 1.87 volte il nodo solo, cioe' circa in proporzione ai nodi nati** *(per nodo: 0.93)*;
+- **l'ammaccatura e' a lungo raggio:** a r 18-20 vale ancora il 37% di quella al centro.
+- **[M1506]: «invisibile a phi ma non a chi»?** NO: non invisibile a nessuno dei due. **La nascita lascia un'impronta in `chi`** *(un'«impronta gravitazionale»)*, di circa 1.5e-3 per nodo nato a 500 tick, che decresce lentamente col raggio.
+
+**(a) contro (a')** coincidono a tutte le cifre stampate, ma NON al bit *(lo dice lo script)*: nessuna chiralita' visibile.
+
+**Il criterio di [M1513]** *(la pendenza su `[2500, 5000]` contro `[0, 500]`)* **NON si puo' applicare a corse di 500 tick:** e' il «passo dopo, dichiarato» della carta. **CP2-chi a 5000 tick** *(zero, (a), due)* va in coda come le CP2 lunghe.
+
+**Le previsioni del guardiano:**
+- «la coppia ammacca oltre soglia: 50%» -> SI';
+- «il nodo singolo anche: 50%» -> SI';
+- «se una sola, il singolo: 60%» -> non applicabile *(tutte e due)*.
+
+**Un difetto mio di stampa:** il rapporto «ammaccatura / zero» esce 1e297 dove la deriva della zero e' 0 esatto *(la divisione per 1e-300)*. Il criterio *(ammaccatura <= 2 x zero)* e' calcolato giusto; i valori assoluti stanno nel referto.
