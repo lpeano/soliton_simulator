@@ -30005,3 +30005,18 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **l'applicazione nel MOTORE vero:** la coppia cresce di due nodi *(`mot.cresci` con 2, le posizioni a 1/3 e 2/3 invece di `posizioni.cresci` che ne vuole uno, il campo orientato con `ori_coppia`, `A` da `A_coppia`, `E = 0` e Gauss, `psi` per lato e `_fattore`, `chi` e `pi` a 1/3 e 2/3, `Theta` 0)*; lo stesso per il nodo «per lato» *(la `candidato` di oggi con `estremita_lato` al posto della media su `phi`)*;
 - **CP-cont** *(P9: `H` del candidato = `H` riletto dal motore, entro `1e-12`)*;
 - **CP0** e **CP2**.
+
+## [M1249] UN FATTO PER C'' E C''': IL FLIP CON LA MEDIA DI OGGI RIFA' I BUCHI. DOPO IL NODO «PER LATO» L'ARCO n - m ESCE CON |phi| = 0 IN TUTTI GLI 8 CASI; SERVE UNA SCELTA (N6). E IL TICK DI CP0 *(scritto alle 2026-11-28 13:16)* [[PROGETTO-MITOSI]]
+
+**La sonda** *(fuori dal repo; il fresco, l'arco 39123; `mitosi_coppia.estremita_lato` (a) e (a'), poi `flip_array(..., "ampiezza", "stella")` sui quattro lati)*:
+- **in tutti gli 8 casi l'arco nuovo `n - m` ha `|phi| = 0`** su un'estremita' o su tutte e due;
+- due dei cinque triangoli del nato diventano non misurabili *(`nan`)*.
+- **La causa, dal codice** *(`mitosi_regola.flip_array`)*: `mn = 0.5 (x[h(n -> x)] + x[h(n -> y)])` e `mm = 0.5 (x[h(m -> x)] + x[h(m -> y)])`. Nel fresco le due estremita' di `m` verso `x` e verso `y` sono opposte, come quelle di `k` nella nascita: **la stessa media distruttiva.**
+- **[M1249] e [M1233] dicono «niente medie fra estremita' opposte, in nessuna delle due regole»; il flip della nascita singola non e' ancora deciso.** La coppia NON ha flip *(D5)*, quindi CP2-due non e' toccato; nemmeno CP2-uno, che e' UNA nascita forzata senza flip. **Lo sono C'' e C'''**, che girano con `regola_r3`, cioe' col flip.
+
+**LA DOMANDA (N6), il flip per la nascita singola «per lato»:**
+- (a6) sull'arco `n - m` l'estremita' di `n` = la sua verso `x` e quella di `m` = la sua verso `x` *(«dal lato di `x`», il primo nodo del lato girato: arbitrario come N5)*;
+- (b6) come (a6) ma dal lato del nodo da cui il nato eredita *(`i` per (a))*, quando e' nel lato girato;
+- (c6) C'' e C''' SENZA flip *(sempre `nas`)*: cambia la regola di C in un secondo punto, quindi non e' piu' «una variabile alla volta».
+
+**CP0:** il «tick del vuoto di [M0106]» e' il passo della mitosi *(`mitosi_rami_v2.ciclo`: `RC_.passo(k, t, 1.0, e)` col `cs` del punto fisso)*, una macchina diversa da `tick_chi_v2` *(`fase_a`, `cs = s N(chi)`)*. **Mi aspetto che NON coincidano al bit;** la lettera lo prevede *(si dichiara la differenza, e CP2 si fa col tick di [M0106])*. Lo costruisco insieme all'applicazione nel motore *(il pezzo dopo)*.
