@@ -104,12 +104,12 @@ def main():
         if nome not in T:
             continue
         da = T[nome]["S"][11750]["meta"].get("da", "")
-        esito("(L-partenza) %s: il meta 'da' = M0026/C/stato_011500, e il suo sha1 = il .sha1 accanto" % nome[:3],
+        esito("(L-partenza) %s: il meta 'da' = M0026/C/stato_011500, e il suo sha1 = il .sha1 accanto" % nome.split()[0],
               os.path.normcase(os.path.abspath(da)) == os.path.normcase(PARTENZA) and open(PARTENZA + ".sha1", encoding="utf-8").read().split()[0] == sha, sha[:8])
         fin = [re.match(r"^### \S+: il codice (\d+); nascite (\d+)", r) for r in open(os.path.join(LOGD, logs[1]), encoding="utf-8", errors="replace")]
         fin = [m for m in fin if m]
         nl = int(fin[-1].group(2)) if fin else None
-        esito("(L-nascite) %s: il registro = meta di stato_018000 = la riga finale del log (codice 0)" % nome[:3],
+        esito("(L-nascite) %s: il registro = meta di stato_018000 = la riga finale del log (codice 0)" % nome.split()[0],
               bool(fin) and fin[-1].group(1) == "0" and len(T[nome]["B"]) == T[nome]["S"][18000]["meta"].get("nascite") == nl,
               "%d, %s, %s (eventi: per C' una coppia = 2 nodi)" % (len(T[nome]["B"]), T[nome]["S"][18000]["meta"].get("nascite"), nl))
     nb = len([b for b in C["B"] if b["k"] <= 18000])
@@ -130,15 +130,17 @@ def main():
     print("### le nascite rispetto all'asse y (dallo stato salvato prima): per 1000, la mediana della distanza dal centro e dall'asse")
     for nome, t in T.items():
         dc, da, kk = [], [], []
-        for b in t["B"]:
-            if b["k"] > 18000:
+        # ### [M1513] (cura di f319aa2c) un NATO = una voce: per C' `pos` e' la coppia `[[x1, y1], [x2, y2]]`, e la mappa e il ritmo contano NODI
+        nati = [(b["k"], p) for b in t["B"] for p in (b["pos"] if np.ndim(b["pos"]) == 2 else [b["pos"]])]
+        for bk, pos in nati:
+            if bk > 18000:
                 continue
-            ks = ((b["k"] - 1) // 250) * 250
+            ks = ((bk - 1) // 250) * 250
             s = t["S"][max(ks, 11500)]
-            d = np.asarray(TO.scarti(np.array([b["pos"][0]]), np.array([b["pos"][1]]), s["c"][0], s["c"][1], L))[0, :2]
+            d = np.asarray(TO.scarti(np.array([pos[0]]), np.array([pos[1]]), s["c"][0], s["c"][1], L))[0, :2]
             dc.append(float(np.hypot(*d)))
             da.append(abs(float(d[0])))
-            kk.append(b["k"])
+            kk.append(bk)
         dc, da, kk = np.array(dc), np.array(da), np.array(kk)
         for a in range(11000, 18000, 1000):
             q = (kk >= a) & (kk < a + 1000)
