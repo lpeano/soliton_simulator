@@ -668,3 +668,14 @@
 - **I casi noti:**
   - (L-S1) `R` di `d1L/stato_011500` = `R` di `M0026/C/stato_011500` *(prima della prima nascita, k 11588: C e d1L hanno la stessa dinamica, e lo stato deve essere AL BIT)*;
   - (L-nascite) le nascite del registro con `k <= 18000` = `meta["nascite"]` di `C_R3/stato_018000` = 963.
+
+## H-2, N1-N5 DECISE *([M1249], DECISIONE DI LUCA 2026-11-28 `12:49`, dalla posta, guardiano `8fadabaa`; integra la carta «H-2, LE SCELTE DECISE E LA REGOLA ARCO PER ARCO»)* [[PROGETTO-MITOSI]]
+
+- **N1** *(la proposta di CC)*: `A(n1 -> n2) = A(i -> j)`; `A(i -> n1) = A(n2 -> j) = 0`; `A(n1 -> k) = A(i -> k)`, `A(n1 -> l) = A(i -> l)`, `A(n2 -> k) = A(j -> k)`, `A(n2 -> l) = A(j -> l)`. **Il caso noto (CP-A):** la circolazione del cammino `i -> n1 -> n2 -> j` = `A(i -> j)` AL BIT, e `B` dei sei triangoli = 0 per i triangoli di lato e il vecchio per quello di mezzo, entro `1e-12`.
+- **N2:** `n1` a 1/3 e `n2` a 2/3 lungo `i - j`, coi versori dalle posizioni.
+- **N3:** `E = 0` sui sette archi, poi Gauss come la nascita singola.
+- **N4:** derivato, come scritto.
+- **N5, il nodo singolo «per lato»** *(CP2-uno, C'', C''')*: **(a) tutto dal lato di `i`** *(`i = ii[a]`, l'orientamento dell'arco com'e' nello stato)*. Sugli archi `n - k` e `n - l` l'estremita' del nato eredita `phi[h(i -> k)]` e `phi[h(i -> l)]`, e la controparte su `k`, `l` e' `phi[h(k -> i)]` e `phi[h(l -> i)]`; `n - i` e `n - j` come oggi. **E' DICHIARATO ARBITRARIO.**
+  - CP2-uno si fa DUE volte: (a), e la speculare **(a')** tutto dal lato di `j`.
+  - Se (a) e (a') differiscono oltre le soglie di CP2, la regola a un nodo e' CHIRALE: si scrive, ed e' un argomento per la coppia, dove il lato e' intrinseco.
+- **L'ordine:** CP0, poi CP2-uno (a) e (a'), poi CP2-due; poi C'', C' e C''' in coda insieme.

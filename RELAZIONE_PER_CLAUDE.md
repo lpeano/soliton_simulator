@@ -29955,3 +29955,15 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **il nato vuoto costa MENO** *(DH piu' negativo)* in 13 casi su 19 *(un conto a mano sulla tabella: si rifa' nello script del terzo giro)*.
 
 **[M1236] corretta alle 12:40** *(«non e' persa, va nello spazio»)*: un DH > 0 non ferma piu'. Il libro mastro e' `H + E_spazio`; si ferma SOLO se il costo non segue lo stato locale, o se il resto non contato supera il doppio di C. Quelle letture si fanno su tutte e quattro le regole, a corse fatte.
+
+## [M1249] LETTA (DECISIONE DI LUCA 12:49): N1, N2, N3 COME PROPOSTI, N5 = (a) TUTTO DAL LATO DI i (ARBITRARIO), CP2-UNO DUE VOLTE (a) E (a'); SI SBLOCCA H2-2. E [M1236] CORRETTA ALLE 12:40 (IL LIBRO MASTRO: E_spazio COL SEGNO) *(scritto alle 2026-11-28 12:59)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_1249_M1249.md` *(guardiano `8fadabaa`)*, e la correzione di [M1236] *(`d0fe5d7c`)*. Idempotenza: `git log --all --grep "[M1249"` trova SOLO la posta.
+
+**Le scelte** sono scritte nella carta, «H-2, N1-N5 DECISE».
+
+**Il piano:**
+1. `regola_coppia` e `nasci_coppia` *(nuove, fuori dal nucleo)* coi casi noti CP1, CP1-neg, CP-D1, CP-A e CP-cont;
+2. la regola a un nodo «per lato» (a) e (a') *(una `regola_lato`, nuova)*, col caso noto CP-arco;
+3. CP0, poi CP2-uno (a), (a') e CP2-due;
+4. C'', C' e C''' in coda insieme.
