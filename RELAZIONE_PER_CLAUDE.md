@@ -29831,3 +29831,17 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 **Per Luca** *(aggiunta a D1 della carta di H-2)*: la regola d'arco «`s = -1` su ogni arco nuovo» vale nel fresco; nel corpo `|phi|` e' intorno a 0.5 e il segno non e' `+-1`. Le decisioni D1-D7 *(e se provare CP2 anche col nodo solo e la regola d'arco, come controllo)* tornano a Luca **prima di ogni codice di H-2.**
 
 **FERMO su H-2.**
+
+## [M1226] LETTA (DECISIONE DI LUCA 12:26), E IL PUNTO 0: [M1159] FATTO -- gh OK (lpeano, SCOPE repo), LA RELEASE media, M0026_C_corpo_fuso_nascite.mp4, 2171692 BYTE, sha256 8bdfd9d8..., L'URL; IL PARAGRAFO 14 «I BINARI» IN CLAUDE.md *(scritto alle 2026-11-28 12:29)* [[PROGETTO-MITOSI]]
+
+**La posta:** `guardiano/posta/2026-11-28_1226_M1226.md` *(guardiano `7886595c`)*. Idempotenza: `git log --all --grep "[M1226"` trova SOLO la posta. **L'ordine:** (0) la release, (1) la carta di H-2 con le scelte D1-D7 decise, (2) `regola_coppia` e i casi noti, (3) CP0 e CP2, (4) C' in coda quando C_R3 e' chiusa.
+
+**[M1159] FATTO:**
+- **gh:** nella shell `gh` non e' nel PATH *(la sessione e' piu' vecchia dell'installazione)*; col percorso intero `C:\Program Files\GitHub CLI\gh.exe` e' la versione 2.106.0. `gh auth status` dice «Logged in to github.com account lpeano», con gli scope `'gist', 'read:org', 'repo', 'workflow'`.
+- **La release:** `media` non c'era, ed e' creata: `https://github.com/lpeano/soliton_simulator/releases/tag/media`.
+- **Il file:** `M0026_C_corpo_fuso_nascite.mp4`, 2171692 byte, `sha256:8bdfd9d89cad1f49fde5e191ee3f0fdd6de66bd696d5e575f3d6abdbb1b8e0b9` *(uguale al file locale, `sha256sum`)*. L'url e' `https://github.com/lpeano/soliton_simulator/releases/download/media/M0026_C_corpo_fuso_nascite.mp4`.
+- **Un errore mio, corretto subito:** il primo caricamento usava `file#nome`, che in `gh` e' l'ETICHETTA dell'asset, non il nome. L'asset e' uscito `anima_corpo_fuso_nascite.mp4`; l'ho ricaricato da una copia gia' col nome giusto *(su E:)* e ho tolto l'asset sbagliato *(caricato da me pochi secondi prima)*.
+- **CLAUDE.md:** il paragrafo 14 «I BINARI», in tre righe, col dettaglio in `doc/REGOLE/par14.md` *(la struttura a due livelli lo chiede; la lettera diceva «solo CLAUDE.md e la relazione»: il file di dettaglio e' in piu', e lo dichiaro)*. CLAUDE.md passa da 360 a 367 righe.
+- **`csv/_struttura_regole.py`:** il controllo dei rimandi PASSA *(profondita' 1)*. La conservazione FALLISCE, ma per una causa che c'era gia': il punto `1. RAGIONAMENTO PRELIMINARE`, ribattezzato `1. LE PREMESSE DAL CODICE` *(Luca, 2026-10-28)*, contro il blob vecchio `da79cc1`. Il mio titolo 14 risulta fra le aggiunte lecite.
+
+**Un errore di processo mio:** un comando di lettura conteneva `git stash list`. H-STASH l'ha BLOCCATO prima che partisse; e' la seconda volta in questa sessione.

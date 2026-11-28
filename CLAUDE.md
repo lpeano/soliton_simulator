@@ -358,3 +358,10 @@ tabella**, non aggirare il controllo.
 **solo come controllo di servizio ESPLICITO, mai come risultato.** ### 📌 **IL PIANO CORRENTE: `doc/PIANO_2D_3D.md`** *([[PIANO-2D-3D]], Luca, `2026-10-23`)*: **2D per le proprieta' locali del passo, 3D per le leggi globali.**
 
 > **IL DETTAGLIO:** **`doc/REGOLE/par13.md`**.
+
+## 14. I BINARI *(Luca, [M1159] 2026-11-28 11:59; [M1226] 12:26)*
+
+I video e gli stati che si passano al guardiano o a Luca vanno sulla release **`media`** di GitHub, **mai nel repo**; il presidio dei
+non tracciati e il `.gitignore` restano. Il nome del file porta l'etichetta davanti (`M0026_C_...`); gli aggiornamenti: stesso nome, `--clobber`.
+
+> **IL DETTAGLIO:** **`doc/REGOLE/par14.md`**.
