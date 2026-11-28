@@ -1,0 +1,31 @@
+======================================================================================================================================
+[M1226] CP2, I CASI NOTI DELLE LETTURE E DELLE TRE NASCITE FORZATE (nessun tick)
+======================================================================================================================================
+  DEVE: (K-zero) a k 0: J = 0 in ogni anello (theta = 0 per costruzione)                                         PASSA max |J| 0.0e+00
+  DEVE: (K-zero) a k 0: tutte le placchette a pi (delta < 1e-9) dopo la nascita forzata                          PASSA max delta 4.4e-16; nati []
+  DEVE: (K-Jneg) DEVE FALLIRE lo zero: una fase radiale exp(i 0.01 r) da' |J| >= 1e-6 in qualche anello          PASSA max |J| 2.938e-02
+Traceback (most recent call last):
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\cp2_vuoto.py", line 226, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\cp2_vuoto.py", line 219, in main
+    return noto()
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\cp2_vuoto.py", line 128, in noto
+    C, MT, X, Lp, centro, nati = scena_e_nascita(Z, modo)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\cp2_vuoto.py", line 78, in scena_e_nascita
+    b, Lp = NS.nasci(Z, C, ARCO, 0, "forzata (CP2-uno %s)" % modo, Lp)
+            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\corpo_fuso_mitosi.py", line 130, in nasci
+    R, S = self.regola(Z, C, int(a), "stella")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\cp2_vuoto.py", line 50, in regola_nas
+    nas = MR2.candidato(Z, C, a, None, giro)
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\corpo_fuso_mitosi.py", line 100, in cand
+    r = orig(Z_, C_, a, lato, regola, fattore, inverti)
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\mitosi_regola_v2.py", line 213, in candidato
+    res_senza = residuo(g, rho3)
+  File "E:\soliton_lavoro\wt_mitosi\doc\referti_l2\mitosi_regola.py", line 256, in residuo
+    return float(np.max(np.abs(G))) / (g.e * float(rho.max()))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero

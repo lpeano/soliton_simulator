@@ -30125,3 +30125,12 @@ La riga APERTO di `m1446-M0026_C_R3` e' in `doc/REGISTRO_CORSE.md`; il log e' `c
 - **(A) contro (B):** `phi_h` differisce di 1.902e-06 *(relativo, `max |phi|` = 1)*; `psi_h`, `A`, `E` sono AL BIT *(tutti 0: niente materia, niente sorgente)*. In 10 tick `phi_h` si muove di 1.414.
 - **La causa** *(una lettura: il conto lo rifarebbe un test dedicato)*: col `chi` non nullo `N = exp(-kappa chi)` non e' 1, quindi `cs = s N` e la fase (a) `CT.fase_a(..., N)` cambiano la fase di `phi`. `tick_GU` ha `N = 1` esatto nel vuoto *(la legge `rho_c` con `rho = 0`)*.
 - **La lettera:** «se no, si dichiara la differenza e CP2 si fa col tick di [M0106]». **CP2 usa `tick_GU`.** La mia previsione *(«non coincidono»)* era giusta, quella del guardiano *(«CP0 al bit: 70%»)* no.
+
+## [M1226] CP2, I CASI NOTI: K-zero E K-Jneg PASSANO; LA PRIMA NASCITA FORZATA NEL VUOTO CADE (ZeroDivisionError IN mitosi_regola.residuo: max rho = 0). LA CURA: IL RESIDUO ASSOLUTO DI D2 ANCHE PER IL CANDIDATO, SOLO IN CP2 *(scritto alle 2026-11-28 14:36)* [[PROGETTO-MITOSI]]
+
+**Il referto:** `doc/referti_l2/cp2_vuoto_noto_fallito.txt` *(`cp2_vuoto.py` a `393b6ccb`; uscita 1)*.
+- **PASSANO:** K-zero *(J = 0 a k 0; delta 4.4e-16)* e K-Jneg *(una fase radiale da' `|J|` 2.938e-02, quindi lo zero puo' fallire)*.
+- **CADE:** la prima nascita forzata *(il modo `a`)*: `mitosi_regola.residuo` = `max |div E - e (rho - media)| / (e max rho)`, e nel vuoto `max rho = 0`.
+- **Perche' prima non si era visto:** nel vuoto non era mai nato niente *(F e [M0106]: 0 nascite)*. E' lo stesso inciampo di F *(`81f5df7f`)*, che `MV2.d2()` cura SOLO per `Campi.residuo`.
+
+**La cura** *(un commit a se')*: dentro CP2 `mitosi_regola.residuo` *(e il nome importato in `mitosi_regola_v2`)* diventa il residuo ASSOLUTO di D2 *(senza la divisione)*, e `MV2.d2()` si chiama come in F. **Il residuo del candidato e' una diagnostica:** non entra nella scelta ne' in `H`. Fuori da CP2 niente cambia.
