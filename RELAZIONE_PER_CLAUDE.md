@@ -30215,3 +30215,11 @@ Le righe APERTO sono in `doc/REGISTRO_CORSE.md`; i log stanno in `controllo/M144
 **La posta:** `2026-11-28_1513_M1513.md` *(guardiano `a5ba0c38`)*; idempotenza verificata. **La carta:** «DOPO CP2». Le soglie di (alfa)-(gamma) sono fissate li', prima dei numeri.
 - **CP2-chi e' in corsa** *(le quattro aperte dalle 15:13)* e importa `cp2_vuoto.py`: il prolungamento va in `cp2_lungo.py`, che lo importa soltanto.
 - **Il tetto:** 3 lunghe + 3 CP2 lunghe + 4 CP2-chi = 10. L'impegnabile si misura prima di metterle in coda.
+
+## [M1513] IN CODA: LE TRE LUNGHE (C'', C', C''' DA 11500 A 18000) E LE TRE CP2 A 5000 TICK (ZERO, (a), DUE); IMPEGNABILE 27.95/49.47 GB *(scritto alle 2026-11-28 15:21)* [[PROGETTO-MITOSI]]
+
+**La coda:**
+- `M1513_C_nodo_lato`, `M1513_C_coppia`, `M1513_C_vuoto` *(`corse_h2.py`, `8afa89a6`; K-R' dentro la corsa)*;
+- `M1513_CP2lungo_zero`, `_a`, `_due` *(`cp2_lungo.py`, `921d7c11`)*.
+
+Con le quattro CP2-chi in corsa sono 10, il tetto. L'impegnabile alle 15:21:19 e' di 27.95 GB liberi su 49.47 *(soglia 8)*; C: ha 24.72 GB. Il lanciatore le apre quando c'e' posto *(il freno a 4 GB)*.

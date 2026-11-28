@@ -3082,6 +3082,63 @@
     "due"
    ],
    "note": "[M1506] (DECISIONE DI LUCA 15:06) CP2-chi-due: il vuoto L 162 a chi_eq 15.9084 (K-eq senza rilassamento), 500 tick di tick_chi_v2, le letture ogni 50 in M1226/CP2chi_due; impegnabile nel registro (soglia 8)"
+  },
+  {
+   "nome": "M1513_C_nodo_lato",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/corse_h2.py",
+    "nodo_lato"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) C'' (il nodo per lato (a), R3, N6 b6') da M0026/C/stato_011500 a 18000 in M0026/C_nodo_lato; K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_C_coppia",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/corse_h2.py",
+    "coppia"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) C' (la coppia) da M0026/C/stato_011500 a 18000 in M0026/C_coppia; K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_C_vuoto",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/corse_h2.py",
+    "vuoto"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) C''' (il nato vuoto, (a)) da M0026/C/stato_011500 a 18000 in M0026/C_vuoto; K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_CP2lungo_zero",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_lungo.py",
+    "corsa",
+    "zero"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2 a 5000 tick, zero; K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_CP2lungo_a",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_lungo.py",
+    "corsa",
+    "a"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2 a 5000 tick, il nodo per lato (a); K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1513_CP2lungo_due",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/cp2_lungo.py",
+    "corsa",
+    "due"
+   ],
+   "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2 a 5000 tick, la coppia; K-R' dentro la corsa per le lunghe; alle 15:21:19 C: 24.72 GB liberi, impegnabile 27.95 GB liberi su 49.47 (soglia 8)"
   }
  ]
 }
