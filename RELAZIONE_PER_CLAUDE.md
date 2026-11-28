@@ -30478,3 +30478,16 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
   - un commit dello script e' stato rifiutato *(H-NON-TRACCIATI: il referto del primo giro non era tracciato)*, e il rigiro e' partito lo stesso, perche' il comando non guardava l'esito del commit;
   - **il referto cosi' prodotto portava il timbro «MODIFICATO rispetto a HEAD», e l'ho buttato.** Lo script e' stato committato in `03dd2563` e il referto rigirato;
   - d'ora in poi il rigiro parte solo dopo «COMMIT OK».
+
+### [M1346] (28/11, 2026-11-28 22:12) S0-3, LA VERIFICA B: SUL REGOLARE LE DIREZIONI INTRINSECHE = geo.n A 3.3e-16; SUL CRESCIUTO SI SEPARANO (99 PERCENTILE 48 GRADI, MAX 162) E 68 TRIANGOLI SU 54414 SONO ROVESCIATI NEL PIANO [[PROGETTO-MITOSI]]
+
+**FISICA ACCESA:** nessuna corsa *(lettura della scena di C e di `C_R3/stato_018000`)*.
+
+`m1346_verifica_B.py` con `connessione_spin.py` *(`d7334cba`)*, uscita 0, 2 DEVE su 2; `doc/referti_l2/m1346_verifica_B.txt`.
+- **Il regolare:** 52488 triangoli = 2V; ogni stella e' chiusa di 6. **`(cos, sin, 0)` intrinseco = `geo.n` entro 3.3e-16 su 157464 estremita'.** Le previsioni: del guardiano *(80%)* SI'; mia *(85%)* SI'.
+- **Il cresciuto** *(963 nascite, V 27207, E 81621, 54414 triangoli salvati)*:
+  - **l'orientamento salvato e' COERENTE:** `stelle()` chiude ogni stella senza contraddizioni;
+  - **nel piano delle posizioni 68 triangoli girano al contrario** *(0.12%)*: vicino alle nascite l'immersione nel piano NON e' fedele *(triangoli ripiegati)*;
+  - **la differenza fra l'angolo di `geo_n` e quello intrinseco:** mediana 0, 90 percentile 0, **99 percentile 48 gradi, max 162**. Per grado: 4 mediana 30 gradi; 5 18; 7 17.1; 8 15; anche il grado 6 ha un max di 150.
+  - 25060 nodi su 27207 hanno grado 6 e i vicini tutti di grado 6.
+- **Che cosa vuol dire per lo strato 1:** vicino ai difetti, `geo.n` *(il piano, usato dalla moneta `sigma . n` e dall'elicita')* e la connessione intrinseca R **non sono piu' coerenti**. Se R si accende con `geo.n` planare, la moneta ruota lo spin in un riferimento e il trasporto in un altro. **La coerenza vuole `geo.n` intrinseco**, `(cos, sin, 0)` di `2 pi k / g` dal riferimento, **e sul regolare e' la stessa cosa al bit.** La scelta e' per la carta dello strato 1 *(S0-5)*. La mia previsione *(sul cresciuto diversa: 95%)*: SI'.

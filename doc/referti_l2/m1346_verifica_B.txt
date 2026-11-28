@@ -1,0 +1,22 @@
+[TIMBRO] m1346_verifica_B.py  sha1-BYTE e48d5f9a  committato e pulito
+[TIMBRO] connessione_spin.py  sha1-BYTE e52e3aed  committato e pulito
+======================================================================================================================================
+[M1346] S0-3, LA VERIFICA B: le direzioni intrinseche (2 pi k / g dal riferimento, l'ordine dai triangoli orientati) contro geo.n
+======================================================================================================================================
+  DEVE: (B) il reticolo di base: 2 V triangoli (toro), ogni stella chiusa di 6                               PASSA V 26244, triangoli 52488
+  DEVE: (B) il reticolo di base: (cos, sin, 0) intrinseco = geo.n entro 1e-15, su ogni estremita'            PASSA max |differenza| 3.331e-16 (157464 estremita')
+--------------------------------------------------------------------------------------------------------------------------------------
+    il cresciuto: stato_018000.npz (nascite 963): V 27207, E 81621, triangoli salvati 54414; geo_n (163242, 3)
+    (lettura) i triangoli salvati antiorari nelle posizioni: 54346 su 54414 (0.9988)
+    (lettura) il cresciuto: |angolo di geo_n - intrinseco| per estremita' (gradi): mediana 0.000e+00, 90 percentile 0.000, 99 48.000, max 161.631; max |differenza vettoriale| 1.866e+00
+      i nodi di grado  4 (  204 estremita'): mediana 30.000 gradi, max 150.000
+      i nodi di grado  5 ( 3290 estremita'): mediana 18.000 gradi, max 126.000
+      i nodi di grado  6 (155628 estremita'): mediana 0.000 gradi, max 150.000
+      i nodi di grado  7 ( 2779 estremita'): mediana 17.143 gradi, max 122.143
+      i nodi di grado  8 ( 1032 estremita'): mediana 15.000 gradi, max 161.631
+      i nodi di grado  9 (  288 estremita'): mediana 20.000 gradi, max 110.000
+      i nodi di grado 10 (   10 estremita'): mediana 12.000 gradi, max 24.738
+      i nodi di grado 11 (   11 estremita'): mediana 9.465 gradi, max 16.364
+    (lettura) i nodi di grado 6 coi vicini tutti di grado 6: 25060 su 27207
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
