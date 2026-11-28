@@ -122,6 +122,15 @@ def main():
     print("    l'asse: sotto 30 gradi %.3f, 30-60 %.3f, sopra 60 %.3f; la mediana %.1f gradi" % (np.mean(a < 30), np.mean((a >= 30) & (a <= 60)), np.mean(a > 60), float(np.median(a))))
     print("    il dipolo dai gradi (i, j, k, l, n, m nel primo stato dopo): sotto 30 %.3f, 30-60 %.3f, sopra 60 %.3f (%d con p != 0); la carica dei sei nodi: %s" % (
         np.mean(ad < 30), np.mean((ad >= 30) & (ad <= 60)), np.mean(ad > 60), len(ad), " ".join("%d:%d" % (x, y) for x, y in zip(*np.unique(carica, return_counts=True)))))
+    # ### [M1330] (lettura aggiunta dopo d9124263) sul reticolo le direzioni sono TRE: gli angoli che ammette, e l'istogramma a 10 gradi
+    amm = []
+    vic = sorted(set(int(x) for x in np.concatenate([nodo0[1::2][nodo0[0::2] == n0["i"]], nodo0[0::2][nodo0[1::2] == n0["i"]]])))
+    for v in vic:
+        e = scarto(sb, v, m1s[n0["i"]], m2s[n0["i"]])
+        amm.append(round(angolo_y(np.array([-e[1], e[0]])), 6))
+    print("    il reticolo di base: gli angoli che l'asse k - l puo' avere con y (perpendicolari ai 6 archi del nodo i): %s" % sorted(set(amm)))
+    h, _e = np.histogram(a, bins=np.arange(0, 91, 10))
+    print("    l'istogramma dell'asse a 10 gradi (0-10, ..., 80-90): %s" % " ".join("%.3f" % x for x in h / len(a)))
     for a0 in range(11000, 18000, 1000):
         q = np.array([a0 <= b["k"] < a0 + 1000 for b in B])
         if q.any():
