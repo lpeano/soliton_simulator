@@ -30633,3 +30633,40 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **Le mie previsioni:** la frazione sui difetti sopra 0.5, SI' *(80%)*; il seme 2029 distingue sul nodo modello, SI' *(65%)*.
 
 **Con questo, per [M1420] punto 1, S0-4 e' chiusa e lo strato 0 e' FATTO.** S1-0 puo' partire, col pacchetto per primo. Prima, nella fila, viene V-A sull'asse s_v.
+## [M1420] V-A SULL'ASSE s_v: A OGNI s_v 4 BANDE PIATTE E 2 DISPERSIVE; c_phi CRESCE CON s_v (0.090 -> 0.707); IL FRESCO E' SEMPRE AUTOVETTORE DI UNA BANDA PIATTA, A FLUSSO pi; LE INCRESPATURE DEL FRESCO STANNO PER IL 99.95% NELLE PIATTE, CON LO STESSO PESO A OGNI s_v. FERMO: LA SCELTA DI s_v E' DI LUCA *(scritto alle 2026-11-29 14:38)* [[PROGETTO-MITOSI]]
+
+**Il mandato:** [M1420] punto 2 *(DECISIONE DI LUCA 14:20)*. Il task history `2d69261e`, lo script `51b050ad`, il referto `m1420_VA_bande_vuoto.txt` *(22 DEVE, 22 PASSANO)*.
+
+**TICK** *(par.15)*: la parte del vuoto del tick di C *(`percorri_tick`, `psi = 0`, `cs = s_v`)*, con chi congelato; s_v non e' nel nucleo. **Spento:** la dinamica di chi, perche' le bande sono il cammino a chi fermo.
+
+**I CONTROLLI:**
+- (F) il fresco di oggi `phi_v` e' `(+1, -1, +1, -1, +1, -1)` per direzione su tutti i nodi, entro 1.2e-16;
+- **(V0) la mia W al cs di `tick_chi_v2` = `tick_chi_v2` sul fresco, AL BIT.** E' il sigillo «s_v = 0.15 ridà il vuoto di oggi»;
+- (V1) linearita' entro 8e-16 *(i flussi a `psi = 0` non toccano phi)*; (V2) traslazione entro 7e-17; (V3) unitarieta' entro 1.8e-15; (V4) Bloch contro diretto entro 8e-14.
+- **Il segno dell'omega:** la fase del fresco per tick e' 0.4712389 *(il mio `omega = -arg lambda` da' -0.4712389)*, uguale in modulo a `Z["omega"]` della scena.
+
+**LA TABELLA:**
+
+| s_v | c_phi *(nodi/tick)* | c_phi / s_v | bande piatte *(k generico)* | omega piatte | il fresco | flusso del fresco |
+|---|---|---|---|---|---|---|
+| 0.15 | 0.090385 | 0.603 | 4 | 0 (x2), -0.15 pi (x2) | autovettore, banda piatta a -0.15 pi | pi, pi |
+| 0.30 | 0.183722 | 0.612 | 4 | 0 (x2), -0.30 pi (x2) | idem, a -0.30 pi | pi, pi |
+| 0.50 | 0.317554 | 0.635 | 4 | 0 (x2), -0.50 pi (x2) | idem, a -0.50 pi | pi, pi |
+| 0.75 | 0.505490 | 0.674 | 4 | 0 (x2), -0.75 pi (x2) | idem, a -0.75 pi | pi, pi |
+| 1.00 | 0.707062 | 0.707 | 4 | 0 (x2), pi (x2) | idem, a pi | pi, pi |
+
+- **Le increspature del fresco** *(v0 su M(q), q lungo x)*: il peso sulle bande dispersive e' **lo stesso a ogni s_v**: n 2: 0.000000; n 4: 0.000002; n 8: 0.000032; n 16: 0.000527.
+- **Cio' che cambia con s_v e' solo la velocita' di quella piccola parte:** a n 16, da 0.036 *(s_v 0.15)* a 0.698 *(s_v 1)*.
+
+**LA LETTURA** *(non una decisione)*:
+1. **«c_phi ~ 0» non era vero per le bande:** la banda dispersiva c'e' gia' oggi, a 0.090 nodi per tick, come la materia *(0.085)*.
+2. **Il fresco non propaga perche' sta in una banda piatta, e le sue increspature lisce ci restano.** La frazione che va nella dispersiva dipende da q *(circa q^4: lo dico a occhio dai quattro numeri, non l'ho stimato con un fit)*, non da s_v.
+3. **Quindi alzare s_v fa correre piu' in fretta cio' che e' gia' dispersivo, ma non sposta il fresco dalle piatte.** Se il difetto di una nascita si smorza dipende da quanto peso mette nelle dispersive: e' cio' che V-B misurerebbe. Le increspature lisce ne mettono poco; un difetto di un nodo e' tutt'altro che liscio, e quel peso non l'ho misurato.
+
+**Le previsioni:**
+- **del guardiano:** c_phi cresce con s_v, circa lineare: SI' *(il rapporto da 0.60 a 0.71)*; la banda piatta sopravvive a ogni s_v: SI'; il fresco sta nella banda piatta: SI';
+- **mie:** le stesse tre, SI'.
+
+**La scheda in `REGISTRO_FISICA`:** s_v non e' entrato nel codice. La scheda si scrive nel commit che lo mette nel tick, dopo la scelta di Luca *(dichiarato nel task history)*.
+
+**FERMO su s_v** *(la scelta e' di Luca)*. Una lettura a costo zero che aiuterebbe la scelta, e che NON faccio senza mandato: il peso sulle bande dispersive del difetto di UNA nascita di CP2-chi.

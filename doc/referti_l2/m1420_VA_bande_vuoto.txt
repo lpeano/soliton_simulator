@@ -1,0 +1,124 @@
+[TIMBRO] m1420_VA_bande_vuoto.py  sha1-BYTE 6d2040df  committato e pulito
+[TIMBRO] cp0_tick.py  sha1-BYTE 8d3b3538  committato e pulito
+[TIMBRO] nascita_coppia.py  sha1-BYTE f468cab2  committato e pulito
+[TIMBRO] nato_vuoto_energia.py  sha1-BYTE ee0445aa  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] caduta_libera.py  sha1-BYTE 824bdee9  committato e pulito
+[TIMBRO] caduta_segno_v2.py  sha1-BYTE 958139bf  committato e pulito
+[TIMBRO] massa_calcio.py  sha1-BYTE efbe0191  committato e pulito
+[TIMBRO] torneo_tenuta.py  sha1-BYTE 9fdb8c95  committato e pulito
+[TIMBRO] fondo_suite_v2.py  sha1-BYTE 0d1ac065  committato e pulito
+[TIMBRO] ripresa_F0_v2.py  sha1-BYTE 9f857fb8  committato e pulito
+[TIMBRO] fondo_1c.py  sha1-BYTE 8bfee0f7  committato e pulito
+[TIMBRO] fondo_puntofisso_v3b4.py  sha1-BYTE 305f62e2  committato e pulito
+[TIMBRO] gravita_due_corpi.py  sha1-BYTE 7af8ed62  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] triangolo_chi_v4.py  sha1-BYTE 72eceea3  committato e pulito
+[TIMBRO] due_corpi_fondo.py  sha1-BYTE 8896ddcf  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v3.py  sha1-BYTE 9d8f0419  committato e pulito
+[TIMBRO] due_corpi_fondo_v4.py  sha1-BYTE a292c305  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v7.py  sha1-BYTE 4b6be248  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v8.py  sha1-BYTE 4d467438  committato e pulito
+[TIMBRO] due_corpi_fondo_v9.py  sha1-BYTE af211422  committato e pulito
+[TIMBRO] fondo_puntofisso_chi.py  sha1-BYTE c9c60140  committato e pulito
+[TIMBRO] fondo_puntofisso_chi_v2.py  sha1-BYTE d452e036  committato e pulito
+[TIMBRO] corpo_fuso.py  sha1-BYTE 43ac319d  committato e pulito
+[TIMBRO] mitosi_rami_v2.py  sha1-BYTE a17baaad  committato e pulito
+[TIMBRO] mitosi_regola_v2.py  sha1-BYTE 28846903  committato e pulito
+[TIMBRO] mitosi_regola.py  sha1-BYTE 90a0f73a  committato e pulito
+[TIMBRO] mitosi_lunga.py  sha1-BYTE 4d484044  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] corpo_fuso_mitosi.py  sha1-BYTE 707f8fea  committato e pulito
+======================================================================================================================================
+[M1420] V-A SULL'ASSE s_v: le bande di Bloch del vuoto (psi = 0, chi congelato, cs = s_v) sul toro regolare L 162; il fresco; le increspature
+======================================================================================================================================
+  DEVE: (F) il fresco di oggi phi_v: per direzione d'estremita' +1, -1, +1, -1, +1, -1 su TUTTI i nodi entro 1e-12 (invariante per traslazione) PASSA max |scarto| 1.225e-16; |phi_v| min 1.000000000000000 max 1.000000000000000
+  (lettura) l'omega del vuoto della scena (Z['omega'], dalla tabella della fase di accensione): +0.471238898 per tick
+  (V0) tick_chi_v2 sul fresco: cs usato min 0.149999999096 max 0.149999999096 (P.s 0.15); max |chi| dopo 4.764e-05
+  DEVE: (V0) la parte del vuoto: W(phi_fresco; cs di tick_chi_v2) = phi_h di tick_chi_v2 entro 1e-12 (AL BIT: True) PASSA max |scarto| 0.000e+00
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v = 0.15  (l'angolo del Grover del vuoto per tick: 0.1500 pi)
+  DEVE: (V1) s_v 0.15: W lineare, W(a x + b y) = a W(x) + b W(y) entro 1e-12 (relativo)                          PASSA 8.161e-16
+  DEVE: (V2) s_v 0.15: l'impulso al nodo (40, 77) = quello all'origine traslato, entro 1e-13                     PASSA 1.388e-17
+  DEVE: (V3) s_v 0.15: M(k) unitaria su tutti i 26244 k, entro 1e-12                                             PASSA 5.551e-16
+  DEVE: (V4) s_v 0.15: su 3 k, W sull'onda di Bloch = lambda per l'onda, entro 1e-12                             PASSA 2.186e-14
+  le bande al k generico (5, 11): piatte 4, dispersive 2; la molteplicita' per omega piatto: {-0.471238898: 2, -0.0: 2}
+  bande piatte (contate a k = 0, dove una dispersiva puo' toccarle): 5 (omega -0.471239, -0.000000); stati degeneri esclusi dalla velocita': 104977 su 157464
+  c_phi (la velocita' di gruppo massima della parte dispersiva, nodi per tick): 0.090385; omega della parte dispersiva fra -0.4712 e +0.4712
+  il fresco v0: ||M(0) v0 - mu v0|| = 2.963e-16 (autovettore: SI'); omega del fresco -0.471238898; in una banda piatta: SI'; flusso (su, giu') -3.141593 -3.141593
+  l'increspatura n  2 lungo x (|q| 0.0776): il peso di v0 sulle bande piatte 1.000000, sulle dispersive 0.000000; la velocita' max delle dispersive col peso > 1e-6: 0.000000
+  l'increspatura n  4 lungo x (|q| 0.1551): il peso di v0 sulle bande piatte 0.999998, sulle dispersive 0.000002; la velocita' max delle dispersive col peso > 1e-6: 0.009297
+  l'increspatura n  8 lungo x (|q| 0.3103): il peso di v0 sulle bande piatte 0.999968, sulle dispersive 0.000032; la velocita' max delle dispersive col peso > 1e-6: 0.018504
+  l'increspatura n 16 lungo x (|q| 0.6206): il peso di v0 sulle bande piatte 0.999473, sulle dispersive 0.000527; la velocita' max delle dispersive col peso > 1e-6: 0.036300
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v = 0.30  (l'angolo del Grover del vuoto per tick: 0.3000 pi)
+  DEVE: (V1) s_v 0.30: W lineare, W(a x + b y) = a W(x) + b W(y) entro 1e-12 (relativo)                          PASSA 6.953e-16
+  DEVE: (V2) s_v 0.30: l'impulso al nodo (40, 77) = quello all'origine traslato, entro 1e-13                     PASSA 4.463e-19
+  DEVE: (V3) s_v 0.30: M(k) unitaria su tutti i 26244 k, entro 1e-12                                             PASSA 1.887e-15
+  DEVE: (V4) s_v 0.30: su 3 k, W sull'onda di Bloch = lambda per l'onda, entro 1e-12                             PASSA 4.424e-14
+  le bande al k generico (5, 11): piatte 4, dispersive 2; la molteplicita' per omega piatto: {-0.942477796: 2, -0.0: 2}
+  bande piatte (contate a k = 0, dove una dispersiva puo' toccarle): 5 (omega -0.942478, -0.000000); stati degeneri esclusi dalla velocita': 104977 su 157464
+  c_phi (la velocita' di gruppo massima della parte dispersiva, nodi per tick): 0.183722; omega della parte dispersiva fra -0.9424 e +0.9425
+  il fresco v0: ||M(0) v0 - mu v0|| = 3.331e-16 (autovettore: SI'); omega del fresco -0.942477796; in una banda piatta: SI'; flusso (su, giu') -3.141593 -3.141593
+  l'increspatura n  2 lungo x (|q| 0.0776): il peso di v0 sulle bande piatte 1.000000, sulle dispersive 0.000000; la velocita' max delle dispersive col peso > 1e-6: 0.000000
+  l'increspatura n  4 lungo x (|q| 0.1551): il peso di v0 sulle bande piatte 0.999998, sulle dispersive 0.000002; la velocita' max delle dispersive col peso > 1e-6: 0.019725
+  l'increspatura n  8 lungo x (|q| 0.3103): il peso di v0 sulle bande piatte 0.999968, sulle dispersive 0.000032; la velocita' max delle dispersive col peso > 1e-6: 0.039225
+  l'increspatura n 16 lungo x (|q| 0.6206): il peso di v0 sulle bande piatte 0.999473, sulle dispersive 0.000527; la velocita' max delle dispersive col peso > 1e-6: 0.076677
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v = 0.50  (l'angolo del Grover del vuoto per tick: 0.5000 pi)
+  DEVE: (V1) s_v 0.50: W lineare, W(a x + b y) = a W(x) + b W(y) entro 1e-12 (relativo)                          PASSA 6.797e-16
+  DEVE: (V2) s_v 0.50: l'impulso al nodo (40, 77) = quello all'origine traslato, entro 1e-13                     PASSA 7.850e-17
+  DEVE: (V3) s_v 0.50: M(k) unitaria su tutti i 26244 k, entro 1e-12                                             PASSA 1.443e-15
+  DEVE: (V4) s_v 0.50: su 3 k, W sull'onda di Bloch = lambda per l'onda, entro 1e-12                             PASSA 7.107e-14
+  le bande al k generico (5, 11): piatte 4, dispersive 2; la molteplicita' per omega piatto: {-1.570796327: 2, -0.0: 2}
+  bande piatte (contate a k = 0, dove una dispersiva puo' toccarle): 5 (omega -1.570796, -0.000000); stati degeneri esclusi dalla velocita': 104977 su 157464
+  c_phi (la velocita' di gruppo massima della parte dispersiva, nodi per tick): 0.317554; omega della parte dispersiva fra -1.5705 e +1.5708
+  il fresco v0: ||M(0) v0 - mu v0|| = 1.009e-16 (autovettore: SI'); omega del fresco -1.570796327; in una banda piatta: SI'; flusso (su, giu') -3.141593 -3.141593
+  l'increspatura n  2 lungo x (|q| 0.0776): il peso di v0 sulle bande piatte 1.000000, sulle dispersive 0.000000; la velocita' max delle dispersive col peso > 1e-6: 0.000000
+  l'increspatura n  4 lungo x (|q| 0.1551): il peso di v0 sulle bande piatte 0.999998, sulle dispersive 0.000002; la velocita' max delle dispersive col peso > 1e-6: 0.038669
+  l'increspatura n  8 lungo x (|q| 0.3103): il peso di v0 sulle bande piatte 0.999968, sulle dispersive 0.000032; la velocita' max delle dispersive col peso > 1e-6: 0.076646
+  l'increspatura n 16 lungo x (|q| 0.6206): il peso di v0 sulle bande piatte 0.999473, sulle dispersive 0.000527; la velocita' max delle dispersive col peso > 1e-6: 0.147966
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v = 0.75  (l'angolo del Grover del vuoto per tick: 0.7500 pi)
+  DEVE: (V1) s_v 0.75: W lineare, W(a x + b y) = a W(x) + b W(y) entro 1e-12 (relativo)                          PASSA 6.513e-16
+  DEVE: (V2) s_v 0.75: l'impulso al nodo (40, 77) = quello all'origine traslato, entro 1e-13                     PASSA 5.720e-17
+  DEVE: (V3) s_v 0.75: M(k) unitaria su tutti i 26244 k, entro 1e-12                                             PASSA 1.554e-15
+  DEVE: (V4) s_v 0.75: su 3 k, W sull'onda di Bloch = lambda per l'onda, entro 1e-12                             PASSA 7.452e-14
+  le bande al k generico (5, 11): piatte 4, dispersive 2; la molteplicita' per omega piatto: {-2.35619449: 2, -0.0: 2}
+  bande piatte (contate a k = 0, dove una dispersiva puo' toccarle): 5 (omega -2.356194, -0.000000); stati degeneri esclusi dalla velocita': 104977 su 157464
+  c_phi (la velocita' di gruppo massima della parte dispersiva, nodi per tick): 0.505490; omega della parte dispersiva fra -2.3556 e +2.3562
+  il fresco v0: ||M(0) v0 - mu v0|| = 2.604e-16 (autovettore: SI'); omega del fresco -2.356194490; in una banda piatta: SI'; flusso (su, giu') -3.141593 -3.141593
+  l'increspatura n  2 lungo x (|q| 0.0776): il peso di v0 sulle bande piatte 1.000000, sulle dispersive 0.000000; la velocita' max delle dispersive col peso > 1e-6: 0.000000
+  l'increspatura n  4 lungo x (|q| 0.1551): il peso di v0 sulle bande piatte 0.999998, sulle dispersive 0.000002; la velocita' max delle dispersive col peso > 1e-6: 0.092687
+  l'increspatura n  8 lungo x (|q| 0.3103): il peso di v0 sulle bande piatte 0.999968, sulle dispersive 0.000032; la velocita' max delle dispersive col peso > 1e-6: 0.179976
+  l'increspatura n 16 lungo x (|q| 0.6206): il peso di v0 sulle bande piatte 0.999473, sulle dispersive 0.000527; la velocita' max delle dispersive col peso > 1e-6: 0.323851
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v = 1.00  (l'angolo del Grover del vuoto per tick: 1.0000 pi)
+  DEVE: (V1) s_v 1.00: W lineare, W(a x + b y) = a W(x) + b W(y) entro 1e-12 (relativo)                          PASSA 6.969e-16
+  DEVE: (V2) s_v 1.00: l'impulso al nodo (40, 77) = quello all'origine traslato, entro 1e-13                     PASSA 7.473e-17
+  DEVE: (V3) s_v 1.00: M(k) unitaria su tutti i 26244 k, entro 1e-12                                             PASSA 1.776e-15
+  DEVE: (V4) s_v 1.00: su 3 k, W sull'onda di Bloch = lambda per l'onda, entro 1e-12                             PASSA 8.111e-14
+  le bande al k generico (5, 11): piatte 4, dispersive 2; la molteplicita' per omega piatto: {-3.141592654: 2, 0.0: 2, 3.141592654: 2}
+  bande piatte (contate a k = 0, dove una dispersiva puo' toccarle): 6 (omega -3.141593, +0.000000, +3.141593); stati degeneri esclusi dalla velocita': 104978 su 157464
+  c_phi (la velocita' di gruppo massima della parte dispersiva, nodi per tick): 0.707062; omega della parte dispersiva fra -3.1099 e +3.1099
+  il fresco v0: ||M(0) v0 - mu v0|| = 4.026e-16 (autovettore: SI'); omega del fresco +3.141592654; in una banda piatta: SI'; flusso (su, giu') -3.141593 -3.141593
+  l'increspatura n  2 lungo x (|q| 0.0776): il peso di v0 sulle bande piatte 1.000000, sulle dispersive 0.000000; la velocita' max delle dispersive col peso > 1e-6: 0.000000
+  l'increspatura n  4 lungo x (|q| 0.1551): il peso di v0 sulle bande piatte 0.999998, sulle dispersive 0.000002; la velocita' max delle dispersive col peso > 1e-6: 0.706574
+  l'increspatura n  8 lungo x (|q| 0.3103): il peso di v0 sulle bande piatte 0.999968, sulle dispersive 0.000032; la velocita' max delle dispersive col peso > 1e-6: 0.704969
+  l'increspatura n 16 lungo x (|q| 0.6206): il peso di v0 sulle bande piatte 0.999473, sulle dispersive 0.000527; la velocita' max delle dispersive col peso > 1e-6: 0.698430
+======================================================================================================================================
+### LA TABELLA V-A
+  s_v    c_phi      piatte*  fresco     fresco piatto  flusso del fresco      increspatura n 2: peso dispersivo
+  0.15   0.090385   4        SI'        SI'            -3.1416 -3.1416        0.000000
+  0.30   0.183722   4        SI'        SI'            -3.1416 -3.1416        0.000000
+  0.50   0.317554   4        SI'        SI'            -3.1416 -3.1416        0.000000
+  0.75   0.505490   4        SI'        SI'            -3.1416 -3.1416        0.000000
+  1.00   0.707062   4        SI'        SI'            -3.1416 -3.1416        0.000000
+  (* le bande piatte contate al k generico (5, 11))
+### 22 DEVE: 22 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
