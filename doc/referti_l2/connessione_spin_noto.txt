@@ -1,4 +1,4 @@
-[TIMBRO] connessione_spin_noto.py  sha1-BYTE 46bbe845  committato e pulito
+[TIMBRO] connessione_spin_noto.py  sha1-BYTE f26adb91  committato e pulito
 [TIMBRO] connessione_spin.py  sha1-BYTE e52e3aed  committato e pulito
 [TIMBRO] m1346_verifica_B.py  sha1-BYTE e48d5f9a  committato e pulito
 ======================================================================================================================================
@@ -27,7 +27,13 @@
     (CS6b) la gauge ruotata: riferimenti cambiati 22610 su 27207 nodi; archi con omega != 0: 68838 (ieri 5037)
   DEVE: (CS6b, controllo positivo) gauge ruotata, segno giusto: +60 gradi attorno al grado 5 modello e l'olonomia uguale a quella di ieri su tutti i nodi entro 1e-12 PASSA hol +60.000000000000 gradi; max |scarto| su tutti 2.665e-15
     (CS6b) attorno al nodo 14188: archi percorsi al contrario 3 su 5; omega su di loro (gradi): +120.000, +60.000, +180.000
-  DEVE: (CS6b DEVE FALLIRE) gauge ruotata, R_ji = R_ij: attorno al grado 5 modello l'olonomia NON e' +60 gradi (scarto > 1 grado) ### FALLISCE hol +60.000000 gradi (scarto 0.000000)
-    (CS6b, lettura) nodi dove R_ji = R_ij distingue (> 1 grado) nella gauge ruotata: 18724 su 27207
-### 14 DEVE: 13 PASSANO, 1 FALLISCONO ["(CS6b DEVE FALLIRE) gauge ruotata, R_ji = R_ij: attorno al grado 5 modello l'olonomia NON e' +60 gradi (scarto > 1 grado)"]
+    (CS6b, lettura: il DEVE di 1025dac5 sul solo nodo modello, [M1420]) gauge ruotata 1229, R_ji = R_ij: hol +60.000000 gradi (scarto da +60 0.000000)
+    (CS6b, lettura) su TUTTI i nodi R_ji = R_ij distingue (> 1 grado) nella gauge ruotata: 18724 su 27207 (0.6882)
+    (CS6b, lettura) i nodi di grado 4: 51; distingue su 49
+    (CS6b, lettura) i nodi di grado 5: 658; distingue su 644
+    (CS6b, lettura) i nodi di grado 7: 397; distingue su 389
+    (CS6b, lettura) i nodi di grado 8: 129; distingue su 129
+  DEVE: (CS6b DEVE FALLIRE, [M1420]) gauge ruotata 1229, R_ji = R_ij: sull'INSIEME dei nodi di grado 4, 5, 7, 8 l'olonomia si sposta di > 1 grado su piu' della meta' PASSA 1211 su 1235 (0.9806)
+    (CS6b, lettura, seme 2029) il nodo modello 14188: archi inversi 3, somma omega su di loro -240.000 gradi; R_ji = R_ij: hol +180.000000 gradi (scarto da +60 120.000000)
+### 14 DEVE: 14 PASSANO, 0 FALLISCONO []
 ======================================================================================================================================

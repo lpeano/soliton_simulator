@@ -30616,3 +30616,20 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **Oppure** la tabella si fa sull'asse giusto, `s` del vuoto in {0.15 (oggi), ..., 1}: lo dico come possibilita', non come proposta di cura.
 
 **Le previsioni del guardiano** *(V-A: banda piatta che sparisce per theta_v != pi, 60%; il fresco a flusso pi solo a theta_v = pi, 55%)*: non valutabili finche' theta_v non e' definito.
+## [M1420] PUNTO 1: CS6b PASSA SULL'INSIEME DEI DIFETTI (1211 SU 1235, 0.98); COL SEME 2029 ANCHE IL NODO MODELLO DISTINGUE (+180 GRADI); S0-4 CHIUSA, LO STRATO 0 E' FATTO *(scritto alle 2026-11-29 14:25)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-29_1420_M1420.md` *(guardiano `e0e48d75`, con l'errore n.271 del guardiano: la premessa «theta_v = pi oggi» era sua)*; idempotenza verificata. Il task history `f6235d6e`, lo script `ce47ad88`, il referto `connessione_spin_noto.txt` *(14 DEVE, 14 PASSANO)*.
+
+- **Il DEVE** *(come l'ho letto nel task history: sull'insieme dei nodi di grado 4, 5, 7, 8, seme 1229)*: `R_ji = R_ij` sposta l'olonomia di piu' di 1 grado su **1211 nodi su 1235 (0.9806): PASSA.**
+  - Per grado: 4: 49 su 51; 5: 644 su 658; 7: 389 su 397; 8: 129 su 129.
+- **Su tutti i nodi** *(l'esempio della lettera)*: 18724 su 27207 *(0.6882)*.
+- **Il nodo modello 14188:**
+  - col seme 1229 resta a +60.000000 *(gli inversi portano 360 gradi)*;
+  - **col seme 2029: gli inversi portano -240 gradi, e la forma sbagliata da' +180.000000, a 120 gradi da +60.**
+- **Le altre prove, tutte passate:**
+  - CS6a: -60.000000000000;
+  - il controllo positivo in gauge ruotata: +60, con l'invarianza entro 2.7e-15.
+- **In carta** la seconda lezione: un controllo negativo su UN nodo puo' fallire per aritmetica *(720 gradi = identita' in SU(2))*.
+- **Le mie previsioni:** la frazione sui difetti sopra 0.5, SI' *(80%)*; il seme 2029 distingue sul nodo modello, SI' *(65%)*.
+
+**Con questo, per [M1420] punto 1, S0-4 e' chiusa e lo strato 0 e' FATTO.** S1-0 puo' partire, col pacchetto per primo. Prima, nella fila, viene V-A sull'asse s_v.
