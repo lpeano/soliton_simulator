@@ -1,0 +1,49 @@
+[TIMBRO] caduta_libera.py  sha1-BYTE 824bdee9  committato e pulito
+[TIMBRO] caduta_segno_v2.py  sha1-BYTE 958139bf  committato e pulito
+[TIMBRO] massa_calcio.py  sha1-BYTE efbe0191  committato e pulito
+[TIMBRO] torneo_tenuta.py  sha1-BYTE 9fdb8c95  committato e pulito
+[TIMBRO] fondo_suite_v2.py  sha1-BYTE 0d1ac065  committato e pulito
+[TIMBRO] ripresa_F0_v2.py  sha1-BYTE 9f857fb8  committato e pulito
+[TIMBRO] fondo_1c.py  sha1-BYTE 8bfee0f7  committato e pulito
+[TIMBRO] fondo_puntofisso_v3b4.py  sha1-BYTE 305f62e2  committato e pulito
+[TIMBRO] gravita_due_corpi.py  sha1-BYTE 7af8ed62  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] triangolo_chi_v4.py  sha1-BYTE 72eceea3  committato e pulito
+[TIMBRO] due_corpi_fondo.py  sha1-BYTE 8896ddcf  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v3.py  sha1-BYTE 9d8f0419  committato e pulito
+[TIMBRO] due_corpi_fondo_v4.py  sha1-BYTE a292c305  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v7.py  sha1-BYTE 4b6be248  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v8.py  sha1-BYTE 4d467438  committato e pulito
+[TIMBRO] due_corpi_fondo_v9.py  sha1-BYTE af211422  committato e pulito
+[TIMBRO] fondo_puntofisso_chi.py  sha1-BYTE c9c60140  committato e pulito
+[TIMBRO] fondo_puntofisso_chi_v2.py  sha1-BYTE d452e036  committato e pulito
+[TIMBRO] corpo_fuso.py  sha1-BYTE 43ac319d  committato e pulito
+[TIMBRO] mitosi_rami_v2.py  sha1-BYTE a17baaad  committato e pulito
+[TIMBRO] mitosi_regola_v2.py  sha1-BYTE f96513d3  committato e pulito
+[TIMBRO] mitosi_regola.py  sha1-BYTE a0b0ca9b  committato e pulito
+[TIMBRO] mitosi_lunga.py  sha1-BYTE 4d484044  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] corpo_fuso_mitosi.py  sha1-BYTE 707f8fea  committato e pulito
+[TIMBRO] corse_h2.py  sha1-BYTE 88ef01bc  committato e pulito
+[TIMBRO] nascita_coppia.py  sha1-BYTE f468cab2  committato e pulito
+[TIMBRO] mitosi_coppia.py  sha1-BYTE 24e21a8d  committato e pulito
+[TIMBRO] connessione_spin.py  sha1-BYTE 78eaca12  committato e pulito
+[TIMBRO] m1346_verifica_B.py  sha1-BYTE e48d5f9a  committato e pulito
+[TIMBRO] mitosi_regola_v2.py  sha1-BYTE f96513d3  committato e pulito
+[TIMBRO] mitosi_regola.py  sha1-BYTE a0b0ca9b  committato e pulito
+[TIMBRO] s1_1.py  sha1-BYTE f5d58790  committato e pulito
+======================================================================================================================================
+[M1735-29] S1-1, IL SIGILLO: 87 tick da M0026/C/stato_011500 (prima della prima nascita, k 11588), spento contro (i-a) AL BIT e contro (i-b) entro 1e-12
+======================================================================================================================================
+  spento: 87 tick, archi scattati prima di k 11588: []; |geo.n intrinseco - planare| max 0.000e+00
+  ia: 87 tick, archi scattati prima di k 11588: []; |geo.n intrinseco - planare| max 0.000e+00
+  ib: 87 tick, archi scattati prima di k 11588: []; |geo.n intrinseco - planare| max 3.331e-16
+  DEVE: (K-S1-1a) 87 tick da 11500: (i-a) = spento AL BIT su psi_h, phi_h, chi, A                                PASSA 
+  DEVE: (K-S1-1b) 87 tick da 11500: (i-b) = spento entro 1e-12 relativo (NON al bit: K-N0a)                      PASSA 3.010e-13
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================

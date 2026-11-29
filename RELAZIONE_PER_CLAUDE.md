@@ -30767,3 +30767,9 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
 - Non rinormalizzo e non cambio semina, perche' sarebbe una scelta mia.
 
 **In coda** *(DECISIONE DI LUCA 17:35, priorita' 0)*: le quattro V-B *(s_v 1 e 0.5, zero e (a), 5000 tick)* e le quattro (iii) *(b1 e b2, acceso e spento, 500 tick)*. Alle 20:49:38 l'impegnabile e' di 27.17 GB liberi su 49.47 *(soglia 8)*. S1-1 viene dopo, a priorita' 1, col suo sigillo prima.
+## [M1735-29] S1-1, IL SIGILLO PASSA; LE OTTO CORSE APERTE DAL LANCIATORE *(scritto alle 2026-11-29 21:10)* [[PROGETTO-MITOSI]]
+
+- **K-S1-1** *(`s1_1.py noto`, `5397f657`; il referto `s1_1_noto.txt`, 2 DEVE su 2)*: 87 tick da `M0026/C/stato_011500`, nessun arco scattato prima di k 11588. (i-a) = spento AL BIT su psi_h, phi_h, chi, A. (i-b) = spento entro **3.010e-13** relativo; geo.n intrinseco si scosta dal planare di 3.331e-16, come K-N0a.
+- **Il lanciatore** *(`coda_m1446.py` dal worktree mitosi)* ha aperto le otto corse a priorita' 0: le quattro V-B e le quattro (iii). Le righe APERTO sono nel registro, in questo commit.
+- **FISICA ACCESA in moto:** V-B: chi dinamico, U(1), lapse, F0, la nascita forzata a k 0; s_v 1 e 0.5 del solo vuoto. (iii): lo stesso tick su C a 18000; nascite spente *(il mandato)*; R accesa o spenta. Spento: niente altro.
+- **S1-1 (i-a) e (i-b)** entrano in coda dopo le (iii), a priorita' 1.
