@@ -682,3 +682,10 @@ ramo archiviato in `csv/_archivio/_rami_off_z43_cura2.py`, tag `pre-z43-cura2-r-
 > **asserisce che `step()` PROMUOVA il gauge `_med_f_prec`.** Da questa cura **FALLISCE a
 > `HEAD`, e DEVE.** ### **Si rigira AL SUO COMMIT**, come il par.6 prescrive — **un sigillo
 > non si giudica su un codice che non ha sigillato.**
+
+## 🆕 La connessione di spin nel trasporto: `mot.R_spin` *(dal 2026-11-29, [M1233-29] S1-0a, ramo `mitosi`)*
+
+- **Che cosa fa:** se il motore porta l'attributo `R_spin` *(un array `(m, 2, 2)`, la `R` di `doc/referti_l2/connessione_spin.R_archi`)*, `csv/_u1_prototipo.scrivi_U` scrive `U = e^{ieA} R_spin` invece di `U00 = U11 = e^{ieA}`.
+- **Il DEFAULT: SPENTO** *(nessun `R_spin`)*. Spento e' **byte-inerte**: la riga di oggi, AL BIT *(collaudo `doc/referti_l2/m1233_29_S1_0a.py`, K-R0a; e acceso con R = I sul regolare, 3 tick di C al bit, K-R0d)*.
+- **Non e' una flag della riga di comando:** nessuna corsa la accende oggi. Lo strato 1 *(S1-1)* la accendera' col via di Luca.
+- **Nessun punto otteneva il vecchio comportamento per omissione:** il default e' il comportamento di oggi.

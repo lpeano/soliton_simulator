@@ -201,9 +201,16 @@ class Campo(object):
 
 
 def scrivi_U(mot, campo):
+    """### `U = e^{ieA}` sugli archi. ### **[M1233-29] S1-0a, la connessione di spin:** se il motore porta `R_spin` *(m, 2, 2)*, `U = e^{ieA} R_spin`;
+    ### **senza `R_spin` *(il default: SPENTA)* la riga di oggi, AL BIT** *(`U00 = U11 = u`, il resto non si tocca)*. Il collaudo: `m1233_29_S1_0a.py`."""
     u = campo.u()
-    mot.geo.U[:, 0, 0] = u
-    mot.geo.U[:, 1, 1] = u
+    R = getattr(mot, "R_spin", None)
+    if R is None:
+        mot.geo.U[:, 0, 0] = u
+        mot.geo.U[:, 1, 1] = u
+        return
+    assert R.shape == mot.geo.U.shape, "R_spin ha forma %r e U %r: dopo una nascita R va ricalcolata (S1-0b)" % (R.shape, mot.geo.U.shape)
+    mot.geo.U[...] = u[:, None, None] * R
 
 
 @contextlib.contextmanager
