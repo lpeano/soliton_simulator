@@ -30704,3 +30704,42 @@ Il codice e il collaudo `8e3ca982`, il referto `m1233_29_S1_0b.txt`.
 - **Non coperto, scritto:** la ripresa di una corsa da uno stato salvato non rimette `R_spin`. E' la carta di S1-1.
 
 **Poi S1-0c:** `geo.n` intrinseco.
+## [M1233-29] S1-0c FATTO: geo.n INTRINSECO, INTERRUTTORE SEPARATO, 5 DEVE SU 5. S1-0 a, b, c SONO PRONTI; FERMO SU (iii): IL DISEGNO DEL PACCHETTO CHE «GIRA ATTORNO» CHIEDE NUMERI CHE NON SO DERIVARE *(scritto alle 2026-11-29 15:33)* [[PROGETTO-MITOSI]]
+
+Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
+
+**FISICA ACCESA nel collaudo:** 3 tick di `tick_chi_v2` sulla coppia G3 *(chi da 0, U(1), F0, lapse; nascite nessuna)*; la nascita K-nascita piu' un tick.
+
+- **(K-N0a)** sul regolare `n_intrinseco = geo.n` entro 3.3e-16, NON al bit, come S0-3.
+- **(K-N0b)** 3 tick di C intrinseco contro planare: psi_h entro 5.9e-16 relativo, non al bit.
+- **(K-N0c)** su 18000: unitario entro 1.1e-16. **I triangoli rovesciati:** planare 67, intrinseco 0 *(su 54414)*.
+  - Lo 0 e' per costruzione: c segue b di 2 pi/g < pi.
+  - **Il 67 non e' il 68 di S0-3:** la' l'orientamento veniva dalle posizioni, qui dal prodotto vettore di `geo_n`. Due definizioni diverse, dichiarato.
+  - L'angolo intrinseco meno il planare: mediana 0, 99 percentile 48 gradi, max 161.6, come S0-3.
+- **(K-N0d) solo N acceso:** dopo la nascita `geo.n` = intrinseco del grafo nuovo AL BIT, `U = u I`, nessun `R_spin`; un tick gira.
+- **(K-N0e) N e R accesi:** `R_spin = R_archi(grafo nuovo, geo.n intrinseco)` e `U = u R` AL BIT; un tick gira.
+- **La lettura, la nascita di K-nascita:**
+
+  | accesi | il lato del flip | DH |
+  |---|---|---|
+  | nessuno | 0 | -55.18 |
+  | solo R | 3 | -110.86 |
+  | solo N | 3 | -83.26 |
+  | N e R | 3 | -149.74 |
+
+  **Tutti e due gli interruttori cambiano gia' la scelta del flip e il costo della nascita.**
+- **Il README** ha la voce del secondo interruttore.
+
+**S1-0: lo stato.**
+- (1) `scrivi_U` moltiplica: FATTO *(a)*;
+- (2) R a ogni nascita: FATTO *(b)*;
+- (3) `geo.n` intrinseco separato: FATTO *(c)*;
+- (4) la cura di CS6: FATTA *(`755c9e9f`)*;
+- **(5) il caso noto dinamico (iii): FERMO sul disegno.**
+
+**(iii), perche' mi fermo.** La lettera: «un pacchetto di psi che gira attorno a un nodo di grado 5 torna con lo spin ruotato di 60 gradi rispetto allo stesso pacchetto attorno a un grado 6».
+- **Un pacchetto del cammino non gira da solo attorno a un nodo: si allarga.** Per farlo «girare» serve un disegno, e ogni disegno chiede numeri che non so derivare *(par.3: si ferma e si chiede)*.
+- **Le due vie che vedo** *(non scelgo io)*:
+  - **(A) due mezzi pacchetti che passano ai due lati del nodo e si ricongiungono dietro** *(l'interferenza di Aharonov-Bohm dello spin)*. Lo sfasamento relativo delle componenti `arg(psi_0/psi_1)` dove si ricongiungono, contro lo stesso attorno a un grado 6, deve dare 60 gradi. **Servono:** il vettore d'onda del pacchetto *(nella banda della materia, v_max 0.085)*, la larghezza, la distanza dal nodo, i tick.
+  - **(B) R accesa contro spenta, a parita' di tutto, su un pacchetto fermo centrato sul grado 5 e sul grado 6**: la differenza della direzione di Bloch nel tempo. Non da' «60 gradi» come numero secco, ma non chiede manopole.
+- **La mia raccomandazione:** (A), perche' e' l'unica che misura l'olonomia come angolo. I quattro numeri vanno scritti in carta prima, da Luca o derivati da una regola che Luca approva.
