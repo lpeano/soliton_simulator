@@ -312,6 +312,8 @@ def applica(Z, C, cont, S):
     mot.densita_vuoto(st)
     mot.elicita(st)
     C.campo = S["campo"]
+    if S.get("R_spin") is not None:                   # ### [M1233-29] S1-0b: R del candidato nel motore vero, PRIMA di scrivi_U (che la moltiplica)
+        mot.R_spin = S["R_spin"]
     U1.scrivi_U(mot, C.campo)
     ok_U = bool(np.array_equal(mot.geo.U, S["U"]))
     cont.cresci(keep, len(nuovi_jj))

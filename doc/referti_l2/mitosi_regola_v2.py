@@ -221,17 +221,26 @@ def candidato(Z, C, a, lato, regola, fattore=True, inverti=None):
     u = g.u()
     U3[:, 0, 0] = u
     U3[:, 1, 1] = u
+    R3 = None
+    if getattr(mot, "R_spin", None) is not None:      # ### [M1233-29] S1-0b: la connessione di spin ACCESA si ricalcola sul grafo nuovo (intera), mai cancellata
+        import connessione_spin as CSP
+        tri3 = np.array([ori[t] for t in sorted(ori)], dtype=np.int64)
+        R3 = CSP.R_archi(ii3, jj3, n + 1, tri3, geo3)
+        U3 = u[:, None, None] * R3
     inc3 = IN.Incidenza(ii3.astype(IN.INDICE), jj3.astype(IN.INDICE), n + 1, capacita=len(ii3))
     st3 = {"psi_h": psi3, "phi_h": phi3, "rho": np.zeros(n + 1), "Lambda": np.zeros(n + 1), "h_int": np.zeros(n + 1), "psi": np.zeros((n + 1, 2), dtype=complex)}
     dtau = np.asarray(mot.dtau, dtype=float)
     assert np.all(dtau == dtau[0]), "dtau NON uniforme: il valore del nodo nuovo non e' derivato"
     mot3 = MO.Motore(inc3, MO.Geometria(geo3, U3), st3, np.full(n + 1, dtau[0]), mot.sommatoria)
+    if R3 is not None:
+        mot3.R_spin = R3
     mot3.densita_materia(st3)
     mot3.densita_vuoto(st3)
     mot3.elicita(st3)
     H = float(np.sum(LB.conti_per_nodo(inc3, mot3, st3, Z["e_K"], V.LAM_ZERO, Z["par"])["tot"])) + g.K() + g.V()
     return {"H": H, "nodi": nodi, "keep": keep, "ii": ii3, "jj": jj3, "psi": psi3, "phi": phi3, "geo": geo3, "U": U3, "campo": g, "st": st3, "mot": mot3,
-            "res": res, "res_senza_gauss": res_senza, "media_b": media_b, "coerenti": coerenti, "lato": lato, "t": time.time() - t0, "mb": mb, "ori": ori}
+            "res": res, "res_senza_gauss": res_senza, "media_b": media_b, "coerenti": coerenti, "lato": lato, "t": time.time() - t0, "mb": mb, "ori": ori,
+            "R_spin": R3}
 
 
 def regola(Z, C, a, giro="stella"):
