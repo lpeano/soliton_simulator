@@ -30797,3 +30797,26 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
 - **Una lettura:** a s_v 1 la prima finestra di J e di delta e' piu' bassa *(2.6e-3 contro 1.4e-2; 2.7e-2 contro 6.6e-2)*, ma poi cresce.
 - **Zero «cresce» all'arrotondamento** *(1e-12)*, come ieri: non e' fisica.
 - **S1-1 (i-a) e (i-b) sono IN MOTO**, aperte dal lanciatore alla chiusura delle V-B *(le righe APERTO nel registro)*. FISICA ACCESA: il tick e le nascite di C; R_spin acceso in tutte e due; n_intrinseco acceso solo in (i-b). Durano qualche ora.
+## [M2223] I DUE FILMATI FATTI E SULLA RELEASE `media`: 4 CASI NOTI SU 4; S1-1 IN MOTO *(scritto alle 2026-11-29 22:54)* [[PROGETTO-MITOSI]]
+
+**La lettera** `2026-11-29_2223_M2223.md` *(guardiano `a667a68b`; DECISIONE DI LUCA 22:23 e 22:24 «adesso, prima di S1-1»)*. Il task history e' `18485a79`. **S1-1 era gia' in moto dalle 22:01, prima della lettera: non l'ho fermata**, perche' fermare una corsa e' gestione. I filmati sono letture e hanno girato in parallelo, nel tetto dei 10.
+
+**Filmato 1, «La curvatura che nasce»** *(`anima_m2223.py curvatura`, `862cb14c`; il referto `anima_m2223_curvatura.txt`, il PNG `anima_m2223_curvatura_ultimo.png`)*:
+- 37 quadri di C da 9000 a 18000, 2400 fotogrammi, 80 s.
+- **F1-a:** all'ultimo quadro i gradi 4/5/7/8 = 51/658/397/129 = L-C2. PASSA. I gradi >= 9 sono 34, colorati come l'8.
+- **F1-b:** il profilo integrato = la norma, entro 2.2e-16 *(non al bit: l'ordine delle somme)*. PASSA.
+- **La lettura:** R va da 12.88 a 26.69; la massa entro r 10 da 0.745 a 0.400, contro 0.811 di S1 a 18000; le nascite sono 963.
+- **Una correzione dichiarata:** il primo giro *(`64bd69ab`)* aveva la scala di rho da 1e-6, e l'anello non si vedeva. Ora il minimo e' preso dai dati, -1.435 in log10, come `anima_corpo_fuso_nascite`.
+
+**Filmato 2, «Lo spin sente la curvatura»** *(`anima_m2223.py spin`; il referto `anima_m2223_spin.txt`, il PNG `anima_m2223_spin_ultimo.png`)*:
+- Le quattro (iii) rifatte col modo `film`, che salva rho ogni 10 tick *(`64bd69ab`, in `M1735_29/iii_film_*`)*. FISICA ACCESA: chi dinamico, U(1), lapse, F0 su C a 18000; nascite spente; R accesa e spenta.
+- **F2-a:** il rigiro = le corse di `fd328a33` AL BIT, cioe' la direzione di Bloch e lo sha1 di psi_h a ogni tick. PASSA.
+- **F2-b:** l'angolo a 500 = il referto AL BIT, **55.844448 gradi e 1.433730e-5**. PASSA.
+- 50 quadri, 780 fotogrammi, 26 s. **La freccia di b1 e' corta** *(|n_xy| 0.087)*: il pacchetto si depolarizza, come nella (iii).
+
+**La release `media`** *(par.14, `--clobber`)*:
+- `M0026_C_curvatura_che_nasce.mp4`, 2148932 byte, sha256 `0b4f5189eef03627dc9f9f64b14f7f299b1939df23a4ad9bf8c92d1449609b6d`;
+- `M1735_spin_sente_curvatura.mp4`, 924871 byte, sha256 `a4f71e8579a9059dba1bf87b7d46b58960f19863622e77e0be713d7bbb3b08d5`;
+- il digest della release coincide con quello locale.
+
+**S1-1 in moto:** K-R' passa in tutte e due *(la prima nascita a k 11588 sull'arco di C)*. Alle 22:50 circa (i-a) e' a k 13104 con 127 nascite, (i-b) a k 12821 con 107. Con R accesa una nascita costa circa 16-21 s.

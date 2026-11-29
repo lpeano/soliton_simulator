@@ -1,0 +1,11 @@
+[TIMBRO] anima_m2223.py  sha1-BYTE b5a50255  committato e pulito
+[TIMBRO] m1735_29_iii.py  sha1-BYTE e4531107  committato e pulito
+======================================================================================================================================
+[M2223] FILMATO 2, LO SPIN SENTE LA CURVATURA: il pacchetto su b1 (grado 5) e b2 (grado 6), R accesa; 50 quadri ogni 10 tick
+======================================================================================================================================
+  DEVE: (F2-a) il rigiro col modo film = le corse (iii) di fd328a33: la direzione di Bloch e lo sha1 di psi_h a OGNI tick, AL BIT PASSA 
+  DEVE: (F2-b) l'angolo all'ultimo quadro = quello del referto AL BIT                                            PASSA b1 55.844448 gradi, b2 1.433730e-05
+  b1 il nodo 14188 (grado 5), b2 il nodo 5661 (grado 6)
+  780 fotogrammi (26.0 s); il video E:\soliton_lavoro\wt_mitosi\doc\referti_l2\M1735_spin_sente_curvatura.mp4 (0.92 MB); il png E:\soliton_lavoro\wt_mitosi\doc\referti_l2\anima_m2223_spin_ultimo.png
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================

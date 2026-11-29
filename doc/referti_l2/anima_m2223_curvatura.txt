@@ -1,0 +1,43 @@
+[TIMBRO] anima_m2223.py  sha1-BYTE 2c3cbe01  committato e pulito
+[TIMBRO] m1735_29_iii.py  sha1-BYTE e4531107  committato e pulito
+[TIMBRO] caduta_libera.py  sha1-BYTE 824bdee9  committato e pulito
+[TIMBRO] caduta_segno_v2.py  sha1-BYTE 958139bf  committato e pulito
+[TIMBRO] massa_calcio.py  sha1-BYTE efbe0191  committato e pulito
+[TIMBRO] torneo_tenuta.py  sha1-BYTE 9fdb8c95  committato e pulito
+[TIMBRO] fondo_suite_v2.py  sha1-BYTE 0d1ac065  committato e pulito
+[TIMBRO] ripresa_F0_v2.py  sha1-BYTE 9f857fb8  committato e pulito
+[TIMBRO] fondo_1c.py  sha1-BYTE 8bfee0f7  committato e pulito
+[TIMBRO] fondo_puntofisso_v3b4.py  sha1-BYTE 305f62e2  committato e pulito
+[TIMBRO] gravita_due_corpi.py  sha1-BYTE 7af8ed62  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] triangolo_chi_v4.py  sha1-BYTE 72eceea3  committato e pulito
+[TIMBRO] due_corpi_fondo.py  sha1-BYTE 8896ddcf  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v3.py  sha1-BYTE 9d8f0419  committato e pulito
+[TIMBRO] due_corpi_fondo_v4.py  sha1-BYTE a292c305  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v7.py  sha1-BYTE 4b6be248  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v8.py  sha1-BYTE 4d467438  committato e pulito
+[TIMBRO] due_corpi_fondo_v9.py  sha1-BYTE af211422  committato e pulito
+[TIMBRO] fondo_puntofisso_chi.py  sha1-BYTE c9c60140  committato e pulito
+[TIMBRO] fondo_puntofisso_chi_v2.py  sha1-BYTE d452e036  committato e pulito
+[TIMBRO] corpo_fuso.py  sha1-BYTE 43ac319d  committato e pulito
+[TIMBRO] mitosi_rami_v2.py  sha1-BYTE a17baaad  committato e pulito
+[TIMBRO] mitosi_regola_v2.py  sha1-BYTE f96513d3  committato e pulito
+[TIMBRO] mitosi_regola.py  sha1-BYTE a0b0ca9b  committato e pulito
+[TIMBRO] mitosi_lunga.py  sha1-BYTE 4d484044  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] corpo_fuso_mitosi.py  sha1-BYTE 707f8fea  committato e pulito
+======================================================================================================================================
+[M2223] FILMATO 1, LA CURVATURA CHE NASCE: 37 quadri da k 9000 a 18000; 2 s a quadro, il fermo 3 s
+======================================================================================================================================
+  DEVE: (F1-a) all'ultimo quadro i nodi per grado 4/5/7/8 = i difetti di L-C2 (51/658/397/129)                   PASSA {4: 51, 5: 658, 7: 397, 8: 129}; i gradi >= 9: 34 (colorati come l'8)
+  DEVE: (F1-b) in ogni quadro il profilo radiale integrato = la norma di rho, entro 1e-12 (al bit: False)        PASSA max relativo 2.22e-16
+  la scala fissa di log10 rho_psi: [-1.435, 4.582]
+  2400 fotogrammi (80.0 s); il video E:\soliton_lavoro\wt_mitosi\doc\referti_l2\M0026_C_curvatura_che_nasce.mp4 (2.15 MB); il png E:\soliton_lavoro\wt_mitosi\doc\referti_l2\anima_m2223_curvatura_ultimo.png
+  (lettura) R a 9000 12.877, a 18000 26.694; la massa entro r 10 a 9000 0.7450, a 18000 0.3999; S1 a 18000 0.8108; le nascite a 18000 963
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
