@@ -30685,3 +30685,22 @@ Il task history `6c644097`, il codice e il collaudo `765c92d7`, il referto `m123
 - **La suite:** 67 su 67 *(`csv/_suite_su_E.py`)*. `primo_ordine/collauda.py` lanciato da solo fallisce su `M-B1` per la dubious ownership di E:, come gia' noto.
 
 **Poi S1-0b:** R a ogni nascita *(il candidato e `applica`)*.
+## [M1233-29] S1-0b FATTO: R SI RICALCOLA A OGNI NASCITA E SOPRAVVIVE AL TICK; 6 DEVE SU 6. CON R ACCESA LA STESSA NASCITA SCEGLIE UN ALTRO FLIP E DH RADDOPPIA *(scritto alle 2026-11-29 15:21)* [[PROGETTO-MITOSI]]
+
+Il codice e il collaudo `8e3ca982`, il referto `m1233_29_S1_0b.txt`.
+
+**FISICA ACCESA nel collaudo:** la nascita K-nascita *(d1L/18000, il candidato, il flip, `MR.applica` della corsa di C)* e un tick di `tick_chi_v2` *(chi, U(1), F0, lapse)*.
+
+- **Spenta:** dopo la nascita `U = u I` AL BIT come oggi, il motore non ha `R_spin`; dopo un tick lo stesso.
+- **Accesa** *(R prima della nascita = I al bit sul reticolo d1L)*:
+  - `R_spin` del motore dopo la nascita = `connessione_spin.R_archi` del grafo nuovo AL BIT;
+  - `U = u R_spin` AL BIT; `det(U)/u^2 - 1` entro 2.2e-16;
+  - R = I AL BIT sugli archi a distanza >= 3 dal nato: gli archi con R != I sono 16, tutti a distanza <= 1;
+  - dopo un tick `U = u R_spin` AL BIT: R sopravvive al tick.
+- **Il costo:** `R_archi` intera in 0.56 s su 26244 nodi. La nascita accesa 11.4 s contro 8.7 spenta *(la regola chiama piu' candidati)*. Ho scelto R intera e non locale: niente collaudo «locale = intera».
+- **La lettura** *(non un DEVE)*: con R accesa la stessa nascita sceglie il lato del flip **3** invece di **0**, e **DH vale -110.86 contro -55.18.**
+  - **R agisce gia' sull'energia delle nascite:** la scelta del flip guarda H, e H vede U.
+  - Quindi la corsa (i-a) di S1-1 si separera' da C alla PRIMA nascita *(la previsione della carta: «entro poche centinaia di tick», 85%)*.
+- **Non coperto, scritto:** la ripresa di una corsa da uno stato salvato non rimette `R_spin`. E' la carta di S1-1.
+
+**Poi S1-0c:** `geo.n` intrinseco.
