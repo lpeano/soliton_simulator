@@ -126,7 +126,10 @@ def curvatura():
         dmax = max(dmax, abs(tot / float(np.sum(qq["rho"])) - 1.0))
     esito("(F1-b) in ogni quadro il profilo radiale integrato = la norma di rho, entro 1e-12 (al bit: %s)" % bit, dmax <= 1e-12, "max relativo %.2e" % dmax)
     P0 = profilo(Q[0])[0]
-    lmin, lmax = -6.0, math.log10(max(float(x["rho"].max()) for x in Q))
+    # ### la scala dai dati (come anima_corpo_fuso_nascite): il minimo nella finestra +-32 su tutti i quadri; il profilo resta da 1e-6
+    lmin = math.log10(max(min(float(x["rho"][(np.abs(x["d"][:, 0]) <= 32) & (np.abs(x["d"][:, 1]) <= 32)].min()) for x in Q), 1e-12))
+    lmax = math.log10(max(float(x["rho"].max()) for x in Q))
+    print("  la scala fissa di log10 rho_psi: [%.3f, %.3f]" % (lmin, lmax))
     cmin = min(float(x["chi"][x["r"] <= 32].min()) for x in Q)
     cmax = max(float(x["chi"][x["r"] <= 32].max()) for x in Q)
     fig = plt.figure(figsize=(12.8, 7.2), dpi=100)
@@ -150,7 +153,7 @@ def curvatura():
             ax[1].semilogy(r_ax, np.maximum(profilo(q)[0], 1e-12), color="w", lw=2.0, label="C, questo k")
             ax[1].set_facecolor("0.12")
             ax[1].set_xlim(0, 40)
-            ax[1].set_ylim(10 ** lmin, 10 ** lmax * 2)
+            ax[1].set_ylim(1e-6, 10 ** lmax * 2)
             ax[1].set_title("il profilo radiale di rho_psi (r 0-40)", fontsize=9)
             ax[1].legend(fontsize=7, loc="upper right", facecolor="0.2", labelcolor="w")
             dentro = q["r"] <= 30
