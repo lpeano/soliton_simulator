@@ -1,0 +1,55 @@
+[TIMBRO] vb_sv.py  sha1-BYTE 7aefdf5e  committato e pulito
+[TIMBRO] finestre_m1513.py  sha1-BYTE 8daa2960  committato e pulito
+======================================================================================================================================
+[M1735-29] V-B, L'INVILUPPO ([M1229]): i massimi per finestra di 1000 tick, l'ultima sulla prima; < 0.5 si smorza, [0.8, 1.25] irradia, > 1.25 cresce
+======================================================================================================================================
+  s_v 0.15 zero (le CP2-chi 5000 di ieri):
+    q1 rho   2.261e-12 6.367e-12 5.335e-12 9.304e-12 9.422e-12; l'ultima sulla prima 4.167
+    q2 J     5.988e-16 1.239e-15 1.477e-15 1.865e-15 2.748e-15; l'ultima sulla prima 4.589
+    q3 delta 3.952e-14 6.084e-14 8.926e-14 1.035e-13 1.283e-13; l'ultima sulla prima 3.247
+    q4 amm   1.813e-12 1.181e-11 1.319e-11 7.788e-12 2.332e-11; l'ultima sulla prima 12.860
+    q5 pi    7.708e-15 1.333e-14 1.951e-14 2.467e-14 2.828e-14; l'ultima sulla prima 3.669
+    -> CRESCE (['q1 rho', 'q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 0.15 a (le CP2-chi 5000 di ieri):
+    q1 rho   1.365e-01 1.363e-01 1.364e-01 1.347e-01 1.327e-01; l'ultima sulla prima 0.972
+    q2 J     1.405e-02 1.661e-02 1.514e-02 1.484e-02 1.838e-02; l'ultima sulla prima 1.308
+    q3 delta 6.557e-02 7.271e-02 7.749e-02 8.084e-02 7.349e-02; l'ultima sulla prima 1.121
+    q4 amm   1.533e-03 2.102e-03 1.558e-03 1.734e-03 2.136e-03; l'ultima sulla prima 1.394
+    q5 pi    3.578e-06 3.759e-06 3.557e-06 5.689e-06 5.375e-06; l'ultima sulla prima 1.502
+    -> CRESCE (['q2 J', 'q4 amm', 'q5 pi'])
+  s_v 1 zero:
+    q1 rho   2.003e-12 3.748e-12 3.848e-12 4.112e-12 6.052e-12; l'ultima sulla prima 3.022
+    q2 J     2.132e-15 6.094e-15 1.034e-14 1.274e-14 1.186e-14; l'ultima sulla prima 5.560
+    q3 delta 5.196e-14 6.795e-14 9.281e-14 1.070e-13 1.266e-13; l'ultima sulla prima 2.436
+    q4 amm   2.335e-12 3.852e-12 7.030e-12 4.673e-12 1.235e-11; l'ultima sulla prima 5.289
+    q5 pi    7.471e-15 1.288e-14 1.619e-14 1.548e-14 2.134e-14; l'ultima sulla prima 2.857
+    -> CRESCE (['q1 rho', 'q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 1 a:
+    q1 rho   1.348e-01 1.366e-01 1.365e-01 1.365e-01 1.369e-01; l'ultima sulla prima 1.016
+    q2 J     2.594e-03 3.418e-03 3.283e-03 3.511e-03 7.065e-03; l'ultima sulla prima 2.723
+    q3 delta 2.698e-02 2.522e-02 2.571e-02 3.034e-02 5.052e-02; l'ultima sulla prima 1.872
+    q4 amm   1.535e-03 2.117e-03 1.575e-03 1.734e-03 2.181e-03; l'ultima sulla prima 1.421
+    q5 pi    1.605e-06 3.024e-06 2.976e-06 4.195e-06 5.859e-06; l'ultima sulla prima 3.651
+    -> CRESCE (['q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 0.5 zero:
+    q1 rho   3.593e-12 2.521e-12 9.379e-13 1.853e-12 1.775e-12; l'ultima sulla prima 0.494
+    q2 J     1.456e-15 2.315e-15 3.164e-15 2.846e-15 4.475e-15; l'ultima sulla prima 3.073
+    q3 delta 4.130e-14 7.327e-14 9.281e-14 1.106e-13 1.390e-13; l'ultima sulla prima 3.366
+    q4 amm   6.013e-13 3.410e-12 7.423e-12 5.975e-12 7.033e-12; l'ultima sulla prima 11.696
+    q5 pi    6.367e-15 9.855e-15 1.565e-14 1.664e-14 2.014e-14; l'ultima sulla prima 3.163
+    -> CRESCE (['q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 0.5 a:
+    q1 rho   1.262e-01 1.366e-01 1.372e-01 1.363e-01 1.365e-01; l'ultima sulla prima 1.082
+    q2 J     1.694e-02 1.937e-02 1.872e-02 1.589e-02 1.894e-02; l'ultima sulla prima 1.118
+    q3 delta 7.665e-02 7.416e-02 7.632e-02 7.459e-02 7.529e-02; l'ultima sulla prima 0.982
+    q4 amm   1.537e-03 2.102e-03 1.563e-03 1.726e-03 2.174e-03; l'ultima sulla prima 1.414
+    q5 pi    1.662e-06 2.926e-06 3.003e-06 4.135e-06 5.922e-06; l'ultima sulla prima 3.563
+    -> CRESCE (['q4 amm', 'q5 pi'])
+--------------------------------------------------------------------------------------------------------------------------------------
+  s_v 0.15  zero  CRESCE (['q1 rho', 'q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 0.15  a     CRESCE (['q2 J', 'q4 amm', 'q5 pi'])
+  s_v 1     zero  CRESCE (['q1 rho', 'q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 1     a     CRESCE (['q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 0.5   zero  CRESCE (['q2 J', 'q3 delta', 'q4 amm', 'q5 pi'])
+  s_v 0.5   a     CRESCE (['q4 amm', 'q5 pi'])
+======================================================================================================================================

@@ -30784,3 +30784,16 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
 - **La lettura onesta:** R tocca lo spin della materia dove c'e' curvatura, e quasi niente dove non c'e' *(sette ordini di grandezza di differenza)*. Il «60 gradi» non e' una lettura di questa forma *(lo resta CS3, al bit)*.
 
 **S1-1 in coda** *(DECISIONE DI LUCA 17:35)*: (i-a) e (i-b) a priorita' 1. Il lanciatore rilegge la coda solo alla fine di una corsa, quindi partono alla chiusura della prima V-B, verso le 23. Alle 21:16 l'impegnabile era di 27.68 GB liberi su 49.47 *(soglia 8)*.
+## [M1735-29] V-B, IL VERDETTO: A s_v 1 IL DIFETTO NON SI SMORZA, LA VOCE VIA s_v E' MORTA; FERMO PRIMA DI V-C; S1-1 IN MOTO *(scritto alle 2026-11-29 22:03)* [[PROGETTO-MITOSI]]
+
+- **Le quattro V-B** sono chiuse con uscita 0 fra 22:01:13 e 22:01:26, e in ognuna le chiamate col cambio sono 4 per tick *(l'assert della corsa)*. Il referto e' `vb_sv.txt` *(`vb_sv.py lettura`)*.
+- **L'inviluppo di (a)**, ultima finestra sulla prima:
+  - **s_v 1:** rho 1.016, J 2.723, delta 1.872, ammaccatura 1.421, |pi| 3.651;
+  - **s_v 0.5:** 1.082, 1.118, 0.982, 1.414, 3.563;
+  - **s_v 0.15, ieri:** 0.972, 1.308, 1.121, 1.394, 1.502.
+- Nessuna grandezza sotto 0.5 a nessun s_v. **Il verdetto scritto prima dal guardiano: «la voce via s_v e' morta».** E' scritto nella carta *(sezione «V-B, IL VERDETTO»)* e nel TODO della fase 0. **Niente V-C.**
+- **La stella polare** e' del guardiano *(la copia nel repo resta uguale alla sua)*: la riga tocca a lui.
+- **Le previsioni** sono andate a vuoto tutte e quattro: «si smorza a s_v 1», guardiano 35% e mio 25%; «a 0.5», guardiano 25% e mio 20%.
+- **Una lettura:** a s_v 1 la prima finestra di J e di delta e' piu' bassa *(2.6e-3 contro 1.4e-2; 2.7e-2 contro 6.6e-2)*, ma poi cresce.
+- **Zero «cresce» all'arrotondamento** *(1e-12)*, come ieri: non e' fisica.
+- **S1-1 (i-a) e (i-b) sono IN MOTO**, aperte dal lanciatore alla chiusura delle V-B *(le righe APERTO nel registro)*. FISICA ACCESA: il tick e le nascite di C; R_spin acceso in tutte e due; n_intrinseco acceso solo in (i-b). Durano qualche ora.

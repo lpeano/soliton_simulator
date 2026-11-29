@@ -812,3 +812,18 @@
 - **«La materia sente la curvatura»** se almeno una fra R, la massa entro r 10, le nascite per 1000 cambia oltre il 5% rispetto a C a 18000.
 - **«Cambia la struttura»** se i lobi cambiano orientazione o il centro non si svuota.
 - **IL FATTO** *([M1735] punto 5)*: con R accesa la nascita di K-nascita *(d1L/18000)* costa il doppio, **DH -110.86 contro -55.18** *(S1-0b, `97f5c707`)*; con `n_intrinseco` -83.26, con tutti e due -149.74 *(S1-0c, `c6e2440c`)*. Nel referto di S1-1 va come costo per nodo contro C.
+
+## V-B, IL VERDETTO: LA VOCE VIA s_v E' MORTA *([M1735-29], DECISIONE DI LUCA 2026-11-29 `17:35`; il verdetto scritto dal guardiano PRIMA delle corse)* [[PROGETTO-MITOSI]]
+
+- **Le corse:** CP2-chi zero e (a), 5000 tick, con s_v del solo vuoto a 1 e a 0.5 *(`vb_sv.py`, `822412cf`; il sigillo K-sv al bit a 0.15)*. **L'inviluppo di [M1229]** su (a), ultima finestra sulla prima:
+
+  | s_v | rho | J | delta | ammaccatura | |pi| | la mia lettura |
+  |---|---|---|---|---|---|---|
+  | 0.15 *(ieri)* | 0.972 | 1.308 | 1.121 | 1.394 | 1.502 | cresce |
+  | 0.5 | 1.082 | 1.118 | 0.982 | 1.414 | 3.563 | cresce |
+  | 1 | 1.016 | 2.723 | 1.872 | 1.421 | 3.651 | cresce |
+
+- **Nessuna sotto 0.5, a nessun s_v: il difetto NON si smorza. La voce via s_v e' morta:** la banda piatta e' di Grover *(V-B0: la frazione dispersiva 0.1225 uguale a ogni s_v)*, e il raffreddamento in 2D non passa di qui. **Niente V-C.**
+- **Una lettura, non un verdetto:** a s_v 1 la prima finestra di J *(2.6e-3)* e di delta *(2.7e-2)* e' 5 e 2.4 volte sotto quella a 0.15, ma poi crescono *(7.1e-3 e 5.1e-2 nell'ultima)*.
+- **Zero «cresce» al livello dell'arrotondamento** *(1e-12, 1e-15)*, anche ieri: e' la deriva della virgola mobile, non fisica.
+- **La stella polare** *(`doc/STELLA_POLARE_trasloco_3D.md`)* e' la copia del file del guardiano, e la sua riga la scrive lui: CC non la tocca, cosi' la copia resta uguale *(lo sha1)*.
