@@ -2,6 +2,8 @@
 
 [[PROGETTO-MITOSI]]
 
+**Il piano:** `doc/STELLA_POLARE_trasloco_3D.md`, «il piano dopo la chiusura del 2D» *([M2130], Luca 2026-11-28 21:30)*. Nessuna fase 1 parte senza il «via» di Luca.
+
 La lista operativa del Cantiere per la fase 0. La coda del guardiano sta sul ramo `guardiano`, dove CC non scrive.
 
 ## Le voci

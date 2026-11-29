@@ -373,3 +373,10 @@ per far quadrare una soglia** -- se un test non e' misurabile si cambia il punto
 mandato con una corsa porta la riga «FISICA ACCESA: ...; spento: ...», e ogni carta o script dichiara in testa il tick e i pezzi accesi: una differenza e' FERMO.
 
 > **IL DETTAGLIO:** **`doc/REGOLE/par15.md`**.
+
+## 16. LA REGOLA DELLA FILA *(Luca, [M2130] 2026-11-28 21:30)*
+
+A fine mandato, **prima del FERMO**, si guardano l'INDICE della posta (`guardiano/posta/INDICE.md` sul ramo `guardiano`, solo in lettura) e la relazione: se una lettera
+gia' letta ha la precondizione soddisfatta, si prosegue con quella. **FERMO solo a fila vuota o in ATTESA DI LUCA:** il FERMO vuol dire «non ho niente da fare».
+
+> **IL DETTAGLIO:** **`doc/REGOLE/par16.md`**.

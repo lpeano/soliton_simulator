@@ -4,6 +4,7 @@
 > ### **LA REGOLA DI MANUTENZIONE:** ### **ogni commit che chiude un referto o registra una decisione aggiorna la riga che lo riguarda, NELLO STESSO COMMIT** *(nei FILE CAMBIATI)*; ### **la regola sta in `doc/PATTERN_DI_PROVA.md`.**
 > ### **LA REGOLA DI LAVORO** *(`2026-10-27`)*: ### **niente domande nuove in esecuzione finche' non arrivano le risposte che decidono la direzione** *(la sezione `3`)*; ### **le idee nuove vanno nella LISTA IN ATTESA** *(la sezione `4`)*, ### **non in coda.**
 > ### **Aggiornata al:** `2026-10-28`, mattina *(lo zero del vuoto chiuso; la domanda sulla chiralita' in attesa; la bussola, sezione `6`; la domanda sulla gobba del vuoto in attesa, `10:40`; il referto del solitone con la sua buca; sera: il congelato lungo, il cuore e l'alone)*.
+> ### 📌 **IL PIANO DOPO LA CHIUSURA DEL 2D:** **`doc/STELLA_POLARE_trasloco_3D.md`** *(Luca, [M2130] 2026-11-28 21:30; copia al byte di `guardiano/STELLA_POLARE_trasloco_3D.md`)*. Oggi siamo nella **fase 0** *(la chiusura del 2D)*; **nessuna fase 1 parte senza il «via» di Luca** *(la decisione 4 della stella)*.
 
 ## 1. CHE COSA FUNZIONA, MISURATO
 

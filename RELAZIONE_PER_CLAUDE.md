@@ -30556,3 +30556,14 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **B2 non eseguita: B1 risponde.** La riga sta nel task history di [M1330] come annotazione. Il referto `m1330_LB_calore.txt` non l'ho ritoccato: e' l'uscita dello script.
 - **Una cautela su B1, perche' la chiusura poggia su B1:** il suo caso noto «vuoto lontano a 1» era fallito per un 2% *(5-14 sigma)*, e il confronto e' allo stesso raggio fra corpi di R diverso *(9.3 contro 4.7)*. Il 2% non tocca lo `0.62` del centro; il raggio diverso si'. B1 regge come verso *(il caldo non accelera Theta)*, meno come numero.
 - **Le previsioni del guardiano, mancate:** «nel caldo Theta piu' di 3 volte il freddo»: NO *(0.62)*. L-A e B2: non valutabili.
+## [M2130] ESEGUITO (DECISIONE DI LUCA 2026-11-28 21:30): LA STELLA POLARE DEL TRASLOCO 3D NEL REPO, CITATA IN MAPPA E NEL TODO DELLA FASE 0; IL PARAGRAFO 16 «LA REGOLA DELLA FILA» *(scritto alle 2026-11-29 12:33)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_2130_M2130.md` *(guardiano `4f8e9bec`)*; idempotenza verificata *(nessun commit `[M2130` del Cantiere prima di questo)*. Eseguita dopo [M2235] *(`f65b846c`)*, come chiede [M2235].
+
+- **La copia:** `doc/STELLA_POLARE_trasloco_3D.md`, identica al byte a `guardiano/STELLA_POLARE_trasloco_3D.md` *(sha1 dei byte `6fcf51a8` tutte e due)*.
+- **Le citazioni:** in testa a `doc/MAPPA.md` e in `doc/TODO_fase0_trasloco_3D.md`, come «il piano dopo la chiusura del 2D». Nessuna fase 1 parte senza il «via» di Luca.
+- **CLAUDE.md, paragrafo 16:** tre righe, il dettaglio in `doc/REGOLE/par16.md`. CLAUDE.md passa da 375 a 382 righe.
+  - `_struttura_regole.py`: i rimandi PASSANO; la conservazione fallisce per la causa di prima *(il punto 1 rinominato il 2026-10-28)*, come al commit di [M1638].
+- **La fila, guardata come dice il paragrafo 16:** nell'INDICE della posta non resta una lettera letta con la precondizione soddisfatta.
+  - L-A aspetta la fine della fase 0, che chiede ancora la voce del vuoto *(il punto 3: «arriva con una lettera sua quando Luca decide»)* e la carta finale.
+  - CS6 di [M1346] e il criterio di assestamento restano domande a Luca.
