@@ -3169,6 +3169,94 @@
     "due"
    ],
    "note": "[M1513] (DECISIONE DI LUCA 15:13) CP2-chi a 5000 tick, due (il criterio di assestamento); in M1226/CP2chi5000_due; alle 15:59:47 impegnabile 26.32 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_VB_sv1_zero",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/vb_sv.py",
+    "corsa",
+    "1",
+    "zero"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) V-B: CP2-chi zero a 5000 tick con s_v = 1 del solo vuoto; in M1226/VB_sv1_zero; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_VB_sv1_a",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/vb_sv.py",
+    "corsa",
+    "1",
+    "a"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) V-B: CP2-chi a a 5000 tick con s_v = 1 del solo vuoto; in M1226/VB_sv1_a; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_VB_sv0.5_zero",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/vb_sv.py",
+    "corsa",
+    "0.5",
+    "zero"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) V-B: CP2-chi zero a 5000 tick con s_v = 0.5 del solo vuoto; in M1226/VB_sv0.5_zero; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_VB_sv0.5_a",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/vb_sv.py",
+    "corsa",
+    "0.5",
+    "a"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) V-B: CP2-chi a a 5000 tick con s_v = 0.5 del solo vuoto; in M1226/VB_sv0.5_a; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_iii_b1_acceso",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/m1735_29_iii.py",
+    "corsa",
+    "b1",
+    "acceso"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) la (iii) forma (B): il pacchetto di M su b1 di C a 18000, R acceso, 500 tick; in M1735_29/iii_b1_acceso; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_iii_b1_spento",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/m1735_29_iii.py",
+    "corsa",
+    "b1",
+    "spento"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) la (iii) forma (B): il pacchetto di M su b1 di C a 18000, R spento, 500 tick; in M1735_29/iii_b1_spento; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_iii_b2_acceso",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/m1735_29_iii.py",
+    "corsa",
+    "b2",
+    "acceso"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) la (iii) forma (B): il pacchetto di M su b2 di C a 18000, R acceso, 500 tick; in M1735_29/iii_b2_acceso; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_iii_b2_spento",
+   "priorita": 0,
+   "argv": [
+    "doc/referti_l2/m1735_29_iii.py",
+    "corsa",
+    "b2",
+    "spento"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35) la (iii) forma (B): il pacchetto di M su b2 di C a 18000, R spento, 500 tick; in M1735_29/iii_b2_spento; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
   }
  ]
 }
