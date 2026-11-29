@@ -4,6 +4,7 @@ r"""**[M1735-29] LA (iii) DI S1-0 NELLA FORMA (B): IL PACCHETTO DI M FERMO SU UN
 
     E:\python\py3132\python.exe doc/referti_l2/m1735_29_iii.py scelta > doc/referti_l2/m1735_29_iii_scelta.txt
     E:\python\py3132\python.exe doc/referti_l2/m1735_29_iii.py corsa b1 acceso          (dalla coda: 500 tick; b1|b2, acceso|spento)
+    E:\python\py3132\python.exe doc/referti_l2/m1735_29_iii.py film b1 acceso           ([M2223]: la stessa corsa, rho ogni 10 tick, in iii_film_*)
     E:\python\py3132\python.exe doc/referti_l2/m1735_29_iii.py lettura > doc/referti_l2/m1735_29_iii.txt
 
 **TICK DICHIARATO** *(par.15)*: `tick_chi_v2` *(chi dinamico, U(1), lapse, F0)* dentro `nato_vuoto_energia.contesti()`, sulla scena di C a 18000
@@ -173,9 +174,10 @@ def scelta():
     return 0
 
 
-def corsa(quale, r):
+def corsa(quale, r, film=False):
+    """### `film` ([M2223]): la stessa corsa in `iii_film_*`, e ogni 10 tick rho per nodo in `film.npz`."""
     avvia()
-    d = os.path.join(D_OUT, "iii_%s_%s" % (quale, r))
+    d = os.path.join(D_OUT, ("iii_film_%s_%s" if film else "iii_%s_%s") % (quale, r))
     os.makedirs(d, exist_ok=True)
     f_out = os.path.join(d, "letture.json")
     assert not os.path.exists(f_out), "%s c'e' gia'" % f_out
@@ -187,10 +189,12 @@ def corsa(quale, r):
             mot.R_spin = CS.R_archi(ii, jj, n, tri, gn)
         print("### [M1735-29] (iii) %s %s: %s" % (quale, r, json.dumps(info)))
         sys.stdout.flush()
-        serie = []
+        serie, rho_f = [], []
 
         def leggi(k):
             psi = Z["st"]["psi_h"]
+            if film and k % 10 == 0:
+                rho_f.append(np.bincount(np.asarray(mot.inc.nodo), weights=np.sum(np.abs(psi) ** 2, axis=1), minlength=int(mot.inc.n)))
             v, cm = bloch(mot, psi)
             serie.append({"k": k, "n": v, "centro": cm, "norma": float(np.sum(np.abs(psi) ** 2)), "sha1": hashlib.sha1(np.ascontiguousarray(psi).tobytes()).hexdigest()})
         leggi(0)
@@ -203,6 +207,8 @@ def corsa(quale, r):
                     sys.stdout.flush()
         assert int(mot.inc.n) == n_di(Z), "il grafo e' cambiato: una nascita?"
         json.dump({"quale": quale, "R": r, "info": info, "serie": serie}, open(f_out, "w", encoding="utf-8"))
+        if film:
+            np.savez(os.path.join(d, "film.npz"), rho=np.array(rho_f), k=np.arange(0, N_TICK + 1, 10))
     return 0
 
 
@@ -258,9 +264,9 @@ def lettura():
 
 
 def main(argv):
-    if argv[0] == "corsa":
+    if argv[0] in ("corsa", "film"):
         assert argv[1] in ("b1", "b2") and argv[2] in ("acceso", "spento"), argv
-        return corsa(argv[1], argv[2])
+        return corsa(argv[1], argv[2], film=(argv[0] == "film"))
     return {"scelta": scelta, "lettura": lettura}[argv[0]]()
 
 
