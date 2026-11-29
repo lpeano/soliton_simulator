@@ -11,6 +11,9 @@ il letterale stampato. **(CS4)** il riferimento di un nodo ruotato di un passo. 
 
 **[M1229]** *(DECISIONE DI LUCA 2026-11-29 12:29; il task history `665f8ca2`)*: **(CS6a, DEVE FALLIRE)** omega -> -omega su tutti gli archi: -60 attorno al grado 5;
 **(CS6b)** la gauge RUOTATA a caso per nodo *(`rif`, seme 1229)*: col segno giusto +60 e l'olonomia invariata *(controllo positivo)*; con `R_ji = R_ij` lontana da +60.
+
+**[M1420]** *(DECISIONE DI LUCA 2026-11-29 14:20; il task history `f6235d6e`)*: **CS6b si giudica sull'INSIEME dei nodi di grado 4, 5, 7, 8**
+*(DEVE: la forma sbagliata sposta l'olonomia di piu' di 1 grado su piu' della meta')*; il nodo modello diventa lettura, e si ripete col seme 2029.
 """
 import math
 import os
@@ -163,10 +166,24 @@ def main():
         v, len(inv), len(o), ", ".join("%+.3f" % math.degrees(omb[arcob[e]]) for e in inv)))
     holbw, _Wbw = CS.olonomie(ii2, omb, ordineb, arcob, segno_inverso=+1.0)
     diffb = abs(math.degrees(float(CS.avvolgi(holbw[v] - math.radians(60.0)))))
-    esito("(CS6b DEVE FALLIRE) gauge ruotata, R_ji = R_ij: attorno al grado 5 modello l'olonomia NON e' +60 gradi (scarto > 1 grado)", diffb > 1.0,
-          "hol %+.6f gradi (scarto %.6f)" % (math.degrees(holbw[v]), diffb))
-    print("    (CS6b, lettura) nodi dove R_ji = R_ij distingue (> 1 grado) nella gauge ruotata: %d su %d" % (
-        int((np.abs(np.degrees(CS.avvolgi(holbw - holb))) > 1.0).sum()), n2))
+    print("    (CS6b, lettura: il DEVE di 1025dac5 sul solo nodo modello, [M1420]) gauge ruotata 1229, R_ji = R_ij: hol %+.6f gradi (scarto da +60 %.6f)" % (
+        math.degrees(holbw[v]), diffb))
+    dist = np.abs(np.degrees(CS.avvolgi(holbw - holb))) > 1.0
+    print("    (CS6b, lettura) su TUTTI i nodi R_ji = R_ij distingue (> 1 grado) nella gauge ruotata: %d su %d (%.4f)" % (int(dist.sum()), n2, float(dist.mean())))
+    dif = np.isin(g, (4, 5, 7, 8))
+    for gg in (4, 5, 7, 8):
+        q = g == gg
+        print("    (CS6b, lettura) i nodi di grado %d: %d; distingue su %d" % (gg, int(q.sum()), int((dist & q).sum())))
+    esito("(CS6b DEVE FALLIRE, [M1420]) gauge ruotata 1229, R_ji = R_ij: sull'INSIEME dei nodi di grado 4, 5, 7, 8 l'olonomia si sposta di > 1 grado su piu' della meta'",
+          bool(dif.any()) and float(dist[dif].mean()) > 0.5, "%d su %d (%.4f)" % (int((dist & dif).sum()), int(dif.sum()), float(dist[dif].mean()) if dif.any() else float("nan")))
+    rng2 = np.random.default_rng(2029)
+    rif2 = {u: ordine2[u][int(rng2.integers(len(ordine2[u])))] for u in range(n2) if ordine2[u]}
+    om9, _nm9, (ordine9, _p9, arco9) = CS.omega_archi(ii2, jj2, n2, tri2, gn2, rif=rif2)
+    hol9w, _W9 = CS.olonomie(ii2, om9, ordine9, arco9, segno_inverso=+1.0)
+    o9 = ordine9[v]
+    inv9 = [arco9[(o9[k], o9[(k + 1) % len(o9)])] for k in range(len(o9)) if int(ii2[arco9[(o9[k], o9[(k + 1) % len(o9)])]]) != o9[k]]
+    print("    (CS6b, lettura, seme 2029) il nodo modello %d: archi inversi %d, somma omega su di loro %+.3f gradi; R_ji = R_ij: hol %+.6f gradi (scarto da +60 %.6f)" % (
+        v, len(inv9), math.degrees(float(np.sum(om9[inv9]))) if inv9 else 0.0, math.degrees(hol9w[v]), abs(math.degrees(float(CS.avvolgi(hol9w[v] - math.radians(60.0)))))))
     fall = [k for k, v in OK.items() if not v]
     print("### %d DEVE: %d PASSANO, %d FALLISCONO %s" % (len(OK), len(OK) - len(fall), len(fall), fall))
     print("=" * 134)

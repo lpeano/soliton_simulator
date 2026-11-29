@@ -783,6 +783,7 @@
   - CS2: gli archi con R != I a 18000 sono fra il 5% e il 10%: 40%, perche' 1269 nodi di grado diverso da 6 per circa 6 archi fanno circa il 9-10% di 81621 archi *(una stima)*.
 
 - **LA LEZIONE DI CS6** *([M1229], DECISIONE DI LUCA 2026-11-29 `12:29`)*: **un controllo negativo fatto nella gauge «comoda» puo' non distinguere:** nella gauge del riferimento a 0 tutto l'omega attorno al grado 5 modello stava su un arco percorso nel verso diritto, e `R_ji = R_ij` dava `+60` come la definizione giusta. **I controlli si fanno in gauge GENERICA:** CS6a *(omega rovesciato)* e CS6b *(`R_ji = R_ij` in una gauge ruotata a caso per nodo, col controllo positivo nella stessa gauge)*.
+  - **E UNA SECONDA** *([M1420], DECISIONE DI LUCA 2026-11-29 `14:20`)*: **un controllo negativo su UN nodo puo' fallire per aritmetica.** La forma sbagliata sposta l'olonomia di due volte la somma dell'omega sugli archi inversi; col seme 1229, attorno al nodo modello quella somma era 360 gradi, e 720 gradi e' l'identita' anche in SU(2) *(`1025dac5`)*. **CS6b si giudica percio' sull'INSIEME dei nodi di grado 4, 5, 7, 8.**
 
 ## LA CONNESSIONE DI SPIN, LA CARTA DELLO STRATO 1 *([M1346] S0-5; SOLO CARTA: nessun codice di corsa, nessun lancio; parte solo a serie chiusa, col via di Luca e dopo la cura di CS6)* [[PROGETTO-MITOSI]]
 
