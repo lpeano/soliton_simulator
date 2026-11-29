@@ -30592,3 +30592,27 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 1. il DEVE di CS6b su TUTTI i nodi: «distingue su almeno meta' dei nodi» *(oggi 18724 su 27207)*;
 2. una gauge costruita perche' distingua sul nodo modello: la somma degli inversi NON multipla di 180, dichiarata;
 3. un secondo seme dichiarato ora, accanto al 1229 che resta stampato.
+## [M1233-29] V-A FERMO SULLA PREMESSA: OGGI IL GROVER DEL VUOTO NON E' A theta = pi MA A pi s N = 0.151 pi PER TICK (s 0.15); LA TABELLA theta_v NON HA IL SUO CASO NOTO. LA PARTE II FERMA SU CS6b *(scritto alle 2026-11-29 12:52)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-29_1233_M1233-29.md` *(guardiano `918bbd1b`)*; idempotenza verificata. Il task history `73d7cbf7`, lo script `db385455`, il referto `m1233_29_angolo_vuoto.txt` *(2 DEVE, 2 PASSANO)*.
+
+**L'ordine:** la Parte II *(S1-0)* chiede la cura di CS6 passata, e CS6b e' FERMO *(`1025dac5`)*: resta ferma. La Parte I, V-A, non dipende da CS6; l'ho cominciata e si e' fermata sulla premessa.
+
+**LA PREMESSA CHE CADE:** la lettera dice «la banda piatta viene dalla moneta del vuoto, Grover puro *(theta_v = pi)*», e «theta_v = pi ridà le bande di oggi».
+- **Dal codice:** `CAMM-GROVER-VUOTO` va da `motore._grover_scalare` a `flussi_parziali.grover`, cioe' `G(theta) = P_u + e^{i theta}(I - P_u)` con **`theta = pi s_nodo frazione`**. Nel tick di C `mot.cs = P.s N` *(`chi_tick_v2`)*. E' il tempo proprio, come chiede la scheda della legge.
+- **I numeri** *(il referto)*:
+  - C a 18000: `s = 0.15`; `N` fra 1.0049 e 1.0308, mediana 1.0072;
+  - **l'angolo del Grover del vuoto per tick: 0.1507-0.1546 pi, mediana 0.1511 pi;**
+  - le scene di C e del fondo di `due_luci.py` *(`triangolo_chi_v4`)* hanno tutte e due `s = 0.15`, `cs = 0.15`. **La banda piatta misurata e' quindi quella a 0.15 pi, non a pi.**
+- **I casi noti:**
+  - il motore e `flussi_parziali.grover` coincidono AL BIT;
+  - a `cs = 1` *(theta = pi)* il Grover e' `-i (2 P_u - I)` entro 1.3e-15, come dice la scheda.
+- **La lettura:** a `cs` di oggi il Grover del vuoto dista 0.235 dall'identita' e 1.238 dalla riflessione *(relativo, un tick)*. **Il vuoto di oggi e' un Grover quasi identita', non una riflessione.**
+- **Lo stesso vale per la materia:** `CAMM-GROVER` usa la stessa funzione e lo stesso `s N` *(letto, non misurato qui)*.
+
+**La domanda a Luca** *(non scelgo io)*: che cosa e' theta_v?
+- **(a)** un fattore sull'angolo di oggi, `theta = theta_v s N / pi`: theta_v = pi e' oggi, e la tabella {pi, 0.9 pi, 0.75 pi, pi/2} RIDUCE l'angolo. Il vuoto segue ancora il tempo proprio;
+- **(b)** l'angolo del solo vuoto, al posto di `pi s N`: theta_v = pi NON e' oggi *(e' la riflessione)*, e il vuoto smette di seguire il tempo proprio. E' una legge che cambia *(scheda in `REGISTRO_FISICA`)* e un numero scelto *(A1)*.
+- **Oppure** la tabella si fa sull'asse giusto, `s` del vuoto in {0.15 (oggi), ..., 1}: lo dico come possibilita', non come proposta di cura.
+
+**Le previsioni del guardiano** *(V-A: banda piatta che sparisce per theta_v != pi, 60%; il fresco a flusso pi solo a theta_v = pi, 55%)*: non valutabili finche' theta_v non e' definito.

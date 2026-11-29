@@ -1,0 +1,16 @@
+[TIMBRO] m1233_29_angolo_vuoto.py  sha1-BYTE 53b84ec9  committato e pulito
+======================================================================================================================================
+[M1233-29] V-A, LA PREMESSA: l'angolo del Grover del vuoto (CAMM-GROVER-VUOTO) nel tick di C
+======================================================================================================================================
+  (1) C a 18000: s 0.15, kappa 0.0002528944153922671; N = exp(-kappa chi): min 1.004917, mediana 1.007228, max 1.030792
+  (1) l'angolo del Grover del vuoto per tick, pi s N (due volte a frazione 0.5), in unita' di pi: min 0.150738, mediana 0.151084, max 0.154619
+--------------------------------------------------------------------------------------------------------------------------------------
+  (2) la scena di C: Z['s'] 0.15; dtau min 1.000000 max 1.000000; cs min 0.150000 max 0.150000
+  DEVE: (3) motore.operatori['grover_scalare'] = flussi_parziali.grover AL BIT (cs di oggi f 0.5 e 1; cs = 1 f 1) PASSA 
+  (3) lettura: ||G(cs di oggi, f 1) phi - G(cs 1, f 1) phi|| / ||phi|| = 1.238188  (0 se l'angolo di oggi fosse pi)
+  DEVE: (3) a cs = 1, frazione 1 (theta = pi): G phi = -i (2 P_u - I) phi entro 1e-12 (la scheda di CAMM-GROVER-VUOTO) PASSA max |scarto| 1.335e-15
+  (3) lettura: a cs di oggi, f 1: distanza relativa dall'identita' 0.235075, dalla riflessione -i(2P_u - I) 1.238188
+--------------------------------------------------------------------------------------------------------------------------------------
+  (2) la scena del fondo di due_luci.py (triangolo_chi_v4.scena): Z['s'] 0.15; dtau 1.000000-1.000000; cs min 0.150000 max 0.150000
+### 2 DEVE: 2 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
