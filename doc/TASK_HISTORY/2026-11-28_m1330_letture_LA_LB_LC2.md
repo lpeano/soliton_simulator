@@ -49,3 +49,8 @@
 4. `m1330_LC2_curvatura.py`: commit; poi il referto e la relazione: commit.
 5. Le previsioni del guardiano contro i numeri, nella relazione.
 6. Poi [M1346] *(il suo task history PRIMA)*, poi [M1401]; poi FERMO.
+
+## ANNOTAZIONE *(2026-11-29, [M2235], DECISIONE DI LUCA 2026-11-28 22:35)*
+- **B2 non eseguita: B1 risponde.** Il caso noto «solo rumore» era caduto *(`6eda136e`)*, quindi su S1 B2 non ha mai dato un numero valido. Luca la chiude: nel caldo Theta cresce piu' piano *(B1, `0.62` al centro)*, il grilletto e' il gradiente statico e il predittore t non serve.
+- **Il referto `m1330_LB_calore.txt` non si ritocca a mano:** e' l'uscita dello script al suo blob. La riga sta qui e nella relazione.
+- **L-A:** la corsa con R a ogni tick si fa A FINE FASE 0 della stella del trasloco *(`doc/TODO_fase0_trasloco_3D.md`)*; non adesso.

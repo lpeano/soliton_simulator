@@ -30548,3 +30548,11 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 2. L-B2: il predittore t *(media su barra)* come cura;
 3. CS6: il segno sbagliato sul verso che porta omega, o in una gauge ruotata;
 4. il criterio di assestamento sull'inviluppo *(dalle 18:47)*.
+## [M2235] ESEGUITO (DECISIONE DI LUCA 2026-11-28 22:35): L-A A FINE FASE 0, IN TODO; B2 CHIUSA, SUPERATA DA B1 *(scritto alle 2026-11-29 12:30)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-28_2235_M2235.md` *(guardiano `d64f5312`)*; idempotenza verificata *(nessun commit `[M2235` prima di questo)*.
+
+- **L-A:** la corsa con R, max rho e H a ogni tick *(ripresa di C da 11500 a 18000, tutta la fisica accesa)* e' in `doc/TODO_fase0_trasloco_3D.md`, a fine fase 0. **Non e' lanciata.**
+- **B2 non eseguita: B1 risponde.** La riga sta nel task history di [M1330] come annotazione. Il referto `m1330_LB_calore.txt` non l'ho ritoccato: e' l'uscita dello script.
+- **Una cautela su B1, perche' la chiusura poggia su B1:** il suo caso noto «vuoto lontano a 1» era fallito per un 2% *(5-14 sigma)*, e il confronto e' allo stesso raggio fra corpi di R diverso *(9.3 contro 4.7)*. Il 2% non tocca lo `0.62` del centro; il raggio diverso si'. B1 regge come verso *(il caldo non accelera Theta)*, meno come numero.
+- **Le previsioni del guardiano, mancate:** «nel caldo Theta piu' di 3 volte il freddo»: NO *(0.62)*. L-A e B2: non valutabili.
