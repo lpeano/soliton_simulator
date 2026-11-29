@@ -1,4 +1,4 @@
-[TIMBRO] connessione_spin_noto.py  sha1-BYTE 3986379f  committato e pulito
+[TIMBRO] connessione_spin_noto.py  sha1-BYTE 46bbe845  committato e pulito
 [TIMBRO] connessione_spin.py  sha1-BYTE e52e3aed  committato e pulito
 [TIMBRO] m1346_verifica_B.py  sha1-BYTE e48d5f9a  committato e pulito
 ======================================================================================================================================
@@ -21,6 +21,13 @@
   DEVE: (CS4) il riferimento del nodo 0 (grado 6) ruotato di un passo (alfa 1.0472): R cambia SOLO sui suoi archi, di exp(-+ i alfa sigma_z/2), l'olonomia no PASSA gli altri archi al bit: True; lo scarto sui suoi 0.000e+00; l'olonomia 0.000e+00
   DEVE: (CS4) il riferimento del nodo 14188 (grado 5) ruotato di un passo (alfa 1.2566): R cambia SOLO sui suoi archi, di exp(-+ i alfa sigma_z/2), l'olonomia no PASSA gli altri archi al bit: True; lo scarto sui suoi 0.000e+00; l'olonomia 4.441e-16
   DEVE: (CS5) R^dagger R = I e det R = 1 su tutti gli archi (il regolare e 18000) entro 1e-15                PASSA 0.00e+00, 0.00e+00, 2.22e-16, 2.22e-16
-  DEVE: (CS6 DEVE FALLIRE) R_ji = R_ij (il segno sbagliato sul verso inverso): attorno al grado 5 modello l'olonomia NON e' 60 gradi (scarto > 1 grado) ### FALLISCE hol +60.000000 gradi
-### 12 DEVE: 11 PASSANO, 1 FALLISCONO ["(CS6 DEVE FALLIRE) R_ji = R_ij (il segno sbagliato sul verso inverso): attorno al grado 5 modello l'olonomia NON e' 60 gradi (scarto > 1 grado)"]
+    (CS6 di ieri, lettura) R_ji = R_ij nella gauge di ieri: attorno al grado 5 modello (il nodo 14188) hol +60.000000 gradi; nodi dove distingue (> 1 grado): 2058 su 27207
+  DEVE: (CS6a DEVE FALLIRE) omega -> -omega su tutti gli archi: attorno al grado 5 modello l'olonomia e' -60 gradi entro 1e-12 (NON +60) PASSA hol -60.000000000000 gradi
+    (CS6a, lettura) su tutti i nodi hol(-omega) = -hol(omega): max |scarto| 4.441e-16
+    (CS6b) la gauge ruotata: riferimenti cambiati 22610 su 27207 nodi; archi con omega != 0: 68838 (ieri 5037)
+  DEVE: (CS6b, controllo positivo) gauge ruotata, segno giusto: +60 gradi attorno al grado 5 modello e l'olonomia uguale a quella di ieri su tutti i nodi entro 1e-12 PASSA hol +60.000000000000 gradi; max |scarto| su tutti 2.665e-15
+    (CS6b) attorno al nodo 14188: archi percorsi al contrario 3 su 5; omega su di loro (gradi): +120.000, +60.000, +180.000
+  DEVE: (CS6b DEVE FALLIRE) gauge ruotata, R_ji = R_ij: attorno al grado 5 modello l'olonomia NON e' +60 gradi (scarto > 1 grado) ### FALLISCE hol +60.000000 gradi (scarto 0.000000)
+    (CS6b, lettura) nodi dove R_ji = R_ij distingue (> 1 grado) nella gauge ruotata: 18724 su 27207
+### 14 DEVE: 13 PASSANO, 1 FALLISCONO ["(CS6b DEVE FALLIRE) gauge ruotata, R_ji = R_ij: attorno al grado 5 modello l'olonomia NON e' +60 gradi (scarto > 1 grado)"]
 ======================================================================================================================================

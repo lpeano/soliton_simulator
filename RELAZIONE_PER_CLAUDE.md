@@ -30567,3 +30567,28 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 - **La fila, guardata come dice il paragrafo 16:** nell'INDICE della posta non resta una lettera letta con la precondizione soddisfatta.
   - L-A aspetta la fine della fase 0, che chiede ancora la voce del vuoto *(il punto 3: «arriva con una lettera sua quando Luca decide»)* e la carta finale.
   - CS6 di [M1346] e il criterio di assestamento restano domande a Luca.
+## [M1229] CS6a PASSA, CS6b FALLISCE SUL NODO MODELLO: NELLA GAUGE RUOTATA (SEME 1229) GLI ARCHI INVERSI ATTORNO AL GRADO 5 PORTANO 360 GRADI IN TUTTO, E R_ji = R_ij NON SPOSTA L'OLONOMIA. FERMO SU CS6b; IL CRITERIO DELL'INVILUPPO IN CARTA *(scritto alle 2026-11-29 12:41)* [[PROGETTO-MITOSI]]
+
+**La posta:** `2026-11-29_1229_M1229.md` *(guardiano `fd8f1ff6`)*; idempotenza verificata. Task history `665f8ca2`, script `0eab7b15`, referto `connessione_spin_noto.txt`. L-A e B2 erano gia' in [M2235] *(`f65b846c`)*.
+
+**I NUMERI** *(dal referto; 14 DEVE, 13 PASSANO)*:
+- **CS6a** *(omega -> -omega)*: attorno al grado 5 modello *(il nodo 14188)* **-60.000000000000 gradi: PASSA.** Su tutti i nodi `hol(-omega) = -hol(omega)` entro 4.4e-16.
+- **CS6b, controllo positivo** *(la gauge ruotata, seme 1229: 22610 riferimenti cambiati su 27207; archi con omega != 0: 68838 contro 5037 di ieri)*: col segno giusto +60.000000000000, e l'olonomia uguale a quella di ieri su tutti i nodi entro 2.7e-15: **PASSA** *(l'invarianza di gauge)*.
+- **CS6b, DEVE FALLIRE: ### NON DISTINGUE.** Con `R_ji = R_ij` l'olonomia del nodo modello resta +60.000000.
+  - **Il perche', dal referto:** attorno al nodo 14188 tre archi su cinque sono percorsi al contrario, e portano omega +120, +60 e +180 gradi: 360 in tutto. La forma sbagliata sposta l'olonomia di due volte quella somma, 720 gradi, cioe' di niente, anche in SU(2).
+  - **Non e' strutturale:** coi vicini di grado 6 omega e' un multiplo di 60 gradi, e la forma sbagliata NON distingue solo se la somma sugli archi inversi e' un multiplo di 180 gradi. In una gauge a caso capita circa una volta su tre *(una stima, non misurata)*.
+  - **Sugli altri nodi distingue:** in 18724 su 27207 nella gauge ruotata, contro 2058 nella gauge di ieri.
+- **Non ho cambiato seme:** il task history lo vietava prima dei numeri.
+
+**FERMO su CS6b:** per [M1229] S0-4 si chiude solo con CS6a e CS6b passati, quindi lo strato 0 NON e' fatto.
+
+**Le previsioni:**
+- del guardiano: CS6a SI' *(90%)*; CS6b NO *(80% che distinguesse)*;
+- mie: CS6a SI' *(99%)*; CS6b NO *(85%)*.
+
+**Il criterio dell'inviluppo** *([M1513] (alfa))* e' in carta, nella sezione «DOPO CP2». La lezione di CS6 *(gauge generica)* e' nella sezione «STRATO 0»: e ne e' una seconda prova.
+
+**La decisione di Luca** *(tre forme, le scrivo, non scelgo)*:
+1. il DEVE di CS6b su TUTTI i nodi: «distingue su almeno meta' dei nodi» *(oggi 18724 su 27207)*;
+2. una gauge costruita perche' distingua sul nodo modello: la somma degli inversi NON multipla di 180, dichiarata;
+3. un secondo seme dichiarato ora, accanto al 1229 che resta stampato.
