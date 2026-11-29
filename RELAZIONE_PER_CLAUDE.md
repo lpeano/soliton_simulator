@@ -30743,3 +30743,27 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
   - **(A) due mezzi pacchetti che passano ai due lati del nodo e si ricongiungono dietro** *(l'interferenza di Aharonov-Bohm dello spin)*. Lo sfasamento relativo delle componenti `arg(psi_0/psi_1)` dove si ricongiungono, contro lo stesso attorno a un grado 6, deve dare 60 gradi. **Servono:** il vettore d'onda del pacchetto *(nella banda della materia, v_max 0.085)*, la larghezza, la distanza dal nodo, i tick.
   - **(B) R accesa contro spenta, a parita' di tutto, su un pacchetto fermo centrato sul grado 5 e sul grado 6**: la differenza della direzione di Bloch nel tempo. Non da' «60 gradi» come numero secco, ma non chiede manopole.
 - **La mia raccomandazione:** (A), perche' e' l'unica che misura l'olonomia come angolo. I quattro numeri vanno scritti in carta prima, da Luca o derivati da una regola che Luca approva.
+## [M1735-29] LETTA LA POSTA (DECISIONE DI LUCA 17:35): V-B0, IL SIGILLO K-sv, LA SCELTA DEI NODI DI (iii); LE CORSE IN CODA *(scritto alle 2026-11-29 20:55)* [[PROGETTO-MITOSI]]
+
+**La lettera** `2026-11-29_1735_M1735.md` *(guardiano `64b0e28b`)*: V-B0, V-B a s_v 1 e 0.5, la (iii) nella forma (B), poi S1-1. **L'etichetta e' `[M1735-29]`**: `[M1735]` e' gia' del 28/11 *(il punto fisso v3, `1aa10d4e`)*. I task history: V-B `7219ed70`; (iii) `a9a0a849` con l'annotazione in `dd2d07b8`; S1-1 `64de8be3`, con le soglie in carta.
+
+**V-B0** *(`vb_sv.py v0`, `822412cf`; il referto `vb_sv_v0.txt`, 10 DEVE su 10)*: lo stato subito dopo la nascita forzata di CP2-chi, proiettato sulle bande a `cs = s_v N_eq`, con `N_eq` 0.995984926938.
+- **Il caso noto:** zero ha frazione dispersiva 1.3e-32 a s_v 0.15 e 4.7e-30 a s_v 1. Parseval regge entro 3.3e-16, e la mappa di zero e' l'identita' al bit.
+- **F-delta** *(la frazione dispersiva dello scarto)* vale **0.122522735730823 a s_v 0.15, 0.5 e 1, sia per (a) sia per la coppia**, uguale fino a 1e-15. Lo scarto sta sulle stesse 22 estremita' del regolare.
+- **La lettura:** la divisione fra bande piatte e dispersive NON dipende da s_v, e allora V-B0 non distingue gli s_v. Cambia solo quanto in fretta corre la parte dispersiva: c_phi da 0.090 a 0.707, V-A.
+- **⚠ Il difetto e' quasi tutto NON proiettabile.** Sul nato e sugli archi nuovi |phi|^2 vale 6.4 per (a) e 9.33 per la coppia, contro |delta|^2 0.245 e 0.741. La parte proiettata e' il 3.69% del difetto per (a) e il 7.35% per la coppia.
+- **Le previsioni.** Quella del guardiano «F-delta > 5%» si', 12.25%; la mia anche. Ma il 12% riguarda solo quel 4-7%: che cosa faccia il resto, V-B0 non lo dice.
+
+**Il sigillo K-sv** *(`vb_sv.py noto`, `vb_sv_noto.txt`, 3 DEVE su 3)*:
+- a s_v 0.15, 3 tick col cambio = 3 tick di `tick_chi_v2` senza, AL BIT su phi_h, chi, pi, theta_a e mot.cs;
+- a s_v 1: 12 chiamate in 3 tick; il cs del vuoto sul cs di `CAMM-FASE-VUOTO` = 1/P.s entro 0; phi_h cambia di 1.627 *(il controllo positivo)*.
+
+**(iii), la scelta** *(`m1735_29_iii.py scelta`, `dd2d07b8`; il referto `m1735_29_iii_scelta.txt`)*:
+- **b1 = il nodo 14188** *(grado 5; e' il nodo modello di CS6)*, il grado 5 piu' isolato. Ha pero' un altro difetto a 2 archi: i difetti sono fitti nel corpo, 1269 in tutto.
+- **b2 = il nodo 5661** *(grado 6)*, a 87 archi dal difetto piu' vicino.
+- **Due premesse cadono** *(annotate nel task history, prima delle corse)*:
+  - **M non ha zeri:** rho minimo 0.0051. Il pacchetto copre il toro gia' a k 0, quindi il DEVE (b2) «acceso = spento AL BIT» non e' eseguibile: la sua versione al bit e' K-R0d. Da qui il DEVE e' `max theta_b2 < max theta_b1`, senza numeri miei.
+  - **Su b1 il trapianto perde il 48.6% della norma** *(3394 estremita' senza arco corrispondente)*, e il 67% di |psi|^2 sta su archi con R != I. Il pacchetto di b1 e' M mutilato dal grafo di C. Su b2 la norma persa e' 1.27e-5, e il peso su R != I e' 9.2e-6.
+- Non rinormalizzo e non cambio semina, perche' sarebbe una scelta mia.
+
+**In coda** *(DECISIONE DI LUCA 17:35, priorita' 0)*: le quattro V-B *(s_v 1 e 0.5, zero e (a), 5000 tick)* e le quattro (iii) *(b1 e b2, acceso e spento, 500 tick)*. Alle 20:49:38 l'impegnabile e' di 27.17 GB liberi su 49.47 *(soglia 8)*. S1-1 viene dopo, a priorita' 1, col suo sigillo prima.

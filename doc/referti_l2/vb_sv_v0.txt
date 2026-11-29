@@ -1,0 +1,88 @@
+[TIMBRO] caduta_libera.py  sha1-BYTE 824bdee9  committato e pulito
+[TIMBRO] caduta_segno_v2.py  sha1-BYTE 958139bf  committato e pulito
+[TIMBRO] massa_calcio.py  sha1-BYTE efbe0191  committato e pulito
+[TIMBRO] torneo_tenuta.py  sha1-BYTE 9fdb8c95  committato e pulito
+[TIMBRO] fondo_suite_v2.py  sha1-BYTE 0d1ac065  committato e pulito
+[TIMBRO] ripresa_F0_v2.py  sha1-BYTE 9f857fb8  committato e pulito
+[TIMBRO] fondo_1c.py  sha1-BYTE 8bfee0f7  committato e pulito
+[TIMBRO] fondo_puntofisso_v3b4.py  sha1-BYTE 305f62e2  committato e pulito
+[TIMBRO] gravita_due_corpi.py  sha1-BYTE 7af8ed62  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] triangolo_chi_v4.py  sha1-BYTE 72eceea3  committato e pulito
+[TIMBRO] due_corpi_fondo.py  sha1-BYTE 8896ddcf  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v3.py  sha1-BYTE 9d8f0419  committato e pulito
+[TIMBRO] due_corpi_fondo_v4.py  sha1-BYTE a292c305  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v7.py  sha1-BYTE 4b6be248  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] due_corpi_fondo_v8.py  sha1-BYTE 4d467438  committato e pulito
+[TIMBRO] due_corpi_fondo_v9.py  sha1-BYTE af211422  committato e pulito
+[TIMBRO] fondo_puntofisso_chi.py  sha1-BYTE c9c60140  committato e pulito
+[TIMBRO] fondo_puntofisso_chi_v2.py  sha1-BYTE d452e036  committato e pulito
+[TIMBRO] corpo_fuso.py  sha1-BYTE 43ac319d  committato e pulito
+[TIMBRO] mitosi_rami_v2.py  sha1-BYTE a17baaad  committato e pulito
+[TIMBRO] mitosi_regola_v2.py  sha1-BYTE f96513d3  committato e pulito
+[TIMBRO] mitosi_regola.py  sha1-BYTE a0b0ca9b  committato e pulito
+[TIMBRO] mitosi_lunga.py  sha1-BYTE 4d484044  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] due_corpi_fondo_v6.py  sha1-BYTE 4797bccb  committato e pulito
+[TIMBRO] due_corpi_fondo_v2.py  sha1-BYTE b235f4f8  committato e pulito
+[TIMBRO] corpo_fuso_mitosi.py  sha1-BYTE 707f8fea  committato e pulito
+[TIMBRO] cp2_chi.py  sha1-BYTE 9639b671  committato e pulito
+[TIMBRO] cp2_vuoto.py  sha1-BYTE e9158c5d  committato e pulito
+[TIMBRO] m1420_VA_bande_vuoto.py  sha1-BYTE 6d2040df  committato e pulito
+[TIMBRO] cp0_tick.py  sha1-BYTE 8d3b3538  committato e pulito
+[TIMBRO] chi_tick_v2.py  sha1-BYTE 514c6f50  committato e pulito
+[TIMBRO] nato_vuoto_energia.py  sha1-BYTE ee0445aa  committato e pulito
+[TIMBRO] finestre_m1513.py  sha1-BYTE 8daa2960  committato e pulito
+[TIMBRO] vb_sv.py  sha1-BYTE 7aefdf5e  committato e pulito
+### D2: Campi.residuo assoluto in mattone (E:\soliton_lavoro\wt_mitosi\csv\solitone\mattone.py); solitone.mattone (E:\soliton_lavoro\wt_mitosi\csv\solitone\mattone.py)
+======================================================================================================================================
+[M1735-29] V-B0: lo stato subito dopo la nascita forzata di CP2-chi (zero, a, due) sulle bande del vuoto a cs = s_v N_eq, s_v in (0.15, 0.5, 1.0)
+======================================================================================================================================
+  zero: i nati []; n 26244 -> 26244; le estremita' 157464; chi_eq 15.908437923886
+    [nascita 1] k 0, l'arco 39123 (forzata (CP2-chi uno a)): n 26244 a r 0.00; chi_n +15.9084; DH +4.9539e-01 (H_chi -2.3983e-02); P9 0.0e+00; |Ec| 0.000e+00; E_persa -4.953914e-01 (2.6 s)
+  a: i nati [26244]; n 26244 -> 26245; le estremita' 157470; chi_eq 15.908437923886
+    [coppia 1] k 0, l'arco 39123 (forzata (CP2-chi due)): n1 26244, n2 26245 a r 0.17; chi +15.9084 +15.9084; DH +6.8846e-01 (H_chi -4.7967e-02); P9 0.0e+00; |Ec| 0.000e+00; la norma +0.0e+00; E_persa -6.884608e-01 (2.0 s)
+  due: i nati [26244, 26245]; n 26244 -> 26246; le estremita' 157476; chi_eq 15.908437923886
+  N_eq = exp(-kappa chi_eq) = 0.995984926938 (kappa 2.528944e-04)
+  DEVE: (B0-mappa) il grafo di zero = il regolare delle bande (nodo AL BIT)                                      PASSA 
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v 0.15 (cs 0.149397739): bande piatte al k generico (5, 11) 4
+  DEVE: (B0-zero) s_v 0.15: zero, la frazione dispersiva del totale = 0 entro 1e-12                              PASSA F-tot 1.301e-32; Parseval 0.00e+00
+  DEVE: (B0-Parseval) s_v 0.15 a: la somma dei pesi = |delta|^2 entro 1e-10                                      PASSA 1.11e-16
+  a: F-tot 1.907982e-07; |delta|^2 proiettato 2.452036e-01, F-delta (la frazione dispersiva) 0.122522735730823; NON proiettata: |phi|^2 6.400000e+00 su 8 estremita' (il nato e gli archi nuovi); estremita' del regolare tolte 2
+    (lettura) delta != 0 su 22 estremita' del regolare; la parte proiettata sul difetto intero |delta|^2 / (|delta|^2 + non proiettata) = 0.0369
+  DEVE: (B0-Parseval) s_v 0.15 due: la somma dei pesi = |delta|^2 entro 1e-10                                    PASSA 0.00e+00
+  due: F-tot 5.764566e-07; |delta|^2 proiettato 7.408171e-01, F-delta (la frazione dispersiva) 0.122522735730823; NON proiettata: |phi|^2 9.333333e+00 su 14 estremita' (il nato e gli archi nuovi); estremita' del regolare tolte 2
+    (lettura) delta != 0 su 22 estremita' del regolare; la parte proiettata sul difetto intero |delta|^2 / (|delta|^2 + non proiettata) = 0.0735
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v 0.50 (cs 0.497992463): bande piatte al k generico (5, 11) 4
+  DEVE: (B0-zero) s_v 0.50: zero, la frazione dispersiva del totale = 0 entro 1e-12                              PASSA F-tot 2.322e-32; Parseval 3.33e-16
+  DEVE: (B0-Parseval) s_v 0.50 a: la somma dei pesi = |delta|^2 entro 1e-10                                      PASSA 0.00e+00
+  a: F-tot 1.907982e-07; |delta|^2 proiettato 2.452036e-01, F-delta (la frazione dispersiva) 0.122522735730822; NON proiettata: |phi|^2 6.400000e+00 su 8 estremita' (il nato e gli archi nuovi); estremita' del regolare tolte 2
+    (lettura) delta != 0 su 22 estremita' del regolare; la parte proiettata sul difetto intero |delta|^2 / (|delta|^2 + non proiettata) = 0.0369
+  DEVE: (B0-Parseval) s_v 0.50 due: la somma dei pesi = |delta|^2 entro 1e-10                                    PASSA 3.33e-16
+  due: F-tot 5.764566e-07; |delta|^2 proiettato 7.408171e-01, F-delta (la frazione dispersiva) 0.122522735730823; NON proiettata: |phi|^2 9.333333e+00 su 14 estremita' (il nato e gli archi nuovi); estremita' del regolare tolte 2
+    (lettura) delta != 0 su 22 estremita' del regolare; la parte proiettata sul difetto intero |delta|^2 / (|delta|^2 + non proiettata) = 0.0735
+--------------------------------------------------------------------------------------------------------------------------------------
+### s_v 1.00 (cs 0.995984927): bande piatte al k generico (5, 11) 4
+  DEVE: (B0-zero) s_v 1.00: zero, la frazione dispersiva del totale = 0 entro 1e-12                              PASSA F-tot 4.658e-30; Parseval 5.55e-16
+  DEVE: (B0-Parseval) s_v 1.00 a: la somma dei pesi = |delta|^2 entro 1e-10                                      PASSA 0.00e+00
+  a: F-tot 1.907982e-07; |delta|^2 proiettato 2.452036e-01, F-delta (la frazione dispersiva) 0.122522735730823; NON proiettata: |phi|^2 6.400000e+00 su 8 estremita' (il nato e gli archi nuovi); estremita' del regolare tolte 2
+    (lettura) delta != 0 su 22 estremita' del regolare; la parte proiettata sul difetto intero |delta|^2 / (|delta|^2 + non proiettata) = 0.0369
+  DEVE: (B0-Parseval) s_v 1.00 due: la somma dei pesi = |delta|^2 entro 1e-10                                    PASSA 3.33e-16
+  due: F-tot 5.764566e-07; |delta|^2 proiettato 7.408171e-01, F-delta (la frazione dispersiva) 0.122522735730823; NON proiettata: |phi|^2 9.333333e+00 su 14 estremita' (il nato e gli archi nuovi); estremita' del regolare tolte 2
+    (lettura) delta != 0 su 22 estremita' del regolare; la parte proiettata sul difetto intero |delta|^2 / (|delta|^2 + non proiettata) = 0.0735
+======================================================================================================================================
+### LA TABELLA V-B0 (la previsione di cosa V-B puo' dare)
+  s_v    modo  F-delta      F-tot        |delta|^2      non proiettata |phi|^2
+  0.15   a     0.122523     1.908e-07    2.452036e-01   6.400000e+00
+  0.15   due   0.122523     5.765e-07    7.408171e-01   9.333333e+00
+  0.50   a     0.122523     1.908e-07    2.452036e-01   6.400000e+00
+  0.50   due   0.122523     5.765e-07    7.408171e-01   9.333333e+00
+  1.00   a     0.122523     1.908e-07    2.452036e-01   6.400000e+00
+  1.00   due   0.122523     5.765e-07    7.408171e-01   9.333333e+00
+### 10 DEVE: 10 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
