@@ -8,6 +8,9 @@ parti e prevede il fallimento del CS3 letterale; la carta «LA CONNESSIONE DI SP
 `ori_cicli` e `geo_n`)*. **(CS1)** il regolare: R = I al bit, `u R = u I`. **(CS2)** 18000: gli archi con R != I e le facce con K != 0. **(CS3)** (a) i nodi
 modello 5, 7, 6 coi vicini di grado 6; (b) tutti i nodi coi vicini di grado 6: `hol = delta`; (c) tutti: `hol = delta + sum (2/g_w) delta_w`, la somma 0;
 il letterale stampato. **(CS4)** il riferimento di un nodo ruotato di un passo. **(CS5)** unitarieta' e det. **(CS6, DEVE FALLIRE)** `R_ji = R_ij`. Nessun tick.
+
+**[M1229]** *(DECISIONE DI LUCA 2026-11-29 12:29; il task history `665f8ca2`)*: **(CS6a, DEVE FALLIRE)** omega -> -omega su tutti gli archi: -60 attorno al grado 5;
+**(CS6b)** la gauge RUOTATA a caso per nodo *(`rif`, seme 1229)*: col segno giusto +60 e l'olonomia invariata *(controllo positivo)*; con `R_ji = R_ij` lontana da +60.
 """
 import math
 import os
@@ -132,14 +135,38 @@ def main():
     # ### (CS5)
     e2, d2 = unitarieta(R2)
     esito("(CS5) R^dagger R = I e det R = 1 su tutti gli archi (il regolare e 18000) entro 1e-15", max(e1, d1, e2, d2) <= 1e-15, "%.2e, %.2e, %.2e, %.2e" % (e1, d1, e2, d2))
-    # ### (CS6, DEVE FALLIRE)
+    # ### (CS6, DEVE FALLIRE) -- la forma di ieri, nella gauge di ieri: NON distingue (763a6200); resta stampata come lettura
     hol6, _W6 = CS.olonomie(ii2, om2, ordine2, arco2, segno_inverso=+1.0)
     cand = np.nonzero((g == 5) & vic6)[0]
-    if cand.size:
-        v = int(cand[0])
-        diff6 = abs(math.degrees(float(CS.avvolgi(hol6[v] - math.radians(60.0)))))
-        esito("(CS6 DEVE FALLIRE) R_ji = R_ij (il segno sbagliato sul verso inverso): attorno al grado 5 modello l'olonomia NON e' 60 gradi (scarto > 1 grado)", diff6 > 1.0,
-              "hol %+.6f gradi" % math.degrees(hol6[v]))
+    v = int(cand[0])
+    print("    (CS6 di ieri, lettura) R_ji = R_ij nella gauge di ieri: attorno al grado 5 modello (il nodo %d) hol %+.6f gradi; nodi dove distingue (> 1 grado): %d su %d" % (
+        v, math.degrees(hol6[v]), int((np.abs(np.degrees(CS.avvolgi(hol6 - hol))) > 1.0).sum()), n2))
+    # ### (CS6a, DEVE FALLIRE) omega -> -omega su TUTTI gli archi
+    hol6a, _W6a = CS.olonomie(ii2, -om2, ordine2, arco2)
+    esito("(CS6a DEVE FALLIRE) omega -> -omega su tutti gli archi: attorno al grado 5 modello l'olonomia e' -60 gradi entro 1e-12 (NON +60)",
+          abs(float(CS.avvolgi(hol6a[v] - math.radians(-60.0)))) <= TOL, "hol %+.12f gradi" % math.degrees(hol6a[v]))
+    erra = float(np.max(np.abs(CS.avvolgi(hol6a + hol))))
+    print("    (CS6a, lettura) su tutti i nodi hol(-omega) = -hol(omega): max |scarto| %.3e" % erra)
+    # ### (CS6b) la gauge RUOTATA a caso per nodo (il rif di CS4, seme 1229)
+    rng = np.random.default_rng(1229)
+    rif = {u: ordine2[u][int(rng.integers(len(ordine2[u])))] for u in range(n2) if ordine2[u]}
+    ruot = sum(1 for u in rif if rif[u] != ordine2[u][0])
+    omb, nmb, (ordineb, _pb, arcob) = CS.omega_archi(ii2, jj2, n2, tri2, gn2, rif=rif)
+    print("    (CS6b) la gauge ruotata: riferimenti cambiati %d su %d nodi; archi con omega != 0: %d (ieri %d)" % (ruot, len(rif), int(np.count_nonzero(nmb)), int(np.count_nonzero(nm2))))
+    holb, _Wb = CS.olonomie(ii2, omb, ordineb, arcob)
+    errg = float(np.max(np.abs(CS.avvolgi(holb - hol))))
+    esito("(CS6b, controllo positivo) gauge ruotata, segno giusto: +60 gradi attorno al grado 5 modello e l'olonomia uguale a quella di ieri su tutti i nodi entro 1e-12",
+          abs(float(CS.avvolgi(holb[v] - math.radians(60.0)))) <= TOL and errg <= TOL, "hol %+.12f gradi; max |scarto| su tutti %.3e" % (math.degrees(holb[v]), errg))
+    o = ordineb[v]
+    inv = [(o[k], o[(k + 1) % len(o)]) for k in range(len(o)) if int(ii2[arcob[(o[k], o[(k + 1) % len(o)])]]) != o[k]]
+    print("    (CS6b) attorno al nodo %d: archi percorsi al contrario %d su %d; omega su di loro (gradi): %s" % (
+        v, len(inv), len(o), ", ".join("%+.3f" % math.degrees(omb[arcob[e]]) for e in inv)))
+    holbw, _Wbw = CS.olonomie(ii2, omb, ordineb, arcob, segno_inverso=+1.0)
+    diffb = abs(math.degrees(float(CS.avvolgi(holbw[v] - math.radians(60.0)))))
+    esito("(CS6b DEVE FALLIRE) gauge ruotata, R_ji = R_ij: attorno al grado 5 modello l'olonomia NON e' +60 gradi (scarto > 1 grado)", diffb > 1.0,
+          "hol %+.6f gradi (scarto %.6f)" % (math.degrees(holbw[v]), diffb))
+    print("    (CS6b, lettura) nodi dove R_ji = R_ij distingue (> 1 grado) nella gauge ruotata: %d su %d" % (
+        int((np.abs(np.degrees(CS.avvolgi(holbw - holb))) > 1.0).sum()), n2))
     fall = [k for k, v in OK.items() if not v]
     print("### %d DEVE: %d PASSANO, %d FALLISCONO %s" % (len(OK), len(OK) - len(fall), len(fall), fall))
     print("=" * 134)

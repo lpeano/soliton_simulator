@@ -754,6 +754,8 @@
 - **La coppia e' preferita** *(la soglia della lettera, fissata qui)* se costa MENO PER NODO NATO del nodo singolo **E** si assesta PIU' IN FRETTA. Il giudizio pieno aggiunge cio' che fa nel corpo fuso *(C' contro C'' e C''', con le letture di C-4 in una tabella sola)*.
 - **CP2-chi** *(500 tick, in corsa dalle 15:13)*: si legge con le soglie secche *(stampate)* e con l'assestamento dove i 500 tick bastano. Se servono, i 5000 tick sono un passo dopo, dichiarato.
 
+- **IL CRITERIO DI ASSESTAMENTO, DA ORA** *([M1229], DECISIONE DI LUCA 2026-11-29 `12:29`; sostituisce le pendenze di (alfa))*: l'**INVILUPPO**, i massimi per finestra di 1000 tick, ultima finestra sulla prima: **si assesta** se `< 0.5`; **irradia** se in `[0.8, 1.25]`; **cresce** se `> 1.25`. Il verdetto gia' dato *(«il difetto irradia in tutte»)* resta: era letto cosi'.
+
 ## LA CONNESSIONE DI SPIN, STRATO 0 *([M1346], DECISIONE DI LUCA 2026-11-28 `13:46`, dalla posta, guardiano `7e6d1a2b`; il task history `19ae8301`; scritta PRIMA del codice. Nessuna corsa, nucleo intatto)* [[PROGETTO-MITOSI]]
 
 - **L'IDEA** *(Luca, 13:28-13:45, la voce 23 della CODA)*: la materia senta la curvatura che le nascite creano. **Il tick non cambia:** moneta, Grover, spostamento con U, vuoto e chi restano com'e'. **Cambia solo il contenuto di `geo.U`**, e `geo.n` se serve per la coerenza: **`U = e^{ieA} R`, con R in SU(2).**
@@ -779,6 +781,8 @@
   - S0-3: `geo.n` intrinseca = posizioni sul regolare entro 1e-15: 85%; sul cresciuto diversa *(il piano e la geometria intrinseca si separano)*: 95%;
   - CS3 (a)-(c) passano al primo giro: 60%; **il CS3 letterale su tutti i nodi di 18000 FALLISCE** *(per il conto)*: 95%;
   - CS2: gli archi con R != I a 18000 sono fra il 5% e il 10%: 40%, perche' 1269 nodi di grado diverso da 6 per circa 6 archi fanno circa il 9-10% di 81621 archi *(una stima)*.
+
+- **LA LEZIONE DI CS6** *([M1229], DECISIONE DI LUCA 2026-11-29 `12:29`)*: **un controllo negativo fatto nella gauge «comoda» puo' non distinguere:** nella gauge del riferimento a 0 tutto l'omega attorno al grado 5 modello stava su un arco percorso nel verso diritto, e `R_ji = R_ij` dava `+60` come la definizione giusta. **I controlli si fanno in gauge GENERICA:** CS6a *(omega rovesciato)* e CS6b *(`R_ji = R_ij` in una gauge ruotata a caso per nodo, col controllo positivo nella stessa gauge)*.
 
 ## LA CONNESSIONE DI SPIN, LA CARTA DELLO STRATO 1 *([M1346] S0-5; SOLO CARTA: nessun codice di corsa, nessun lancio; parte solo a serie chiusa, col via di Luca e dopo la cura di CS6)* [[PROGETTO-MITOSI]]
 
