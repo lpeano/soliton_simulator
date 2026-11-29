@@ -30670,3 +30670,18 @@ Il referto `lettura_c4.txt` committato qui e' il fallimento cosi' com'e' *(solo 
 **La scheda in `REGISTRO_FISICA`:** s_v non e' entrato nel codice. La scheda si scrive nel commit che lo mette nel tick, dopo la scelta di Luca *(dichiarato nel task history)*.
 
 **FERMO su s_v** *(la scelta e' di Luca)*. Una lettura a costo zero che aiuterebbe la scelta, e che NON faccio senza mandato: il peso sulle bande dispersive del difetto di UNA nascita di CP2-chi.
+## [M1233-29] S1-0a FATTO: scrivi_U PORTA R (U = e^{ieA} R_spin), SPENTO AL BIT; 5 DEVE SU 5; SUITE 67 SU 67 *(scritto alle 2026-11-29 15:11)* [[PROGETTO-MITOSI]]
+
+Il task history `6c644097`, il codice e il collaudo `765c92d7`, il referto `m1233_29_S1_0a.txt`.
+
+**FISICA ACCESA in K-R0d:** il tick di C *(`tick_chi_v2`: chi da 0, U(1), F0, lapse; la coppia G3; nascite nessuna)*, 3 tick; R = I sul regolare.
+
+- **L'interruttore e' `mot.R_spin`, sul motore:** `Motore.cresci` rifa' `self.geo`, quindi un attributo sulla geometria si perderebbe alla prima nascita. Assente = spento.
+- **K-R0a:** spento, U = la riga di oggi AL BIT, sul regolare e su 18000, con U a caso *(anche fuori diagonale)*.
+- **K-R0b:** acceso con R = I sul regolare, la diagonale AL BIT come spento.
+- **K-R0c:** acceso su 18000, `U = u R` AL BIT, unitaria entro 4.4e-16, `det U = u^2` entro 4.0e-16. Gli archi con R != I sono 5037 su 81621.
+- **K-R0d:** 3 tick di C acceso con R = I contro spento: psi_h, phi_h, A, E, U AL BIT.
+- **Il README** ha la voce *(il default spento, byte-inerte)*.
+- **La suite:** 67 su 67 *(`csv/_suite_su_E.py`)*. `primo_ordine/collauda.py` lanciato da solo fallisce su `M-B1` per la dubious ownership di E:, come gia' noto.
+
+**Poi S1-0b:** R a ogni nascita *(il candidato e `applica`)*.
