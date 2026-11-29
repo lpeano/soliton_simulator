@@ -805,3 +805,10 @@
     - **La lettura:** la fase relativa delle due componenti di psi, `arg(psi_0 / psi_1)`, prima e dopo il giro.
     - **La previsione:** 60 gradi entro la larghezza del pacchetto: 60%. La moneta mescola le componenti a ogni tick, e la rotazione pura si legge solo se il giro e' adiabatico.
 - **Che cosa NON dira' lo strato 1** *(il piano 2D/3D, sez. A)*: in 2D R ruota solo attorno a sigma_z, cioe' e' abeliana. La piena SU(2) delle rotazioni dello spazio c'e' solo in 3D: lo strato 1 in 2D misura il caso abeliano.
+
+## S1-1: C DA 11500 CON LA CONNESSIONE DI SPIN, LE SOGLIE *([M1233-29], DECISIONE DI LUCA 2026-11-29 `12:33`; [M1735] `17:35`; scritte PRIMA delle corse)* [[PROGETTO-MITOSI]]
+
+- **Le corse:** (i-a) C da 11500 a 18000 con `R_spin` acceso, `n_intrinseco` spento; (i-b) con tutti e due accesi; la regola di C *(`NasciteChi`, `regola_r3`)*. Il task history `2026-11-29_m1735_29_S1_1.md`.
+- **«La materia sente la curvatura»** se almeno una fra R, la massa entro r 10, le nascite per 1000 cambia oltre il 5% rispetto a C a 18000.
+- **«Cambia la struttura»** se i lobi cambiano orientazione o il centro non si svuota.
+- **IL FATTO** *([M1735] punto 5)*: con R accesa la nascita di K-nascita *(d1L/18000)* costa il doppio, **DH -110.86 contro -55.18** *(S1-0b, `97f5c707`)*; con `n_intrinseco` -83.26, con tutti e due -149.74 *(S1-0c, `c6e2440c`)*. Nel referto di S1-1 va come costo per nodo contro C.
