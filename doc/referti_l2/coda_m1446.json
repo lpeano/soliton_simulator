@@ -3257,6 +3257,26 @@
     "spento"
    ],
    "note": "[M1735-29] (DECISIONE DI LUCA 17:35) la (iii) forma (B): il pacchetto di M su b2 di C a 18000, R spento, 500 tick; in M1735_29/iii_b2_spento; alle 20:49:38 impegnabile 27.17 GB liberi su 49.47 (soglia 8)"
+  },
+  {
+   "nome": "M1735-29_S1_1_ia",
+   "priorita": 1,
+   "argv": [
+    "doc/referti_l2/s1_1.py",
+    "corsa",
+    "ia"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35; [M1233-29] 12:33) S1-1 (ia): C da M0026/C/stato_011500 a 18000, R_spin acceso, n_intrinseco spento, regola di C; K-R' a k 11588; in M0026/C_S1_1_ia; il sigillo s1_1_noto.txt 2/2 (18421a9e)"
+  },
+  {
+   "nome": "M1735-29_S1_1_ib",
+   "priorita": 1,
+   "argv": [
+    "doc/referti_l2/s1_1.py",
+    "corsa",
+    "ib"
+   ],
+   "note": "[M1735-29] (DECISIONE DI LUCA 17:35; [M1233-29] 12:33) S1-1 (ib): C da M0026/C/stato_011500 a 18000, R_spin e n_intrinseco accesi, regola di C; K-R' a k 11588; in M0026/C_S1_1_ib; il sigillo s1_1_noto.txt 2/2 (18421a9e)"
   }
  ]
 }

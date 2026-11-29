@@ -30773,3 +30773,14 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
 - **Il lanciatore** *(`coda_m1446.py` dal worktree mitosi)* ha aperto le otto corse a priorita' 0: le quattro V-B e le quattro (iii). Le righe APERTO sono nel registro, in questo commit.
 - **FISICA ACCESA in moto:** V-B: chi dinamico, U(1), lapse, F0, la nascita forzata a k 0; s_v 1 e 0.5 del solo vuoto. (iii): lo stesso tick su C a 18000; nascite spente *(il mandato)*; R accesa o spenta. Spento: niente altro.
 - **S1-1 (i-a) e (i-b)** entrano in coda dopo le (iii), a priorita' 1.
+## [M1735-29] (iii) NELLA FORMA (B), IL REFERTO: SU b1 (GRADO 5) R RUOTA LA DIREZIONE DI BLOCH MEDIA DI 56 GRADI IN 500 TICK, SU b2 (GRADO 6) DI 4.6e-5 GRADI; 4 DEVE SU 4 *(scritto alle 2026-11-29 21:15)* [[PROGETTO-MITOSI]]
+
+**Le corse** *(`m1735_29_iii.py corsa`, `dd2d07b8`)* sono chiuse con uscita 0, tutte e quattro fra 21:13:08 e 21:13:17. **Il referto** e' `m1735_29_iii.txt` *(`lettura`)*. **FISICA ACCESA:** chi dinamico, U(1), lapse, F0 su C a 18000; nascite spente; R accesa o spenta.
+- **(K-iii0)** a k 0 acceso = spento al bit, su b1 e su b2. **(K-iii-b1)** acceso != spento: PASSA. **(K-iii-b2)** `max theta_b2 < max theta_b1`: PASSA, col rapporto **8.1e-7**.
+- **b1** *(il nodo 14188, il pacchetto mutilato)*: l'angolo fra la direzione di Bloch media accesa e spenta vale 0.14 gradi a k 1, 0.97 a 10, 9.0 a 100, 20.5 a 250, **55.8 a 500** *(il massimo 56.2 a k 499)*. La pendenza su [1, 100] e' **0.0769 gradi per tick**, con R^2 **0.925**. Per la mia lettura *(R^2 >= 0.95)* NON e' lineare, ma ci va vicino. Il nodo del massimo resta 13705 in tutte e due.
+  - **⚠ |n| crolla:** da 0.993 a 0.106 con R accesa, a 0.158 con R spenta. Il pacchetto di b1 si depolarizza da solo, e a 500 l'angolo e' fra due vettori medi corti. Lo dico: un angolo grande su un |n| di 0.1 pesa meno di quanto sembra.
+- **b2** *(il nodo 5661)*: l'angolo vale 1.2e-6 gradi a 10, 2.4e-5 a 100, **1.4e-5 a 500** *(il massimo 4.6e-5)*; |n| resta 0.9997. La differenza nasce dalle code del pacchetto *(M non ha zeri)*, al primo tick.
+- **Le previsioni:** quella del guardiano «(b1) lineare nei primi 100 tick», al 50%: NO per la mia soglia, con R^2 0.925. La mia «sale e poi oscilla», al 35%: NO, perche' sale fino a 500 senza oscillare.
+- **La lettura onesta:** R tocca lo spin della materia dove c'e' curvatura, e quasi niente dove non c'e' *(sette ordini di grandezza di differenza)*. Il «60 gradi» non e' una lettura di questa forma *(lo resta CS3, al bit)*.
+
+**S1-1 in coda** *(DECISIONE DI LUCA 17:35)*: (i-a) e (i-b) a priorita' 1. Il lanciatore rilegge la coda solo alla fine di una corsa, quindi partono alla chiusura della prima V-B, verso le 23. Alle 21:16 l'impegnabile era di 27.68 GB liberi su 49.47 *(soglia 8)*.

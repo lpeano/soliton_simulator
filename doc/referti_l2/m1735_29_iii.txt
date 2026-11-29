@@ -1,0 +1,16 @@
+[TIMBRO] m1735_29_iii.py  sha1-BYTE 7bc35a53  committato e pulito
+======================================================================================================================================
+[M1735-29] (iii) B, LA LETTURA: l'angolo fra la direzione di Bloch media acceso e spento, per tick; b1 (grado 5) contro b2 (grado 6)
+======================================================================================================================================
+  DEVE: (K-iii0) b1: a k 0 acceso e spento hanno psi_h uguale AL BIT (lo sha1)                                   PASSA 
+  b1: il primo tick con acceso != spento: 1; l'angolo (gradi) a k 1 1.406e-01, 10 9.716e-01, 100 9.013e+00, 250 2.054e+01, 500 5.584e+01; il massimo 5.621e+01 a k 499
+    la pendenza dei minimi quadrati di theta = a t su [1, 100]: 7.6900e-02 gradi per tick, R^2 0.9248 (lineare se R^2 >= 0.95: NO)
+    |n| acceso a k 0, 500: 0.992801, 0.106401; spento: 0.992801, 0.158477; il nodo del massimo acceso a 500 13705, spento 13705; la norma acceso/spento a 500 1.000000000000
+  DEVE: (K-iii-b1) b1: acceso != spento entro i 500 tick                                                         PASSA 
+  DEVE: (K-iii0) b2: a k 0 acceso e spento hanno psi_h uguale AL BIT (lo sha1)                                   PASSA 
+  b2: il primo tick con acceso != spento: 1; l'angolo (gradi) a k 1 0.000e+00, 10 1.207e-06, 100 2.354e-05, 250 3.149e-05, 500 1.434e-05; il massimo 4.558e-05 a k 138
+    la pendenza dei minimi quadrati di theta = a t su [1, 100]: 1.8417e-07 gradi per tick, R^2 0.8530 (lineare se R^2 >= 0.95: NO)
+    |n| acceso a k 0, 500: 0.999800, 0.999723; spento: 0.999800, 0.999725; il nodo del massimo acceso a 500 5662, spento 5662; la norma acceso/spento a 500 1.000000000000
+  DEVE: (K-iii-b2) max_t theta_b2 < max_t theta_b1 su [1, 500] (R conta meno dove non c'e' curvatura)            PASSA il rapporto 8.109e-07
+### 4 DEVE: 4 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
