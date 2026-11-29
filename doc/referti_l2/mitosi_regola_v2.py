@@ -221,6 +221,9 @@ def candidato(Z, C, a, lato, regola, fattore=True, inverti=None):
     u = g.u()
     U3[:, 0, 0] = u
     U3[:, 1, 1] = u
+    if getattr(mot, "n_intrinseco", False):          # ### [M1233-29] S1-0c: geo.n INTRINSECO (l'interruttore separato) si ricalcola sul grafo nuovo, PRIMA di R
+        import connessione_spin as CSP
+        geo3 = CSP.n_intrinseco(ii3, jj3, n + 1, np.array([ori[t] for t in sorted(ori)], dtype=np.int64), geo3)
     R3 = None
     if getattr(mot, "R_spin", None) is not None:      # ### [M1233-29] S1-0b: la connessione di spin ACCESA si ricalcola sul grafo nuovo (intera), mai cancellata
         import connessione_spin as CSP
@@ -234,13 +237,15 @@ def candidato(Z, C, a, lato, regola, fattore=True, inverti=None):
     mot3 = MO.Motore(inc3, MO.Geometria(geo3, U3), st3, np.full(n + 1, dtau[0]), mot.sommatoria)
     if R3 is not None:
         mot3.R_spin = R3
+    if getattr(mot, "n_intrinseco", False):
+        mot3.n_intrinseco = True
     mot3.densita_materia(st3)
     mot3.densita_vuoto(st3)
     mot3.elicita(st3)
     H = float(np.sum(LB.conti_per_nodo(inc3, mot3, st3, Z["e_K"], V.LAM_ZERO, Z["par"])["tot"])) + g.K() + g.V()
     return {"H": H, "nodi": nodi, "keep": keep, "ii": ii3, "jj": jj3, "psi": psi3, "phi": phi3, "geo": geo3, "U": U3, "campo": g, "st": st3, "mot": mot3,
             "res": res, "res_senza_gauss": res_senza, "media_b": media_b, "coerenti": coerenti, "lato": lato, "t": time.time() - t0, "mb": mb, "ori": ori,
-            "R_spin": R3}
+            "R_spin": R3, "n_intrinseco": bool(getattr(mot, "n_intrinseco", False))}
 
 
 def regola(Z, C, a, giro="stella"):

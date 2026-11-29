@@ -307,6 +307,9 @@ def applica(Z, C, cont, S):
     ok_fuori = bool(np.array_equal(st["psi_h"][fuori], S["psi"][fuori]) and np.array_equal(st["phi_h"][fuori], S["phi"][fuori]))
     st["psi_h"][...] = S["psi"]
     st["phi_h"][...] = S["phi"]
+    if S.get("n_intrinseco"):                         # ### [M1233-29] S1-0c: la nascita cambia i gradi, e geo.n intrinseco cambia anche sulle estremita' VECCHIE
+        mot.geo.n[...] = S["geo"]
+        mot.n_intrinseco = True
     ok_geo = bool(np.array_equal(mot.geo.n, S["geo"]))
     mot.densita_materia(st)
     mot.densita_vuoto(st)

@@ -140,3 +140,25 @@ def curvatura_facce(tri, ordine):
     g = np.array([max(len(o), 1) for o in ordine], dtype=float)
     t = np.asarray(tri, dtype=np.int64)
     return (d[t] / g[t]).sum(axis=1)
+
+
+def n_intrinseco(ii, jj, n, tri, geo_n):
+    """### **[M1233-29] S1-0c, `geo.n` INTRINSECO:** `(2m, 3)`, per ogni estremita' del nodo `v` verso il `k`-esimo vicino *(l'ordine antiorario dei
+    triangoli dal riferimento di `ordini`)* `(cos, sin, 0)` di `theta_rif(v) + 2 pi k / g_v`, con `theta_rif` l'angolo di `geo_n` sul riferimento.
+    Sul regolare = `geo_n` entro 1e-15 *(S0-3: 3.3e-16)*."""
+    ii, jj = np.asarray(ii, dtype=np.int64), np.asarray(jj, dtype=np.int64)
+    gn = np.asarray(geo_n, dtype=float)
+    ordine, _posto, arco = ordini(ii, jj, n, tri, gn)
+    out = gn.copy()
+    for v in range(n):
+        o = ordine[v]
+        if not o:
+            continue
+        e0 = estremita(ii, jj, v, o[0], arco)
+        t0 = math.atan2(gn[e0, 1], gn[e0, 0])
+        g = len(o)
+        for k, w in enumerate(o):
+            e = estremita(ii, jj, v, w, arco)
+            a = t0 + 2.0 * math.pi * k / g
+            out[e, 0], out[e, 1], out[e, 2] = math.cos(a), math.sin(a), 0.0
+    return out

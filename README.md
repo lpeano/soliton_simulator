@@ -689,3 +689,5 @@ ramo archiviato in `csv/_archivio/_rami_off_z43_cura2.py`, tag `pre-z43-cura2-r-
 - **Il DEFAULT: SPENTO** *(nessun `R_spin`)*. Spento e' **byte-inerte**: la riga di oggi, AL BIT *(collaudo `doc/referti_l2/m1233_29_S1_0a.py`, K-R0a; e acceso con R = I sul regolare, 3 tick di C al bit, K-R0d)*.
 - **Non e' una flag della riga di comando:** nessuna corsa la accende oggi. Lo strato 1 *(S1-1)* la accendera' col via di Luca.
 - **Nessun punto otteneva il vecchio comportamento per omissione:** il default e' il comportamento di oggi.
+- **Il secondo interruttore, separato:** `mot.n_intrinseco` *(dal 2026-11-29, [M1233-29] S1-0c)*. Acceso, `mot.geo.n` = `connessione_spin.n_intrinseco` *(`2 pi k / g` dal riferimento)*, ricalcolato a ogni nascita *(`mitosi_regola_v2.candidato`, `mitosi_regola.applica`)*. **Il DEFAULT: SPENTO, byte-inerte.** Acceso sul regolare NON e' al bit *(3.3e-16, collaudo `m1233_29_S1_0c.py`)*.
+- **Anche `R_spin` si ricalcola a ogni nascita** *(S1-0b, collaudo `m1233_29_S1_0b.py`)*. La ripresa di una corsa da uno stato salvato NON rimette nessuno dei due interruttori.
