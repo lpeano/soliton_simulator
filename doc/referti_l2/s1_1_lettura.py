@@ -156,6 +156,9 @@ def main():
               "%d, %s, %s" % (len(t["B"]), t["S"][18000]["meta"].get("nascite"), nl))
         esito("(K-R') %s: la prima nascita (k, arco) = quella di C" % nome, (t["B"][0]["k"], t["B"][0]["a"]) == (C["B"][0]["k"], C["B"][0]["a"]),
               "(%d, %d) contro (%d, %d)" % (t["B"][0]["k"], t["B"][0]["a"], C["B"][0]["k"], C["B"][0]["a"]))
+        sep = next((q for q, (x, y) in enumerate(zip(t["B"], C["B"])) if (x["k"], x["a"]) != (y["k"], y["a"])), None)
+        print("    %s: la sequenza delle nascite (k, arco) = C fino alla nascita %s; la prima diversa a k %s (in C a k %s)" % (
+            nome, sep, t["B"][sep]["k"] if sep is not None else "-", C["B"][sep]["k"] if sep is not None else "-"))
         esito("(L-nati) %s: i nodi nati del registro = gli id da 26244 in su, uno per nascita" % nome,
               [b["nodi"]["n"] for b in t["B"]] == list(range(n0, n0 + len(t["B"]))), "")
     ii0, jj0 = nodo0[0::2].astype(np.int64), nodo0[1::2].astype(np.int64)
