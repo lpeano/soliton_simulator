@@ -30820,3 +30820,17 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
 - il digest della release coincide con quello locale.
 
 **S1-1 in moto:** K-R' passa in tutte e due *(la prima nascita a k 11588 sull'arco di C)*. Alle 22:50 circa (i-a) e' a k 13104 con 127 nascite, (i-b) a k 12821 con 107. Con R accesa una nascita costa circa 16-21 s.
+## [M1735-29] S1-1, LA LETTURA A CORSE CHIUSE *(2026-11-30 03:46)* [[PROGETTO-MITOSI]]
+
+- **Le corse:** (i-a) e (i-b) CHIUSE con uscita 0 *(02:42 e 03:35)*, 790 e 842 nascite contro le 963 di C. Le definizioni che la carta non dava
+  *(i lobi, il centro, le nascite per 1000, l'olonomia, lo spin)* sono state scritte e committate PRIMA dei numeri *(`9bc8ac6f`)*; lo script
+  `s1_1_lettura.py` *(`7899e9d0`, piu' la separazione delle sequenze `3cfb1e6e`)*; il referto `doc/referti_l2/s1_1_lettura.txt`. **12 casi noti su 12.**
+- **Il verdetto per la lettera** *(la carta, «S1-1, IL VERDETTO»)*: **la materia sente la curvatura** in (i-a) e (i-b) *(R +12.4% e +14.9%, la massa
+  entro r 10 -30.4% e -22.5%, le nascite per 1000 -18.0% e -12.6%)*; **la struttura non cambia** *(lobi lungo y, il centro si svuota)*; **non si
+  raffredda** *(C4 come C)*. Il costo per nascita sale del 40% *(DH medio -44.49 e -43.27 contro -31.69)*. Lo spin del corpo: p 0.731 contro 0.704.
+- **Le previsioni:** del guardiano SI' / NO / NO *((i-b) differisce MENO di (i-a): 0.2251 contro 0.3039)*; mie uguali; della carta dello strato 1
+  SI' *(la sequenza si separa alla nona nascita, 127 tick dopo la prima)* e SI' *(C4)*.
+- ### ⚠ **LA RISERVA:** il 5% non ha barra d'errore, e la sequenza delle nascite si separa alla nona: **che lo scarto sia la curvatura e non la
+  sensibilita' a una perturbazione qualunque NON e' misurato.** **LA DOMANDA PER LUCA:** un controllo nullo *(C da 11500 con una perturbazione non
+  fisica, per esempio un bit di `psi_h`, letto con `s1_1_lettura`)*? **Il criterio di chiusura:** il verdetto «sente» regge se lo scarto massimo del
+  controllo nullo sta sotto quelli di (i-a) e (i-b), e cade se no. Nessun lancio senza la decisione.

@@ -814,6 +814,35 @@
 - **Le definizioni operative** *(2026-11-30, a corse chiuse e PRIMA dei numeri della lettura; il task history di S1-1, sez. 4)*: **i lobi** = l'asse maggiore del secondo momento di rho attorno al centro a 18000, e cambiano se l'asse passa nell'altro settore rispetto a C *(il confine a 45 gradi)*; **il centro non si svuota** se la massa entro r 2 a 18000 non scende sotto quella a 11500; **le nascite per 1000** = il totale da 11500 a 18000 diviso 6.5.
 - **IL FATTO** *([M1735] punto 5)*: con R accesa la nascita di K-nascita *(d1L/18000)* costa il doppio, **DH -110.86 contro -55.18** *(S1-0b, `97f5c707`)*; con `n_intrinseco` -83.26, con tutti e due -149.74 *(S1-0c, `c6e2440c`)*. Nel referto di S1-1 va come costo per nodo contro C.
 
+## S1-1, IL VERDETTO: LA MATERIA SENTE LA CURVATURA, LA STRUTTURA NON CAMBIA, NON SI RAFFREDDA *([M1735-29]; le soglie di [M1233-29] e le definizioni di `9bc8ac6f`, scritte prima; `s1_1_lettura.py`, `3cfb1e6e`; 12 casi noti su 12)* [[PROGETTO-MITOSI]]
+
+- **A 18000, contro C:**
+
+  | | R | massa entro r 10 | nascite per 1000 | DH medio per nascita | centro (r < 2), 11500 -> 18000 | asse dei lobi | p del corpo | C4 |
+  |---|---|---|---|---|---|---|---|---|
+  | C | 26.694 | 0.3999 | 148.15 | -31.69 | 0.0655 -> 0.0044 | 90.4 gradi (y) | 0.7042 | fa spazio, non si raffredda |
+  | (i-a) R | 29.999 *(+12.4%)* | 0.2783 *(-30.4%)* | 121.54 *(-18.0%)* | -44.49 | 0.0655 -> 0.0144 | 93.7 gradi (y) | 0.7313 | fa spazio, non si raffredda |
+  | (i-b) R e n | 30.665 *(+14.9%)* | 0.3099 *(-22.5%)* | 129.54 *(-12.6%)* | -43.27 | 0.0655 -> 0.0402 | 95.3 gradi (y) | 0.7314 | fa spazio, non si raffredda |
+
+- **Per la lettera:** **«la materia sente la curvatura»** in tutte e due *(tutti e tre gli scarti oltre il 5%)*; **«la struttura non cambia»** *(i lobi
+  restano lungo y, il centro si svuota)*; **non si raffredda** *(il respiro 0.914 e 0.977 di S1, come C 0.902)*.
+- **La sequenza delle nascite** e' quella di C per le prime 8, e si separa alla nona *(k 11715 in (i-a), 11727 in (i-b), contro 11714 in C)*.
+- **Il costo per nascita sale del 40%** *(-44.49 e -43.27 contro -31.69)*: e' il verso di S1-0b *(una nascita isolata, il doppio)*. Tutti e tre gli
+  scarti hanno lo stesso verso in (i-a) e (i-b): il corpo e' piu' largo, ha meno massa al centro, e meno nascite.
+- **L'olonomia sui nati** *(geometria del grafo)*: la media di |hol| e' 31.6-31.7 gradi in (i-a) e (i-b), 33.2 in C. I nati sono per circa la meta' di grado 5 in
+  tutte e tre *(472, 394 e 438)*.
+- ### ⚠ **LA RISERVA, che il criterio non scioglie:** la soglia del 5% non ha una barra d'errore. La sequenza delle nascite si separa alla nona, e
+  da li' in poi ogni perturbazione la porta altrove: C'' *(un'altra regola, `lettura_c4`)* differisce da C dell'11% su R. **Che lo scarto sia la
+  curvatura, e non la sensibilita' della sequenza a una perturbazione qualunque, NON e' misurato.** Serve un controllo nullo: C da 11500 con una
+  perturbazione che non e' fisica *(per esempio un bit di `psi_h`)*, letto allo stesso modo. Se il suo scarto sta sotto quelli di (i-a) e (i-b), il
+  verdetto regge. **E' una domanda per Luca, non un lancio.**
+- **Le previsioni:**
+  - **del guardiano:** (i-a) sente, 60%: **SI'**; si raffredda, 20%: **NO**; (i-b) differisce piu' di (i-a), 65%: **NO** *(il massimo scarto
+    0.2251 contro 0.3039)*;
+  - **mie:** 55% **SI'**; 15% **NO**; 60% **NO**;
+  - **della carta dello strato 1:** la sequenza si separa entro poche centinaia di tick, 85%: **SI'** *(127 tick dopo la prima nascita)*; C4 resta
+    «fa spazio ma non si raffredda», 70%: **SI'**.
+
 ## V-B, IL VERDETTO: LA VOCE VIA s_v E' MORTA *([M1735-29], DECISIONE DI LUCA 2026-11-29 `17:35`; il verdetto scritto dal guardiano PRIMA delle corse)* [[PROGETTO-MITOSI]]
 
 - **Le corse:** CP2-chi zero e (a), 5000 tick, con s_v del solo vuoto a 1 e a 0.5 *(`vb_sv.py`, `822412cf`; il sigillo K-sv al bit a 0.15)*. **L'inviluppo di [M1229]** su (a), ultima finestra sulla prima:

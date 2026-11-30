@@ -1,0 +1,122 @@
+[TIMBRO] connessione_spin.py  sha1-BYTE 78eaca12  committato e pulito
+[TIMBRO] m1346_verifica_B.py  sha1-BYTE e48d5f9a  committato e pulito
+[TIMBRO] corpo_fuso_mitosi.py  sha1-BYTE 707f8fea  committato e pulito
+[TIMBRO] s1_1_lettura.py  sha1-BYTE 80d0cf71  committato e pulito
+======================================================================================================================================
+[M1735-29] S1-1, LA LETTURA: C, (i-a) R accesa, (i-b) R e n intrinseco, e S1 (d1L), da k 11500 a 18000 ogni 250; nessun tick
+======================================================================================================================================
+  DEVE: (L-S1) prima della prima nascita: C/stato_011500 = d1L/stato_011500 (psi_h AL BIT)                       PASSA 
+  DEVE: (L-nascite) il registro di C fino a 18000 = meta di C_R3/stato_018000 = 963                              PASSA 963, 963
+  DEVE: (L-partenza) (i-a): il meta 'da' = M0026/C/stato_011500                                                  PASSA E:\soliton_simulator\controllo\M0026\C\stato_011500.npz
+  DEVE: (L-nascite) (i-a): il registro = meta di stato_018000 = la riga finale del log (codice 0)                PASSA 790, 790, 790
+  DEVE: (K-R') (i-a): la prima nascita (k, arco) = quella di C                                                   PASSA (11588, 41136) contro (11588, 41136)
+    (i-a): la sequenza delle nascite (k, arco) = C fino alla nascita 8; la prima diversa a k 11715 (in C a k 11714)
+  DEVE: (L-nati) (i-a): i nodi nati del registro = gli id da 26244 in su, uno per nascita                        PASSA 
+  DEVE: (L-partenza) (i-b): il meta 'da' = M0026/C/stato_011500                                                  PASSA E:\soliton_simulator\controllo\M0026\C\stato_011500.npz
+  DEVE: (L-nascite) (i-b): il registro = meta di stato_018000 = la riga finale del log (codice 0)                PASSA 842, 842, 842
+  DEVE: (K-R') (i-b): la prima nascita (k, arco) = quella di C                                                   PASSA (11588, 41136) contro (11588, 41136)
+    (i-b): la sequenza delle nascite (k, arco) = C fino alla nascita 8; la prima diversa a k 11727 (in C a k 11714)
+  DEVE: (L-nati) (i-b): i nodi nati del registro = gli id da 26244 in su, uno per nascita                        PASSA 
+  DEVE: (K-H0) l'olonomia sul regolare (C a 11500) = 0 su tutti i nodi, entro 1e-12                              PASSA max 0.000e+00
+  DEVE: (K-pol) la polarizzazione di C a 18000 = B-0 (0.7042, come B-0 la stampa)                                PASSA 0.7041584618
+--------------------------------------------------------------------------------------------------------------------------------------
+### R(k), la massa entro r 10 (ogni 1000; S1 = d1L)
+         k  S1: R, dentro             C: R, dentro (x S1)                   (i-a): R, dentro (x S1)               (i-b): R, dentro (x S1)             
+     11500  R  11.369, 0.6870        R  11.369, 0.6870 (S1 x 1.000)            R  11.369, 0.6870 (S1 x 1.000)            R  11.369, 0.6870 (S1 x 1.000)          
+     12000  R  12.101, 0.7037        R  12.274, 0.6910 (S1 x 0.982)            R  12.318, 0.6896 (S1 x 0.980)            R  12.296, 0.6884 (S1 x 0.978)          
+     13000  R  13.419, 0.6400        R  15.226, 0.6179 (S1 x 0.965)            R  15.880, 0.5863 (S1 x 0.916)            R  15.790, 0.5969 (S1 x 0.933)          
+     14000  R   9.816, 0.8052        R  16.389, 0.5824 (S1 x 0.723)            R  18.597, 0.4630 (S1 x 0.575)            R  17.621, 0.5386 (S1 x 0.669)          
+     15000  R  11.276, 0.6364        R  18.234, 0.5301 (S1 x 0.833)            R  20.974, 0.3987 (S1 x 0.626)            R  20.279, 0.4340 (S1 x 0.682)          
+     16000  R  12.840, 0.7458        R  22.053, 0.4706 (S1 x 0.631)            R  24.277, 0.3571 (S1 x 0.479)            R  24.812, 0.3695 (S1 x 0.495)          
+     16250  R  12.600, 0.7560        R  22.951, 0.4639 (S1 x 0.614)            R  25.100, 0.3372 (S1 x 0.446)            R  25.816, 0.3566 (S1 x 0.472)          
+     17000  R  12.317, 0.6744        R  24.994, 0.4292 (S1 x 0.636)            R  27.575, 0.3017 (S1 x 0.447)            R  28.325, 0.3374 (S1 x 0.500)          
+     18000  R   9.363, 0.8108        R  26.694, 0.3999 (S1 x 0.493)            R  29.999, 0.2783 (S1 x 0.343)            R  30.665, 0.3099 (S1 x 0.382)          
+### il profilo radiale: la frazione di massa per anello di 2
+    k 11500 S1     0.066 0.160 0.187 0.157 0.118 0.072 0.042 0.044 0.044 0.036 0.026 0.017 0.010 0.006 0.005
+    k 11500 C      0.066 0.160 0.187 0.157 0.118 0.072 0.042 0.044 0.044 0.036 0.026 0.017 0.010 0.006 0.005
+    k 11500 (i-a)  0.066 0.160 0.187 0.157 0.118 0.072 0.042 0.044 0.044 0.036 0.026 0.017 0.010 0.006 0.005
+    k 11500 (i-b)  0.066 0.160 0.187 0.157 0.118 0.072 0.042 0.044 0.044 0.036 0.026 0.017 0.010 0.006 0.005
+    k 14000 S1     0.142 0.275 0.224 0.125 0.039 0.019 0.026 0.031 0.034 0.030 0.019 0.010 0.008 0.006 0.004
+    k 14000 C      0.037 0.090 0.169 0.171 0.114 0.064 0.045 0.040 0.033 0.026 0.024 0.025 0.027 0.026 0.022
+    k 14000 (i-a)  0.010 0.055 0.122 0.135 0.141 0.112 0.074 0.044 0.027 0.024 0.026 0.029 0.029 0.028 0.024
+    k 14000 (i-b)  0.030 0.088 0.134 0.147 0.140 0.092 0.053 0.033 0.027 0.022 0.025 0.028 0.028 0.022 0.022
+    k 16250 S1     0.196 0.337 0.167 0.039 0.016 0.024 0.023 0.019 0.017 0.017 0.018 0.017 0.016 0.017 0.020
+    k 16250 C      0.013 0.073 0.149 0.137 0.093 0.050 0.035 0.029 0.028 0.035 0.036 0.033 0.028 0.026 0.025
+    k 16250 (i-a)  0.017 0.058 0.073 0.091 0.097 0.067 0.054 0.056 0.054 0.049 0.037 0.030 0.026 0.026 0.024
+    k 16250 (i-b)  0.029 0.100 0.121 0.060 0.047 0.038 0.027 0.038 0.045 0.045 0.046 0.040 0.037 0.035 0.035
+    k 18000 S1     0.184 0.331 0.202 0.059 0.035 0.047 0.034 0.025 0.020 0.014 0.010 0.010 0.009 0.007 0.005
+    k 18000 C      0.004 0.044 0.101 0.151 0.100 0.061 0.051 0.035 0.026 0.027 0.030 0.030 0.030 0.024 0.021
+    k 18000 (i-a)  0.014 0.042 0.052 0.078 0.092 0.068 0.052 0.036 0.034 0.035 0.037 0.039 0.039 0.035 0.028
+    k 18000 (i-b)  0.040 0.077 0.077 0.071 0.045 0.035 0.026 0.023 0.029 0.033 0.037 0.048 0.049 0.041 0.036
+### le nascite rispetto all'asse y (dallo stato salvato prima): per 1000, la mediana della distanza dal centro e dall'asse
+    C      [11000, 12000):   34 nascite; dal centro 6.77, dall'asse 6.75
+    C      [12000, 13000):   87 nascite; dal centro 8.36, dall'asse 7.63
+    C      [13000, 14000):   86 nascite; dal centro 10.35, dall'asse 9.01
+    C      [14000, 15000):  173 nascite; dal centro 9.57, dall'asse 6.15
+    C      [15000, 16000):  182 nascite; dal centro 11.74, dall'asse 6.85
+    C      [16000, 17000):  197 nascite; dal centro 13.42, dall'asse 6.91
+    C      [17000, 18000):  204 nascite; dal centro 15.63, dall'asse 6.99
+    (i-a)  [11000, 12000):   36 nascite; dal centro 6.93, dall'asse 6.75
+    (i-a)  [12000, 13000):   83 nascite; dal centro 8.43, dall'asse 7.79
+    (i-a)  [13000, 14000):   76 nascite; dal centro 9.46, dall'asse 8.75
+    (i-a)  [14000, 15000):  115 nascite; dal centro 9.67, dall'asse 7.72
+    (i-a)  [15000, 16000):  161 nascite; dal centro 10.76, dall'asse 7.48
+    (i-a)  [16000, 17000):  151 nascite; dal centro 12.39, dall'asse 7.68
+    (i-a)  [17000, 18000):  168 nascite; dal centro 15.44, dall'asse 7.38
+    (i-b)  [11000, 12000):   32 nascite; dal centro 6.64, dall'asse 6.58
+    (i-b)  [12000, 13000):   89 nascite; dal centro 8.30, dall'asse 7.65
+    (i-b)  [13000, 14000):   90 nascite; dal centro 9.14, dall'asse 7.94
+    (i-b)  [14000, 15000):  154 nascite; dal centro 9.46, dall'asse 6.63
+    (i-b)  [15000, 16000):  152 nascite; dal centro 11.05, dall'asse 6.77
+    (i-b)  [16000, 17000):  161 nascite; dal centro 12.19, dall'asse 6.39
+    (i-b)  [17000, 18000):  163 nascite; dal centro 14.19, dall'asse 6.99
+### H e H + E_persa dai log (ogni 1000)
+    C      k 11000: H +1.070283e+05, E_persa +0.000000e+00, H + E_persa +1.070283e+05
+    C      k 12000: H +1.038704e+05, E_persa +3.038285e+03, H + E_persa +1.069087e+05
+    C      k 13000: H +9.834271e+04, E_persa +8.297173e+03, H + E_persa +1.066399e+05
+    C      k 14000: H +9.407401e+04, E_persa +1.240576e+04, H + E_persa +1.064798e+05
+    C      k 15000: H +8.569042e+04, E_persa +2.045741e+04, H + E_persa +1.061478e+05
+    C      k 16000: H +8.103434e+04, E_persa +2.495830e+04, H + E_persa +1.059926e+05
+    C      k 17000: H +7.779893e+04, E_persa +2.804772e+04, H + E_persa +1.058467e+05
+    C      k 18000: H +7.524928e+04, E_persa +3.052132e+04, H + E_persa +1.057706e+05
+    (i-a)  k 12000: H +1.033026e+05, E_persa +3.585144e+03, H + E_persa +1.068878e+05
+    (i-a)  k 13000: H +9.497608e+04, E_persa +1.157631e+04, H + E_persa +1.065524e+05
+    (i-a)  k 14000: H +9.063872e+04, E_persa +1.574103e+04, H + E_persa +1.063797e+05
+    (i-a)  k 15000: H +8.330273e+04, E_persa +2.283864e+04, H + E_persa +1.061414e+05
+    (i-a)  k 16000: H +7.698914e+04, E_persa +2.896320e+04, H + E_persa +1.059523e+05
+    (i-a)  k 17000: H +7.375740e+04, E_persa +3.209845e+04, H + E_persa +1.058559e+05
+    (i-a)  k 18000: H +7.058698e+04, E_persa +3.515038e+04, H + E_persa +1.057374e+05
+    (i-b)  k 12000: H +1.032409e+05, E_persa +3.652952e+03, H + E_persa +1.068939e+05
+    (i-b)  k 13000: H +9.675282e+04, E_persa +9.889860e+03, H + E_persa +1.066427e+05
+    (i-b)  k 14000: H +9.262856e+04, E_persa +1.385665e+04, H + E_persa +1.064852e+05
+    (i-b)  k 15000: H +8.213677e+04, E_persa +2.408477e+04, H + E_persa +1.062215e+05
+    (i-b)  k 16000: H +7.596419e+04, E_persa +3.010140e+04, H + E_persa +1.060656e+05
+    (i-b)  k 17000: H +7.228134e+04, E_persa +3.363776e+04, H + E_persa +1.059191e+05
+    (i-b)  k 18000: H +6.941174e+04, E_persa +3.643635e+04, H + E_persa +1.058481e+05
+### IL RESPIRO C4 su [15500, 18000] ((max R - min R) / R medio, la definizione di S1)
+    S1 (d1L): il respiro 0.3039
+    C      il respiro 0.2742 (0.902 di S1): IL VERDETTO C4: FA SPAZIO MA NON SI RAFFREDDA
+    (i-a)  il respiro 0.2778 (0.914 di S1): IL VERDETTO C4: FA SPAZIO MA NON SI RAFFREDDA
+    (i-b)  il respiro 0.2969 (0.977 di S1): IL VERDETTO C4: FA SPAZIO MA NON SI RAFFREDDA
+--------------------------------------------------------------------------------------------------------------------------------------
+### A 18000: i lobi, il centro, le nascite, il costo, l'olonomia sui nati, lo spin del corpo
+    C      i lobi: l'asse maggiore a 90.37 gradi da x (settore y), autovalori 1.988 a 1; il centro (r < 2): 0.0044 a 18000 contro 0.0655 a 11500
+    C      le nascite 963: per 1000 148.15 (su 6.5); in [17000, 18000) 204; DH medio -31.6940, E_persa / nascite 31.6940 (E_persa 3.052132e+04)
+    C      l'olonomia sui nati: media |hol| 33.231 gradi (su tutti i nodi 2.875); i gradi dei nati a 18000: {5: 472, 6: 343, 7: 114, 8: 27, 9: 7}; lo spin del corpo (p, mediana entro R): 0.7042
+    (i-a)  i lobi: l'asse maggiore a 93.74 gradi da x (settore y), autovalori 2.167 a 1; il centro (r < 2): 0.0144 a 18000 contro 0.0655 a 11500
+    (i-a)  le nascite 790: per 1000 121.54 (su 6.5); in [17000, 18000) 168; DH medio -44.4941, E_persa / nascite 44.4941 (E_persa 3.515038e+04)
+    (i-a)  l'olonomia sui nati: media |hol| 31.574 gradi (su tutti i nodi 2.462); i gradi dei nati a 18000: {5: 394, 6: 284, 7: 91, 8: 18, 9: 3}; lo spin del corpo (p, mediana entro R): 0.7313
+    (i-b)  i lobi: l'asse maggiore a 95.33 gradi da x (settore y), autovalori 2.357 a 1; il centro (r < 2): 0.0402 a 18000 contro 0.0655 a 11500
+    (i-b)  le nascite 842: per 1000 129.54 (su 6.5); in [17000, 18000) 163; DH medio -43.2736, E_persa / nascite 43.2736 (E_persa 3.643635e+04)
+    (i-b)  l'olonomia sui nati: media |hol| 31.698 gradi (su tutti i nodi 2.499); i gradi dei nati a 18000: {5: 438, 6: 282, 7: 101, 8: 14, 9: 5, 10: 2}; lo spin del corpo (p, mediana entro R): 0.7314
+--------------------------------------------------------------------------------------------------------------------------------------
+### I VERDETTI (le soglie della carta, scritte prima)
+    (i-a)  gli scarti da C: R +0.1238, la massa entro r 10 -0.3039, le nascite per 1000 -0.1796: LA MATERIA SENTE LA CURVATURA
+    (i-a)  i lobi nel settore y (C: y); il centro 0.0655 -> 0.0144 (si svuota): LA STRUTTURA NON CAMBIA
+    (i-a)  C4: FA SPAZIO MA NON SI RAFFREDDA (C: FA SPAZIO MA NON SI RAFFREDDA)
+    (i-b)  gli scarti da C: R +0.1488, la massa entro r 10 -0.2251, le nascite per 1000 -0.1256: LA MATERIA SENTE LA CURVATURA
+    (i-b)  i lobi nel settore y (C: y); il centro 0.0655 -> 0.0402 (si svuota): LA STRUTTURA NON CAMBIA
+    (i-b)  C4: FA SPAZIO MA NON SI RAFFREDDA (C: FA SPAZIO MA NON SI RAFFREDDA)
+    (i-b) differisce da C piu' di (i-a)? il massimo scarto 0.2251 contro 0.3039: NO
+### 12 DEVE: 12 PASSANO, 0 FALLISCONO []
+======================================================================================================================================
