@@ -30845,3 +30845,12 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
 - **I TODO** *(`doc/TODO_fase0_trasloco_3D.md`)*: N1 *(la R di pura gauge)*, N2 *(la perturbazione minima 1e-12)*, il verdetto scritto prima, le
   previsioni del guardiano, la carta finale del 2D; L-A c'era gia'. **La MAPPA:** la riga di stato.
 - **LO STATO: FERMO PER DECISIONE DI LUCA, 30/11 07:17, in attesa del via.** La regola della fila e' sospesa finche' non arriva.
+## [M0846] ESEGUITO *(2026-11-30 08:47)*: LA LUCE DEL VORTICE E LA PORTATA DI chi SOTTO IL RESPIRO, NEI TODO; NESSUN LANCIO [[PROGETTO-MITOSI]]
+
+- **La ricevuta:** [M0846] *(DECISIONE DI LUCA 2026-11-30 08:46, la posta `2026-11-30_0846_M0846.md`, guardiano `ae7f6ce0`)* **ESEGUITO**, come sola
+  scrittura. Nei TODO *(`doc/TODO_fase0_trasloco_3D.md`)* ci sono T-L1 *(il vettore di Poynting sul vortice t120 con A acceso, una lettura)* e
+  T-L2 *(S1 da 9000 con la portata di chi 1000, una corsa)*, coi verdetti scritti prima e le previsioni del guardiano. **Nella carta** c'e' la
+  sezione «LA LUCE», con la riga della lettera.
+- **Le premesse sono del guardiano e NON le ho verificate dal codice:** l'Omega del respiro, la massa di chi, il B del corpo fuso, la morte del
+  vortice in A4. Lo dice la voce, e si verificano quando si fara'. **T-L2 cambia la portata** *(`A1`)*: la voce lo dice, ed e' un esperimento separato.
+- **LO STATO resta FERMO** *([M0717] 07:17)*, in attesa del via.

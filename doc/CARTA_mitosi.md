@@ -846,6 +846,11 @@
   - **della carta dello strato 1:** la sequenza si separa entro poche centinaia di tick, 85%: **SI'** *(127 tick dopo la prima nascita)*; C4 resta
     «fa spazio ma non si raffredda», 70%: **SI'**.
 
+## LA LUCE *([M0846], DECISIONE DI LUCA 2026-11-30 08:46; le voci T-L1 e T-L2 in `doc/TODO_fase0_trasloco_3D.md`, non lanciate)* [[PROGETTO-MITOSI]]
+
+- **La luce: in 2D i candidati sono U(1) (dalle correnti che girano) e chi (se m < Omega); phi no. La terza dimensione non da' luce: da' la FUGA**
+  **(potenziale 1/r), raffreddamento per evaporazione.**
+
 ## V-B, IL VERDETTO: LA VOCE VIA s_v E' MORTA *([M1735-29], DECISIONE DI LUCA 2026-11-29 `17:35`; il verdetto scritto dal guardiano PRIMA delle corse)* [[PROGETTO-MITOSI]]
 
 - **Le corse:** CP2-chi zero e (a), 5000 tick, con s_v del solo vuoto a 1 e a 0.5 *(`vb_sv.py`, `822412cf`; il sigillo K-sv al bit a 0.15)*. **L'inviluppo di [M1229]** su (a), ultima finestra sulla prima:
