@@ -814,7 +814,7 @@
 - **Le definizioni operative** *(2026-11-30, a corse chiuse e PRIMA dei numeri della lettura; il task history di S1-1, sez. 4)*: **i lobi** = l'asse maggiore del secondo momento di rho attorno al centro a 18000, e cambiano se l'asse passa nell'altro settore rispetto a C *(il confine a 45 gradi)*; **il centro non si svuota** se la massa entro r 2 a 18000 non scende sotto quella a 11500; **le nascite per 1000** = il totale da 11500 a 18000 diviso 6.5.
 - **IL FATTO** *([M1735] punto 5)*: con R accesa la nascita di K-nascita *(d1L/18000)* costa il doppio, **DH -110.86 contro -55.18** *(S1-0b, `97f5c707`)*; con `n_intrinseco` -83.26, con tutti e due -149.74 *(S1-0c, `c6e2440c`)*. Nel referto di S1-1 va come costo per nodo contro C.
 
-## S1-1, IL VERDETTO: LA MATERIA SENTE LA CURVATURA, LA STRUTTURA NON CAMBIA, NON SI RAFFREDDA *([M1735-29]; le soglie di [M1233-29] e le definizioni di `9bc8ac6f`, scritte prima; `s1_1_lettura.py`, `3cfb1e6e`; 12 casi noti su 12)* [[PROGETTO-MITOSI]]
+## S1-1, IL VERDETTO: LA MATERIA SENTE QUALCOSA (SOSPESO: CURVATURA O SENSIBILITA', DA DISTINGUERE COL NULLO), LA STRUTTURA NON CAMBIA, NON SI RAFFREDDA *([M1735-29]; le soglie di [M1233-29] e le definizioni di `9bc8ac6f`, scritte prima; `s1_1_lettura.py`, `3cfb1e6e`; 12 casi noti su 12)* [[PROGETTO-MITOSI]]
 
 - **A 18000, contro C:**
 
@@ -824,6 +824,9 @@
   | (i-a) R | 29.999 *(+12.4%)* | 0.2783 *(-30.4%)* | 121.54 *(-18.0%)* | -44.49 | 0.0655 -> 0.0144 | 93.7 gradi (y) | 0.7313 | fa spazio, non si raffredda |
   | (i-b) R e n | 30.665 *(+14.9%)* | 0.3099 *(-22.5%)* | 129.54 *(-12.6%)* | -43.27 | 0.0655 -> 0.0402 | 95.3 gradi (y) | 0.7314 | fa spazio, non si raffredda |
 
+- ### ⚠ **SOSPESO** *([M0717], DECISIONE DI LUCA 2026-11-30 07:17)*: **la materia sente qualcosa, curvatura o sensibilita' a una perturbazione, da
+  distinguere con il nullo** *(N1 e N2 in `doc/TODO_fase0_trasloco_3D.md`)*. Il referto `s1_1_lettura.txt` stampa ancora «LA MATERIA SENTE LA
+  CURVATURA»: e' l'uscita dello script, e vale come «oltre la soglia del 5%», non come attribuzione.
 - **Per la lettera:** **«la materia sente la curvatura»** in tutte e due *(tutti e tre gli scarti oltre il 5%)*; **«la struttura non cambia»** *(i lobi
   restano lungo y, il centro si svuota)*; **non si raffredda** *(il respiro 0.914 e 0.977 di S1, come C 0.902)*.
 - **La sequenza delle nascite** e' quella di C per le prime 8, e si separa alla nona *(k 11715 in (i-a), 11727 in (i-b), contro 11714 in C)*.

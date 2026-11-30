@@ -30834,3 +30834,14 @@ Il codice e il collaudo `cb3049e1`, il referto `m1233_29_S1_0c.txt`.
   sensibilita' a una perturbazione qualunque NON e' misurato.** **LA DOMANDA PER LUCA:** un controllo nullo *(C da 11500 con una perturbazione non
   fisica, per esempio un bit di `psi_h`, letto con `s1_1_lettura`)*? **Il criterio di chiusura:** il verdetto «sente» regge se lo scarto massimo del
   controllo nullo sta sotto quelli di (i-a) e (i-b), e cade se no. Nessun lancio senza la decisione.
+## [M0717] ESEGUITO *(2026-11-30 07:19)*: IL CONTROLLO NULLO DI S1-1 NEI TODO, IL VERDETTO SOSPESO, L'ATTIVITA' FERMA [[PROGETTO-MITOSI]]
+
+- **La ricevuta:** [M0717] *(DECISIONE DI LUCA 2026-11-30 07:17, la posta `2026-11-30_0717_M0717.md`, guardiano `f379358d`)* **ESEGUITO**, come sola
+  scrittura: nessuna corsa, nessun lancio, nessuna lettura nuova.
+- **Il verdetto di S1-1 e' SOSPESO:** «la materia sente qualcosa, curvatura o sensibilita' a una perturbazione, da distinguere con il nullo». Lo dice
+  la sezione della carta, col titolo cambiato. **Il referto `s1_1_lettura.txt` NON l'ho toccato:** e' l'uscita dello script al blob `80d0cf71`, e
+  scriverci a mano gli darebbe righe senza provenienza *(L-NUMERI)*. La carta dice come si legge la sua riga «SENTE LA CURVATURA»: oltre il 5%,
+  non attribuita. **Se Luca vuole la frase anche nel referto, la via e' cambiare il testo nello script e rigirarlo:** e' una lettura senza tick.
+- **I TODO** *(`doc/TODO_fase0_trasloco_3D.md`)*: N1 *(la R di pura gauge)*, N2 *(la perturbazione minima 1e-12)*, il verdetto scritto prima, le
+  previsioni del guardiano, la carta finale del 2D; L-A c'era gia'. **La MAPPA:** la riga di stato.
+- **LO STATO: FERMO PER DECISIONE DI LUCA, 30/11 07:17, in attesa del via.** La regola della fila e' sospesa finche' non arriva.
