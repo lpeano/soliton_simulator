@@ -54,3 +54,9 @@ Post Itaca pronti oggi: «Il numero del mondo» (con la correzione sul reticolo 
 
 ## 2026-11-27 22:05 — la pulizia
 La coda aperta e' in guardiano/CODA.md (20 voci vive, 10 chiuse con il perche'). Il TODO di [M0951] (doc/TODO_prossima_sessione_2026-11-27.md) e' superato da CODA.md: CC lo allinea nella prossima lettera. Il repo principale e' su E:/soliton_lavoro/soliton_simulator; i worktree su E:; C: mai. La stella polare nel progetto ha H5-H11 e le previsioni della settimana.
+
+## Aggiornamento 2026-11-30 07:20 — FERMO per decisione di Luca
+- Stato: fase 0 del trasloco quasi chiusa. Fatti: strato 0 (14/14), Berry B-0 (tessitura solo con le nascite), voce del vuoto via s_v MORTA (V-A, V-B), S1-1 chiusa: la materia sente «qualcosa» (R +12%, massa entro r 10 −30%, nascite −18%) ma la sequenza delle nascite si separa alla nona: serve il controllo nullo (N1 pura gauge, N2 1e-12), SCRITTO NEI TODO, NON lanciato. Filmati sulla release media (3). Luca ha fermato l'attività alle 07:17: nessuna corsa finché non dà il via.
+- Alla ripresa: «Leggi la posta» per [M0717] se non letta; poi il via a N1/N2 (una lettera con l'ora); poi L-A, la carta finale del 2D, poi la fase 1 (il reticolo: decisione di Luca).
+- Errori: ultimo n.272. Previsioni del 28–30/11: segnate nelle lettere; mancate con contenuto: calore come grilletto (NO), nato vuoto compatto (NO), si assesta (NO), tessitura nel corpo fuso (NO), DH>0 del nato vuoto (NO).
+- Regole nuove: CLAUDE.md §15 FISICA ACCESA, §16 la fila; etichette già usate con il giorno; i binari sulla release media; il pattern ha un nome (Human-Gated Builder/Auditor).
