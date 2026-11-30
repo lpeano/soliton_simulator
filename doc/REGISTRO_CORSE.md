@@ -1667,3 +1667,5 @@
 - {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1735-29_VB_sv0.5_zero", "ora": "2026-11-29T22:01:20+01:00", "punto": "uscita 0"}
 - {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1735-29_VB_sv1_zero", "ora": "2026-11-29T22:01:24+01:00", "punto": "uscita 0"}
 - {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1735-29_VB_sv0.5_a", "ora": "2026-11-29T22:01:26+01:00", "punto": "uscita 0"}
+- {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1735-29_S1_1_ia", "ora": "2026-11-30T02:42:02+01:00", "punto": "uscita 0"}
+- {"esito": "FINITO", "ev": "CHIUSO", "nome": "m1446-M1735-29_S1_1_ib", "ora": "2026-11-30T03:35:37+01:00", "punto": "uscita 0"}

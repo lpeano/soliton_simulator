@@ -811,6 +811,7 @@
 - **Le corse:** (i-a) C da 11500 a 18000 con `R_spin` acceso, `n_intrinseco` spento; (i-b) con tutti e due accesi; la regola di C *(`NasciteChi`, `regola_r3`)*. Il task history `2026-11-29_m1735_29_S1_1.md`.
 - **«La materia sente la curvatura»** se almeno una fra R, la massa entro r 10, le nascite per 1000 cambia oltre il 5% rispetto a C a 18000.
 - **«Cambia la struttura»** se i lobi cambiano orientazione o il centro non si svuota.
+- **Le definizioni operative** *(2026-11-30, a corse chiuse e PRIMA dei numeri della lettura; il task history di S1-1, sez. 4)*: **i lobi** = l'asse maggiore del secondo momento di rho attorno al centro a 18000, e cambiano se l'asse passa nell'altro settore rispetto a C *(il confine a 45 gradi)*; **il centro non si svuota** se la massa entro r 2 a 18000 non scende sotto quella a 11500; **le nascite per 1000** = il totale da 11500 a 18000 diviso 6.5.
 - **IL FATTO** *([M1735] punto 5)*: con R accesa la nascita di K-nascita *(d1L/18000)* costa il doppio, **DH -110.86 contro -55.18** *(S1-0b, `97f5c707`)*; con `n_intrinseco` -83.26, con tutti e due -149.74 *(S1-0c, `c6e2440c`)*. Nel referto di S1-1 va come costo per nodo contro C.
 
 ## V-B, IL VERDETTO: LA VOCE VIA s_v E' MORTA *([M1735-29], DECISIONE DI LUCA 2026-11-29 `17:35`; il verdetto scritto dal guardiano PRIMA delle corse)* [[PROGETTO-MITOSI]]
